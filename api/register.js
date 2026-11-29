@@ -7,6 +7,8 @@
 //   5. Notify Adeniyi via WhatsApp
 //   6. Return success
 
+import { checkSignup } from "./_signupCheck.js";
+
 const SUPABASE_URL = process.env.SUPABASE_URL || "https://nrmzymcechakavgyplvg.supabase.co";
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
 
@@ -80,6 +82,7 @@ const supabaseAdmin = {
       name: data.church_name,
       admin_name: data.admin_name,
       admin_email: data.email,
+      phone: data.phone || null,
       location: data.location,
       country: data.country || null,
       size: data.size || null,
@@ -135,8 +138,11 @@ const supabaseAdmin = {
   },
 };
 
+const escapeHtml = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+
 // ── Send welcome email via Resend ──────────────────────────────────────────
-async function sendWelcomeEmail(to, adminName, churchName, magicLink) {
+async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
+  const adminName = escapeHtml(rawAdminName), churchName = escapeHtml(rawChurchName);
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: {
@@ -275,12 +281,13 @@ async function sendWelcomeEmail(to, adminName, churchName, magicLink) {
 // The WhatsApp goes from the eBulkSMS-linked number, which may be Adeniyi's own,
 // so an email copy goes too. Never throws: a registration never fails over it.
 const ALERT_EMAIL = process.env.NEW_CHURCH_ALERT_EMAIL || "adeniyi.tosin@harvestflows.com";
-async function notifyAdeniyi(churchName, adminName, email, location, size, found) {
+async function notifyAdeniyi(churchName, adminName, email, location, size, found, phone) {
   const message =
     `🎉 New HarvestFlow Registration!\n\n` +
     `Church: ${churchName}\n` +
     `Admin: ${adminName}\n` +
     `Email: ${email}\n` +
+    `Phone: ${phone || "Not given"}\n` +
     `Location: ${location}\n` +
     `Size: ${size || "Not specified"}\n` +
     `Found us: ${found || "Not known"}\n\n` +
@@ -315,22 +322,17 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "Method not allowed" });
   }
 
-  const { church_name, admin_name, phone, email, location, country, size, outreaches, notes } = req.body || {};
+  if (req.body?.website) return res.status(200).json({ success: true });   // hidden field only bots fill in
   // Where the church found us (assets/source.js and the form); short, plain text or nothing
   const plain = (v, max) => (typeof v === "string" ? v.replace(/[^\w .:\/-]/g, "").trim().slice(0, max) : "") || null;
   const signup_source = plain(req.body?.signup_source, 100);
   const signup_landing_path = plain(req.body?.signup_landing_path, 200);
   const heard_about = plain(req.body?.heard_about, 60);
 
-  // Validate required fields
-  if (!church_name || !admin_name || !email || !location || !phone) {
-    return res.status(400).json({ success: false, error: "Please fill in all required fields." });
-  }
-
-  // Basic email check
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return res.status(400).json({ success: false, error: "Please enter a valid email address." });
-  }
+  // A real church, a real person, a way to reach them (api/_signupCheck.js)
+  const checked = checkSignup(req.body);
+  if (checked.error) return res.status(400).json({ success: false, error: checked.error });
+  const { church_name, admin_name, phone, email, location, country, size, outreaches, notes } = checked.data;
 
   // Create the login first: Supabase rejects a duplicate email before anything
   // else exists. If a later step fails, everything created so far is removed so
@@ -354,7 +356,7 @@ export default async function handler(req, res) {
 
     // 2. Create church record
     const church = await supabaseAdmin.insertChurch({
-      church_name, admin_name, email, location, country, size, outreaches, notes,
+      church_name, admin_name, email, phone, location, country, size, outreaches, notes,
       signup_source, signup_landing_path, heard_about,
     });
     created.churchId = church.id;
@@ -372,7 +374,7 @@ export default async function handler(req, res) {
     // 6. Notify Adeniyi. Awaited: a function can be stopped as soon as it replies,
     // which cut unawaited alerts off. It never throws.
     await notifyAdeniyi(church_name, admin_name, email, location, size,
-      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "));
+      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "), phone);
 
     return res.status(200).json({ success: true });
   } catch (error) {

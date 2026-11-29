@@ -1299,8 +1299,15 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
             <select id="heard_about" aria-label="How did you hear about HarvestFlow?"><option value="">Select (optional)</option><option>Google or another search engine</option><option>ChatGPT or another AI assistant</option><option>Social media</option><option>WhatsApp</option><option>A friend or another church</option><option>An event or conference</option><option>Other</option></select>
           </div>
           <div class="fg full"><label>Anything else?</label><textarea id="notes" rows="3" placeholder="Tell us about your outreach ministry..."></textarea></div>
+          <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Website</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+          <div class="fg full"><label style="display:flex;gap:8px;align-items:flex-start;font-weight:400;cursor:pointer;text-transform:none;letter-spacing:0">
+            <input type="checkbox" id="confirm_real" required style="margin-top:3px;accent-color:var(--gold);width:auto;flex-shrink:0">
+            <span>I'm a pastor or church leader setting HarvestFlow up for my church's real use (not a test or demo).</span>
+          </label></div>
         </div>
+        <div id="regError" role="alert" style="display:none;font-size:13px;color:#f87171;background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.3);border-radius:10px;padding:10px 12px;margin-bottom:12px"></div>
         <button type="submit" class="sbtn">Register My Church →</button>
+        <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:10px">Just exploring? <a href="https://wa.me/447823782762?text=Hi%20Adeniyi%2C%20I%27d%20like%20a%20tour%20of%20HarvestFlow" style="color:var(--gold)">WhatsApp Adeniyi for a guided tour</a> instead.</p>
         <p style="font-size:11px;color:var(--dim);text-align:center;margin-top:10px">Your workspace is created instantly. Check your email for the login link.</p>
         <p style="font-size:11px;color:var(--dim);text-align:center;margin-top:6px">By registering you agree to our <a href="/terms" style="color:var(--gold)">Terms</a> and <a href="/privacy" style="color:var(--gold)">Privacy Policy</a>.</p>
       </form>
@@ -1525,6 +1532,8 @@ document.querySelectorAll('.fcard').forEach(card => {
 async function handleSubmit(e) {
   e.preventDefault();
   const btn = document.querySelector('.sbtn');
+  const errBox = document.getElementById('regError');
+  errBox.style.display = 'none';
   btn.textContent = 'Registering...';
   btn.disabled = true;
   const data = {
@@ -1538,6 +1547,8 @@ async function handleSubmit(e) {
     outreaches:  document.getElementById('outreaches').value,
     notes:       document.getElementById('notes').value,
     heard_about: document.getElementById('heard_about').value,
+    confirm_real: document.getElementById('confirm_real').checked,
+    website:     document.getElementById('website').value,
     signup_source:       (window.hfSource || {}).src || '',
     signup_landing_path: (window.hfSource || {}).from || '',
   };
@@ -1553,8 +1564,10 @@ async function handleSubmit(e) {
   } catch(err) {
     btn.textContent = 'Register My Church →';
     btn.disabled = false;
-    // Show the server's reason (e.g. email already registered); otherwise a generic message
-    alert(err.fromServer ? err.message : 'Something went wrong. Please email adeniyi.tosin@harvestflows.com directly.');
+    // Show the server's reason (e.g. a placeholder name, or email already registered); otherwise a generic message
+    errBox.textContent = err.fromServer ? err.message : 'Something went wrong. Please email adeniyi.tosin@harvestflows.com directly.';
+    errBox.style.display = 'block';
+    errBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 }
 
