@@ -118,12 +118,14 @@ const supabaseAdmin = {
   },
 
   // The church's time zone, from the registrant's browser, so Monday reports and
-  // reminders go out at the church's own morning. Best effort: never fails a sign-up.
+  // reminders go out at the church's own morning. The database has already given the
+  // church its country's zone; this replaces it with the browser's, which is more
+  // precise in countries with several. Best effort: never fails a sign-up.
   async insertSettings(churchId, timeZone) {
     if (!timeZone) return;
-    const res = await fetch(`${SUPABASE_URL}/rest/v1/church_settings`, {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/church_settings?on_conflict=church_id`, {
       method: "POST",
-      headers: { ...serviceHeaders(), "Content-Type": "application/json", Prefer: "return=minimal" },
+      headers: { ...serviceHeaders(), "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" },
       body: JSON.stringify({ church_id: churchId, timezone: timeZone }),
     }).catch(e => ({ ok: false, text: async () => e.message }));
     if (!res.ok) console.error("Church settings not saved:", await res.text());
