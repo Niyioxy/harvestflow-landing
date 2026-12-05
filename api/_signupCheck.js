@@ -4,6 +4,12 @@
 // made-up phone numbers are turned away with a reason, and anyone just looking
 // is pointed to a guided tour instead of an account.
 
+/** The registrant's browser time zone ("Africa/Nairobi"), if it's a real one; else null */
+export function cleanTimeZone(v) {
+  if (typeof v !== "string" || v.length > 64 || !/^[A-Za-z_]+(\/[A-Za-z0-9_+-]+){1,2}$/.test(v)) return null;
+  try { new Intl.DateTimeFormat("en-GB", { timeZone: v }); return v; } catch { return null; }
+}
+
 export const TOUR = "If you'd like to look around first, WhatsApp Adeniyi on +44 7823 782762 for a guided tour.";
 
 const PLACEHOLDERS = new Set([

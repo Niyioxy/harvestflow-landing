@@ -1551,6 +1551,7 @@ async function handleSubmit(e) {
     website:     document.getElementById('website').value,
     signup_source:       (window.hfSource || {}).src || '',
     signup_landing_path: (window.hfSource || {}).from || '',
+    time_zone: (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(),
   };
   try {
     const res = await fetch('/api/register', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data) });

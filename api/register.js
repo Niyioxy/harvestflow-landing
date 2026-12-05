@@ -7,7 +7,7 @@
 //   5. Notify Adeniyi via WhatsApp
 //   6. Return success
 
-import { checkSignup } from "./_signupCheck.js";
+import { checkSignup, cleanTimeZone } from "./_signupCheck.js";
 
 const SUPABASE_URL = process.env.SUPABASE_URL || "https://nrmzymcechakavgyplvg.supabase.co";
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
@@ -24,6 +24,7 @@ const EBULKSMS_APIKEY = process.env.EBULKSMS_APIKEY;
 const ADENIYI_WHATSAPP = "447823782762";// Adeniyi's number in international format
 const APP_URL = "https://app.harvestflows.com";
 const FROM_EMAIL = "HarvestFlow <adeniyi.tosin@harvestflows.com>";
+const SUPPORT_EMAIL = "support@harvestflows.com";
 
 // ── Supabase admin helpers ─────────────────────────────────────────────────
 const supabaseAdmin = {
@@ -116,6 +117,18 @@ const supabaseAdmin = {
     return Array.isArray(result) ? result[0] : result;
   },
 
+  // The church's time zone, from the registrant's browser, so Monday reports and
+  // reminders go out at the church's own morning. Best effort: never fails a sign-up.
+  async insertSettings(churchId, timeZone) {
+    if (!timeZone) return;
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/church_settings`, {
+      method: "POST",
+      headers: { ...serviceHeaders(), "Content-Type": "application/json", Prefer: "return=minimal" },
+      body: JSON.stringify({ church_id: churchId, timezone: timeZone }),
+    }).catch(e => ({ ok: false, text: async () => e.message }));
+    if (!res.ok) console.error("Church settings not saved:", await res.text());
+  },
+
   async insertProfile(userId, churchId, adminName, email) {
   const res = await fetch(`${SUPABASE_URL}/rest/v1/profiles`, {
     method: "POST",
@@ -193,8 +206,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
       </p>
 
       <p style="font-size:14px;color:#94A3B8;line-height:1.7;margin:0 0 28px;">
-        Every soul that responds at your outreach deserves to be followed up, discipled,
-        and retained. HarvestFlow is your system to make sure none of them are forgotten.
+        Every first-timer, new convert and member deserves to be known, followed up and
+        discipled. HarvestFlow helps your team make sure none of them are forgotten.
       </p>
 
       <!-- CTA Button -->
@@ -203,13 +216,13 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
           style="display:inline-block;background:#E8A020;color:#000;
           font-size:15px;font-weight:700;padding:16px 40px;border-radius:12px;
           text-decoration:none;box-shadow:0 8px 32px rgba(232,160,32,0.35);">
-          Access Your Workspace →
+          Sign in and choose a password →
         </a>
       </div>
 
-      <p style="font-size:12px;color:#334155;text-align:center;margin:0 0 28px;">
-        This link will log you in automatically. It expires in 24 hours.<br>
-        After logging in, you can set a password from your account settings.
+      <p style="font-size:12px;color:#94A3B8;text-align:center;margin:0 0 28px;line-height:1.6;">
+        This button signs you in once and then asks you to choose a password.<br>
+        If it has expired, go to app.harvestflows.com, click <em>Forgot password?</em> and enter this email.
       </p>
 
       <!-- Divider -->
@@ -225,8 +238,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">1</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Add your outreach event</div>
-            <div style="font-size:12px;color:#475569;">Go to Outreaches → Add Crusade</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Add your members</div>
+            <div style="font-size:12px;color:#94A3B8;">Members → Add, or import your list from a spreadsheet</div>
           </div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -234,8 +247,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">2</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Register your first convert</div>
-            <div style="font-size:12px;color:#475569;">Use voice registration or fill the form manually</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Set your services and print your QR poster</div>
+            <div style="font-size:12px;color:#94A3B8;">First-timers scan it on Sunday and land straight in your follow-up list</div>
           </div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -243,8 +256,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">3</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Add your follow-up workers</div>
-            <div style="font-size:12px;color:#475569;">Contact us and we'll add your team members</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Invite your team</div>
+            <div style="font-size:12px;color:#94A3B8;">Manage Team → Invite User: each person gets an email to choose their own password</div>
           </div>
         </div>
       </div>
@@ -253,7 +266,7 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
       <div style="height:1px;background:#1A2540;margin:28px 0;"></div>
 
       <p style="font-size:13px;color:#475569;line-height:1.7;margin:0;">
-        Need help? Reply to this email or WhatsApp Adeniyi directly at
+        Need help? Reply to this email, write to ${SUPPORT_EMAIL}, or WhatsApp Adeniyi directly at
         <a href="https://wa.me/447823782762" style="color:#E8A020;text-decoration:none;">+44 7823 782762</a>.
         We're here to make sure your church gets the most out of HarvestFlow.
       </p>
@@ -281,7 +294,7 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
 // The WhatsApp goes from the eBulkSMS-linked number, which may be Adeniyi's own,
 // so an email copy goes too. Never throws: a registration never fails over it.
 const ALERT_EMAIL = process.env.NEW_CHURCH_ALERT_EMAIL || "adeniyi.tosin@harvestflows.com";
-async function notifyAdeniyi(churchName, adminName, email, location, size, found, phone) {
+async function notifyAdeniyi(churchName, adminName, email, location, size, found, phone, timeZone) {
   const message =
     `🎉 New HarvestFlow Registration!\n\n` +
     `Church: ${churchName}\n` +
@@ -289,6 +302,7 @@ async function notifyAdeniyi(churchName, adminName, email, location, size, found
     `Email: ${email}\n` +
     `Phone: ${phone || "Not given"}\n` +
     `Location: ${location}\n` +
+    `Time zone: ${timeZone || "Not known (Monday emails use UK time until set)"}\n` +
     `Size: ${size || "Not specified"}\n` +
     `Found us: ${found || "Not known"}\n\n` +
     `Workspace has been auto-provisioned. Welcome email sent.`;
@@ -328,6 +342,7 @@ export default async function handler(req, res) {
   const signup_source = plain(req.body?.signup_source, 100);
   const signup_landing_path = plain(req.body?.signup_landing_path, 200);
   const heard_about = plain(req.body?.heard_about, 60);
+  const time_zone = cleanTimeZone(req.body?.time_zone);
 
   // A real church, a real person, a way to reach them (api/_signupCheck.js)
   const checked = checkSignup(req.body);
@@ -347,7 +362,7 @@ export default async function handler(req, res) {
       if (e.emailExists) {
         return res.status(409).json({
           success: false,
-          error: "An account with this email already exists. Please sign in instead, or contact us if you need help accessing it.",
+          error: `This email already has a HarvestFlow login. Sign in at app.harvestflows.com (use Forgot password if you need to), or email ${SUPPORT_EMAIL} for help.`,
         });
       }
       throw e;
@@ -361,8 +376,9 @@ export default async function handler(req, res) {
     });
     created.churchId = church.id;
 
-    // 3. Create profile record
+    // 3. Create profile record, and the church's settings
     await supabaseAdmin.insertProfile(user.id, church.id, admin_name, email);
+    await supabaseAdmin.insertSettings(church.id, time_zone);
 
     // 4. Generate magic link
     const magicLink = await supabaseAdmin.generateMagicLink(email);
@@ -374,7 +390,7 @@ export default async function handler(req, res) {
     // 6. Notify Adeniyi. Awaited: a function can be stopped as soon as it replies,
     // which cut unawaited alerts off. It never throws.
     await notifyAdeniyi(church_name, admin_name, email, location, size,
-      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "), phone);
+      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "), phone, time_zone);
 
     return res.status(200).json({ success: true });
   } catch (error) {
@@ -384,7 +400,7 @@ export default async function handler(req, res) {
     if (created.userId) await supabaseAdmin.remove(`/auth/v1/admin/users/${encodeURIComponent(created.userId)}`);
     return res.status(500).json({
       success: false,
-      error: "Something went wrong. Please email adeniyi.tosin@harvestflows.com directly.",
+      error: `Something went wrong and your church wasn't registered. Please try again in a minute, or email ${SUPPORT_EMAIL}.`,
     });
   }
 }
