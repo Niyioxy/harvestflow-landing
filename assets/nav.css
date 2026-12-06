@@ -1,0 +1,55 @@
+/* The site's top bar, the same on every page (markup in each page, menu in nav.js).
+   Wide screens: logo, links, Sign in, Register free. Below 1024px the links fold
+   into a menu under the bar, and Register free stays visible beside the menu button.
+   Colours are fixed here (not page variables) because the blog, served from the app,
+   uses the same bar with its own stylesheet. */
+nav.top{position:sticky;top:0;z-index:1000;display:flex;align-items:center;gap:24px;
+  height:68px;padding:0 6%;background:rgba(6,15,30,.92);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border-bottom:1px solid #1A2540;transition:background .3s,box-shadow .3s;}
+nav.top.scrolled{background:rgba(4,12,24,.97);box-shadow:0 8px 32px rgba(0,0,0,.35);}
+
+nav.top .logo{display:inline-flex;align-items:center;gap:10px;margin-right:auto;flex-shrink:0;
+  color:#F1F5F9;text-decoration:none;font-family:'DM Sans',sans-serif;
+  font-size:19px;font-weight:700;letter-spacing:-.01em;white-space:nowrap;}
+nav.top .logo img{display:block;}
+
+nav.top .links{display:flex;align-items:center;gap:2px;}
+nav.top .links a{position:relative;color:#94A3B8;text-decoration:none;font-family:'DM Sans',sans-serif;
+  font-size:14px;font-weight:500;line-height:1;padding:10px 12px;border-radius:8px;white-space:nowrap;
+  transition:color .15s,background-color .15s;}
+nav.top .links a:hover,nav.top .links a:focus-visible{color:#F1F5F9;background:rgba(148,163,184,.08);}
+nav.top .links a[aria-current="page"],nav.top .links a.nav-active{color:#F1F5F9;}
+nav.top .links a[aria-current="page"]::after,nav.top .links a.nav-active::after{content:'';position:absolute;
+  left:12px;right:12px;bottom:3px;height:2px;border-radius:2px;background:#E8A020;}
+nav.top .links .signin{margin-left:17px;color:#F1F5F9;}
+nav.top .links .signin::before{content:'';position:absolute;left:-9px;top:9px;bottom:9px;width:1px;background:#1A2540;}
+
+nav.top .actions{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+nav.top .nav-cta{display:inline-flex;align-items:center;background:#E8A020;color:#040C18;
+  font-family:'DM Sans',sans-serif;font-size:14px;font-weight:700;line-height:1;text-decoration:none;
+  padding:11px 18px;border-radius:9px;white-space:nowrap;transition:background-color .15s,transform .15s;}
+nav.top .nav-cta:hover{background:#F5B84A;transform:translateY(-1px);}
+nav.top a:focus-visible,nav.top button:focus-visible{outline:2px solid #E8A020;outline-offset:2px;}
+
+nav.top .menu{display:none;align-items:center;justify-content:center;width:42px;height:42px;padding:0;
+  background:none;border:1px solid #1A2540;border-radius:9px;color:#F1F5F9;cursor:pointer;}
+nav.top .menu .close,nav.top.open .menu .open{display:none;}
+nav.top.open .menu .close{display:block;}
+
+@media (max-width:1023px){
+  nav.top{gap:12px;padding:0 5%;}
+  nav.top .menu{display:inline-flex;}
+  nav.top .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    gap:2px;padding:10px 5% 18px;background:#060F1E;border-bottom:1px solid #1A2540;
+    box-shadow:0 18px 36px rgba(0,0,0,.4);max-height:calc(100vh - 68px);overflow-y:auto;}
+  nav.top.open .links{display:flex;}
+  nav.top .links a{font-size:16px;padding:14px 12px;}
+  nav.top .links a[aria-current="page"]::after,nav.top .links a.nav-active::after{left:0;right:auto;top:12px;bottom:12px;width:3px;height:auto;}
+  nav.top .links .signin{margin:8px 0 0;padding-top:20px;border-top:1px solid #1A2540;border-radius:0;}
+  nav.top .links .signin::before{display:none;}
+}
+@media (max-width:380px){
+  nav.top .logo{font-size:17px;gap:8px;}
+  nav.top .nav-cta{padding:10px 13px;font-size:13px;}
+}

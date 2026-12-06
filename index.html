@@ -97,37 +97,8 @@ body{background:var(--dark);color:var(--white);font-family:'DM Sans',sans-serif;
   font-size:20px;line-height:1;padding:0 4px;opacity:.65;transition:opacity .2s;}
 .urgency-close:hover{opacity:1;}
 
-/* ── Nav ───────────────────────────────────────────────────────────── */
-nav{position:fixed;top:36px;left:0;right:0;z-index:1000;
-  display:flex;align-items:center;justify-content:space-between;gap:40px;
-  padding:14px 7%;background:rgba(4,12,24,.85);backdrop-filter:blur(12px);
-  border-bottom:1px solid rgba(232,160,32,.1);transition:all .3s;
-  box-shadow:0 2px 20px rgba(0,0,0,.2);}
-nav.scrolled{background:rgba(4,12,24,.97);box-shadow:0 4px 32px rgba(0,0,0,.4);}
-.nav-logo{display:flex;align-items:center;gap:10px;text-decoration:none;transition:filter .2s;
-  margin-right:auto;flex-shrink:0;}
-.nav-logo:hover{filter:drop-shadow(0 0 8px rgba(232,160,32,.45));}
-.nav-logo span{font-family:'Playfair Display',serif;font-size:22px;font-weight:800;color:var(--gold);}
-.nav-links{display:flex;align-items:center;gap:24px;margin-left:40px;}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;
-  transition:color .2s;position:relative;padding-bottom:2px;}
-.nav-links a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1.5px;
-  background:var(--gold);transition:width .25s ease;}
-.nav-links a:hover{color:#f1f5f9;}
-.nav-links a:hover::after{width:100%;}
-.nav-links a.nav-active{color:#f1f5f9;font-weight:600;}
-.nav-links a.nav-active::after{width:100%;}
-/* Register pill */
-a.nav-register{border:1px solid #E8A020;border-radius:20px;padding:6px 16px;
-  color:#E8A020 !important;transition:background .2s,color .2s !important;}
-a.nav-register::after{display:none !important;}
-a.nav-register:hover{background:#E8A020;color:#000 !important;}
-/* Sign-in ghost button */
-.nav-signin-btn{font-size:13px;color:#f1f5f9;text-decoration:none;
-  border:1px solid #1a2540;border-radius:20px;padding:7px 18px;transition:all .2s;}
-.nav-signin-btn::after{display:none !important;}
-.nav-signin-btn:hover{border-color:#E8A020;color:#E8A020;}
-.hamburger{display:none;background:none;border:none;cursor:pointer;color:var(--white);}
+/* ── Nav (assets/nav.css): here it sits under the beta banner ───────── */
+nav.top#nav{position:fixed;top:36px;left:0;right:0;transition:background .3s,box-shadow .3s,top .2s;}
 
 /* ── HERO ──────────────────────────────────────────────────────────── */
 .hero{min-height:100vh;display:flex;align-items:center;
@@ -502,11 +473,6 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
   .footer-inner{grid-template-columns:1fr;}
 }
 @media(max-width:640px){
-  .nav-links{display:none;}
-  .hamburger{display:block;}
-  .nav-links.open{display:flex;flex-direction:column;position:fixed;
-    top:56px;left:0;right:0;background:var(--navy);
-    border-bottom:1px solid var(--border);padding:20px;gap:16px;z-index:99;}
   .fgrid{grid-template-columns:1fr;}
   .steps-grid{grid-template-columns:1fr;}
   .fgr{grid-template-columns:1fr;}
@@ -574,6 +540,8 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
   .barnabas-hero-card{max-width:100%;}
 }
 </style>
+<link rel="stylesheet" href="/assets/nav.css">
+<script defer src="/assets/nav.js"></script>
 <!-- Visit counts (Vercel Web Analytics: no cookies) and where registrations come from -->
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -603,29 +571,20 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
 </div>
 
 <!-- NAV -->
-<nav id="nav">
-  <a class="nav-logo" href="#home">
-    <img src="/assets/icon.svg" width="28" height="28" alt="">
-    <span>HarvestFlow</span>
-  </a>
-  <div class="nav-links" id="navLinks">
+<nav class="top" id="nav" aria-label="Main">
+  <a class="logo" href="#home"><img src="/assets/icon.svg" width="28" height="28" alt="">HarvestFlow</a>
+  <div class="links" id="navLinks">
     <a href="#features">Features</a>
-    <a href="#membership">Membership</a>
-    <a href="#how">How It Works</a>
+    <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
-    <a href="#compare">Compare</a>
-    <a href="#faq">FAQ</a>
     <a href="/songflow">Songflow</a>
-    <a href="https://www.harvestflows.com/blog">Blog</a>
-    <a href="#register" class="nav-register">Get Started</a>
-    <a href="mailto:adeniyi.tosin@harvestflows.com">Contact</a>
-    <a href="https://app.harvestflows.com" class="nav-signin-btn">Sign In</a>
+    <a href="/blog">Blog</a>
+    <a class="signin" href="https://app.harvestflows.com">Sign in</a>
   </div>
-  <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')" aria-label="Toggle navigation menu">
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-      <path d="M3 12h18 M3 6h18 M3 18h18"/>
-    </svg>
-  </button>
+  <div class="actions">
+    <a class="nav-cta" href="#register">Register free</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg class="open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
 </nav>
 
 <!-- HERO -->
@@ -1402,17 +1361,11 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
 </script>
 
 <script>
-// Nav scroll
-const navEl = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  navEl.classList.toggle('scrolled', window.scrollY > 60);
-}, { passive: true });
-
 // Active section highlight
 const sectionIds = ['home','features','how','pricing','compare','faq','register'];
 const navLinkMap = {};
 sectionIds.forEach(id => {
-  const link = document.querySelector(`.nav-links a[href="#${id}"]`);
+  const link = document.querySelector(`#navLinks a[href="#${id}"]`);
   if (link) navLinkMap[id] = link;
 });
 const activeObs = new IntersectionObserver(entries => {
@@ -1597,7 +1550,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
     e.preventDefault();
     const t = document.querySelector(a.getAttribute('href'));
-    if (t) { t.scrollIntoView({ behavior:'smooth' }); document.getElementById('navLinks').classList.remove('open'); }
+    if (t) { t.scrollIntoView({ behavior:'smooth' }); document.getElementById('nav').classList.remove('open'); }
   });
 });
 

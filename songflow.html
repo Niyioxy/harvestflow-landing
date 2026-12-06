@@ -22,6 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="/assets/page.css">
+<link rel="stylesheet" href="/assets/nav.css">
+<script defer src="/assets/nav.js"></script>
 <style>
 .dl-box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px 24px;margin-top:8px;}
 .dl-box .meta{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:14px;font-size:14px;color:var(--muted);}
@@ -92,14 +94,19 @@ pre{background:var(--card);border:1px solid var(--border);border-radius:10px;pad
 <script defer src="/assets/source.js"></script>
 </head>
 <body>
-<nav class="top">
+<nav class="top" id="nav" aria-label="Main">
   <a class="logo" href="/"><img src="/assets/icon.svg" width="28" height="28" alt="">HarvestFlow</a>
-  <div class="links">
+  <div class="links" id="navLinks">
     <a href="/features">Features</a>
-    <a href="/songflow">Songflow</a>
+    <a href="/#how">How it works</a>
+    <a href="/pricing">Pricing</a>
+    <a href="/songflow" aria-current="page">Songflow</a>
     <a href="/blog">Blog</a>
-    <a href="https://app.harvestflows.com">Sign in</a>
-    <a class="btn" href="/#register">Register free</a>
+    <a class="signin" href="https://app.harvestflows.com">Sign in</a>
+  </div>
+  <div class="actions">
+    <a class="nav-cta" href="/#register">Register free</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu"><svg class="open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
 </nav>
 
