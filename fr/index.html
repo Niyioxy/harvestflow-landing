@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<!-- Built by scripts/build-fr.mjs from the English page. Do not edit here. -->
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HarvestFlow : logiciel de suivi des convertis et de discipulat</title>
+<meta name="description" content="Gratuit pendant la bêta : suivez chaque converti, de l’évangélisation au discipulat, et chaque membre grâce aux présences, aux cellules et au soin pastoral.">
+<meta name="author" content="HarvestFlow">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="nzbjD1C8msDrhVgLmH7yIHfyNuTeOmtz6dIKQFV6iFo" />
+<meta name="theme-color" content="#E8A020">
+<link rel="canonical" href="https://www.harvestflows.com/fr">
+<link rel="alternate" hreflang="en" href="https://www.harvestflows.com/">
+<link rel="alternate" hreflang="fr" href="https://www.harvestflows.com/fr">
+<link rel="alternate" hreflang="x-default" href="https://www.harvestflows.com/">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.harvestflows.com/fr">
+<meta property="og:title" content="HarvestFlow : logiciel de suivi des convertis et de discipulat">
+<meta property="og:description" content="Suivez chaque converti, de l’appel à l’autel au discipulat, avec un suivi automatisé et des tableaux de bord. Gratuit pendant la bêta.">
+<meta property="og:image" content="https://www.harvestflows.com/assets/og-image.png">
+<meta property="og:image:alt" content="HarvestFlow : logiciel de suivi des convertis et de discipulat, gratuit pendant la bêta">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="HarvestFlow">
+<meta property="og:locale" content="fr_FR">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://www.harvestflows.com/fr">
+<meta name="twitter:title" content="HarvestFlow : logiciel de suivi des convertis et de discipulat">
+<meta name="twitter:description" content="Suivez chaque converti, de l’appel à l’autel au discipulat. Gratuit pour les églises pendant la bêta.">
+<meta name="twitter:image" content="https://www.harvestflows.com/assets/og-image.png">
+<!-- Favicons -->
+<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/assets/favicon-192.png">
+<!-- Meta Pixel Code -->
+<script>
+// Meta Pixel loads only after the visitor accepts it in the cookie banner
+window.hfLoadPixel = function () {
+  if (window.fbq) return;
+  !function(f,b,e,v,n,t,s){n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2628732390526731');
+  fbq('track', 'PageView');
+};
+try { if (localStorage.getItem('hf-consent') === 'yes') window.hfLoadPixel(); } catch (e) {}
+</script>
+<!-- End Meta Pixel Code -->
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&display=swap"></noscript>
+<style>
+:root {
+  --gold:#E8A020; --gold-light:#F5B84A; --gold-dim:rgba(232,160,32,0.1);
+  --dark:#040C18; --navy:#060F1E; --card:#0D1526; --border:#1A2540;
+  --muted:#8393ab; --dim:#7a89a1; --white:#F1F5F9;
+  --green:#4ADE80; --blue:#60A5FA; --purple:#A78BFA;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--dark);color:var(--white);font-family:'DM Sans',sans-serif;overflow-x:hidden;line-height:1.6;}
+::-webkit-scrollbar{width:4px;}
+::-webkit-scrollbar-track{background:var(--dark);}
+::-webkit-scrollbar-thumb{background:var(--border);border-radius:4px;}
+
+/* ── Keyframes ─────────────────────────────────────────────────────── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:translateY(0)}}
+@keyframes riseIn{from{transform:translateY(18px)}to{transform:translateY(0)}}
+@keyframes fadeLeft{from{opacity:0;transform:translateX(48px)}to{opacity:1;transform:translateX(0)}}
+@keyframes shimmer{0%{background-position:-400% center}100%{background-position:400% center}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@keyframes floatAlt{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-10px) rotate(2deg)}}
+@keyframes rotateSlow{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes rotateReverse{from{transform:translate(-50%,-50%) rotate(0deg)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
+@keyframes pulse{0%,100%{opacity:.15;transform:scale(1)}50%{opacity:.5;transform:scale(1.1)}}
+@keyframes beam{0%{opacity:0;transform:scaleX(0)}50%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(0)}}
+@keyframes particleFly{0%{transform:translateY(0) scale(1);opacity:.6}100%{transform:translateY(-130px) scale(0);opacity:0}}
+@keyframes glowPulse{0%,100%{box-shadow:0 0 30px rgba(232,160,32,.1)}50%{box-shadow:0 0 70px rgba(232,160,32,.35),0 0 140px rgba(232,160,32,.1)}}
+@keyframes marqueeScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes morphBlob{0%,100%{border-radius:60% 40% 70% 30%/50% 60% 40% 50%}33%{border-radius:40% 60% 30% 70%/60% 40% 60% 40%}66%{border-radius:70% 30% 50% 50%/40% 70% 30% 60%}}
+@keyframes lineGrow{from{width:0}to{width:100%}}
+@keyframes blink{0%,80%,100%{opacity:.3;transform:scale(.6)}40%{opacity:1;transform:scale(1.2)}}
+@keyframes countIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@keyframes gradientShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes supportPulse{0%{box-shadow:0 0 0 0 rgba(232,160,32,.4)}70%{box-shadow:0 0 0 12px rgba(232,160,32,0)}100%{box-shadow:0 0 0 0 rgba(232,160,32,0)}}
+
+/* ── Support Widget Pulse ──────────────────────────────────────────── */
+.hf-bubble{animation:supportPulse 2s infinite !important;}
+
+/* ── Urgency Banner ────────────────────────────────────────────────── */
+.urgency-banner{position:fixed;top:0;left:0;right:0;z-index:1001;
+  background:#060F1E;border-bottom:1px solid rgba(232,160,32,.3);
+  padding:8px 48px 8px 16px;text-align:center;font-size:12px;
+  color:#E8A020;display:flex;align-items:center;justify-content:center;
+  height:36px;line-height:1.3;}
+.urgency-close{position:absolute;right:16px;top:50%;transform:translateY(-50%);
+  background:none;border:none;color:#E8A020;cursor:pointer;
+  font-size:20px;line-height:1;padding:0 4px;opacity:.65;transition:opacity .2s;}
+.urgency-close:hover{opacity:1;}
+
+/* ── Nav (assets/nav.css): here it sits under the beta banner ───────── */
+nav.top#nav{position:fixed;top:36px;left:0;right:0;transition:background .3s,box-shadow .3s,top .2s;}
+
+/* ── HERO ──────────────────────────────────────────────────────────── */
+.hero{min-height:100vh;display:flex;align-items:center;
+  padding:120px 7% 80px;position:relative;overflow:hidden;}
+.hero-left{flex:1;max-width:580px;position:relative;z-index:2;}
+.hero-right{flex:1;display:flex;align-items:center;justify-content:flex-end;
+  position:relative;z-index:2;padding-left:40px;}
+
+/* Background effects */
+.hero-bg-glow{position:absolute;width:900px;height:900px;border-radius:50%;
+  top:50%;right:-200px;transform:translateY(-50%);
+  background:radial-gradient(circle,rgba(232,160,32,.06) 0%,transparent 65%);
+  pointer-events:none;}
+.orbit{position:absolute;border-radius:50%;border:1px solid rgba(232,160,32,.05);
+  top:50%;left:50%;}
+.particle{position:absolute;border-radius:50%;background:var(--gold);}
+
+/* Corner accents */
+.corner-tl{position:absolute;top:0;left:0;}
+.corner-br{position:absolute;bottom:0;right:0;}
+
+.badge{display:inline-flex;align-items:center;gap:8px;
+  background:var(--gold-dim);border:1px solid rgba(232,160,32,.2);
+  padding:7px 16px;border-radius:100px;font-size:12px;color:var(--gold);
+  font-weight:600;margin-bottom:24px;letter-spacing:.04em;
+  animation:riseIn .6s ease both;}
+.badge-live{width:7px;height:7px;border-radius:50%;background:var(--green);
+  animation:pulse 2s ease-in-out infinite;flex-shrink:0;}
+
+.hero h1{font-family:'Playfair Display',serif;
+  font-size:clamp(42px,6vw,76px);font-weight:900;
+  line-height:1.05;letter-spacing:-.02em;margin-bottom:22px;
+  animation:riseIn .6s ease both;}
+.hero h1 .line2{display:block;}
+.hero h1 .h1-kicker{display:block;font-family:'DM Sans',sans-serif;font-size:13px;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--muted);line-height:1.4;margin-bottom:14px;}
+
+.gold-shimmer{background:linear-gradient(135deg,#E8A020,#F5B84A,#FFC850,#F5B84A,#E8A020);
+  background-size:300% auto;-webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;animation:shimmer 5s linear infinite;}
+
+.hero-sub{font-size:clamp(15px,1.8vw,18px);color:var(--muted);
+  max-width:480px;line-height:1.8;font-weight:300;margin-bottom:36px;
+  animation:riseIn .6s ease both;}
+
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:52px;
+  animation:riseIn .6s ease both;}
+.btn-p{background:var(--gold);color:#000;padding:14px 28px;border-radius:10px;
+  font-size:14px;font-weight:700;text-decoration:none;display:inline-flex;
+  align-items:center;gap:8px;transition:all .25s;
+  box-shadow:0 8px 36px rgba(232,160,32,.35);}
+.btn-p:hover{transform:translateY(-3px);box-shadow:0 16px 56px rgba(232,160,32,.5);}
+.btn-g{background:transparent;color:var(--white);padding:14px 28px;border-radius:10px;
+  font-size:14px;font-weight:500;text-decoration:none;border:1px solid var(--border);
+  display:inline-flex;align-items:center;gap:8px;transition:all .25s;}
+.btn-g:hover{border-color:var(--gold);color:var(--gold);}
+
+/* Stats - left aligned */
+.stats{display:flex;gap:0;animation:riseIn .6s ease both;
+  border:1px solid var(--border);border-radius:14px;
+  background:rgba(13,21,38,.6);backdrop-filter:blur(12px);
+  overflow:hidden;width:fit-content;}
+.stat{padding:18px 28px;text-align:left;position:relative;}
+.stat+.stat::before{content:'';position:absolute;left:0;top:20%;bottom:20%;
+  width:1px;background:var(--border);}
+.stat .n{font-family:'Playfair Display',serif;font-size:30px;font-weight:900;
+  color:var(--gold);display:block;line-height:1;}
+.stat .l{font-size:10px;color:var(--muted);text-transform:uppercase;
+  letter-spacing:.07em;margin-top:5px;display:block;}
+
+/* ── HERO MOCKUP BROWSER ──────────────────────────────────────────── */
+@keyframes mockupSlideIn{from{opacity:0;transform:translateX(60px)}to{opacity:1;transform:translateX(0)}}
+@keyframes convertFadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes typeCursor{0%,100%{opacity:1}50%{opacity:0}}
+
+.mockup-browser{width:100%;max-width:480px;background:#0d1526;
+  border:1px solid #1a2540;border-radius:16px;overflow:hidden;
+  box-shadow:0 40px 100px rgba(0,0,0,.7),0 0 0 1px rgba(232,160,32,.08);
+  animation:mockupSlideIn .9s cubic-bezier(.16,1,.3,1) .3s both;}
+.mockup-chrome{background:#060F1E;padding:11px 16px;display:flex;
+  align-items:center;gap:10px;border-bottom:1px solid #1a2540;}
+.mockup-dots{display:flex;gap:6px;}
+.mockup-dot{width:12px;height:12px;border-radius:50%;display:block;flex-shrink:0;}
+.mockup-urlbar{flex:1;background:#0d1526;border:1px solid #1a2540;
+  border-radius:6px;padding:4px 10px;font-size:10px;color:var(--muted);}
+.mock-nav{background:#060F1E;padding:10px 16px;
+  display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid #1a2540;}
+.mock-logo{font-family:'Playfair Display',serif;font-size:14px;
+  font-weight:800;color:#E8A020;}
+.mock-nav-avatar{width:28px;height:28px;border-radius:50%;background:#E8A020;
+  color:#000;font-size:9px;font-weight:800;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.mock-stats{display:grid;grid-template-columns:repeat(4,1fr);
+  gap:7px;padding:12px 14px;}
+.mock-stat-card{background:#060F1E;border:1px solid #1a2540;
+  border-radius:10px;padding:10px 6px;text-align:center;
+  display:flex;flex-direction:column;align-items:center;gap:2px;}
+.mock-stat-icon{font-size:13px;line-height:1;}
+.mock-stat-num{font-family:'Playfair Display',serif;font-size:18px;
+  font-weight:900;color:#E8A020;line-height:1.1;}
+.mock-stat-label{font-size:7.5px;color:var(--muted);line-height:1.3;text-align:center;}
+.mock-section{padding:12px 14px;border-top:1px solid #1a2540;}
+.mock-section-title{font-size:11px;font-weight:700;color:#F1F5F9;margin-bottom:10px;}
+.mock-converts{display:flex;flex-direction:column;gap:7px;}
+.mock-convert-row{display:flex;align-items:center;gap:9px;
+  background:#060F1E;border:1px solid #1a2540;border-radius:8px;
+  padding:8px 10px;opacity:0;animation:convertFadeIn .5s ease both;}
+.mock-avatar-circle{width:30px;height:30px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-size:9px;font-weight:800;color:#fff;flex-shrink:0;}
+.mock-convert-info{flex:1;min-width:0;}
+.mock-convert-name{font-size:11px;font-weight:600;color:#F1F5F9;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.mock-convert-location{font-size:9px;color:var(--muted);}
+.mock-badge-new{font-size:9px;font-weight:700;padding:3px 8px;
+  border-radius:10px;flex-shrink:0;}
+.mock-badge-new.active{background:#052E16;color:#4ade80;}
+.mock-badge-new.irregular{background:#422006;color:#FBBF24;}
+.mock-milestone{display:flex;align-items:center;}
+.mock-ms-step{display:flex;flex-direction:column;align-items:center;
+  gap:4px;font-size:8.5px;flex:0 0 auto;}
+.mock-ms-step.done{color:#4ade80;}
+.mock-ms-step.pending{color:var(--muted);}
+.mock-ms-dot{width:16px;height:16px;border-radius:50%;border:2px solid;
+  display:flex;align-items:center;justify-content:center;font-size:9px;}
+.mock-ms-dot.done{background:#E8A020;border-color:#E8A020;color:#000;}
+.mock-ms-dot.done::after{content:'✓';}
+.mock-ms-dot.pending{background:transparent;border-color:#1a2540;}
+.mock-ms-line{flex:1;height:2px;margin-bottom:16px;}
+.mock-ms-line.done{background:#E8A020;}
+.mock-ms-line.pending{background:#1a2540;}
+#typing-name::after{content:'|';animation:typeCursor .7s ease-in-out infinite;
+  color:#E8A020;font-weight:300;}
+
+/* ── MARQUEE ───────────────────────────────────────────────────────── */
+.marquee-wrap{padding:16px 0;background:rgba(232,160,32,.05);
+  border-top:1px solid rgba(232,160,32,.1);border-bottom:1px solid rgba(232,160,32,.1);
+  overflow:hidden;white-space:nowrap;}
+.marquee-track{display:inline-flex;animation:marqueeScroll 28s linear infinite;}
+.marquee-item{display:inline-flex;align-items:center;gap:8px;padding:0 28px;
+  font-size:11px;font-weight:600;color:var(--gold);letter-spacing:.07em;
+  text-transform:uppercase;opacity:.8;}
+
+/* ── SECTIONS ──────────────────────────────────────────────────────── */
+section{padding:96px 7%;}
+.section-header{margin-bottom:56px;}
+.stag{display:inline-flex;align-items:center;gap:6px;
+  background:var(--gold-dim);border:1px solid rgba(232,160,32,.2);
+  color:var(--gold);font-size:11px;font-weight:700;padding:5px 14px;
+  border-radius:100px;letter-spacing:.07em;text-transform:uppercase;margin-bottom:14px;}
+.stitle{font-family:'Playfair Display',serif;
+  font-size:clamp(30px,4.5vw,50px);font-weight:800;
+  line-height:1.12;letter-spacing:-.01em;margin-bottom:14px;}
+.ssub{font-size:16px;color:var(--muted);max-width:520px;line-height:1.8;font-weight:300;}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(36px);
+  transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1);}
+.reveal.from-left{transform:translateX(-36px);}
+.reveal.from-right{transform:translateX(36px);}
+.reveal.visible{opacity:1 !important;transform:translate(0) !important;}
+
+/* ── PROBLEM ───────────────────────────────────────────────────────── */
+.problem{background:var(--navy);position:relative;overflow:hidden;}
+.problem-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.problem-cards{display:flex;flex-direction:column;gap:14px;}
+.pcard{background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:20px 22px;display:flex;align-items:flex-start;gap:14px;
+  transition:all .3s;position:relative;overflow:hidden;cursor:default;}
+.pcard::before{content:'';position:absolute;left:0;top:0;bottom:0;width:3px;
+  background:linear-gradient(180deg,transparent,var(--gold),transparent);
+  opacity:0;transition:opacity .3s;}
+.pcard:hover{border-color:rgba(232,160,32,.2);transform:translateX(5px);}
+.pcard:hover::before{opacity:1;}
+.pcard-ico{font-size:22px;flex-shrink:0;margin-top:1px;}
+.pcard h3{font-size:14px;font-weight:700;margin-bottom:5px;}
+.pcard p{font-size:12px;color:var(--muted);line-height:1.65;}
+
+/* ── FEATURES ──────────────────────────────────────────────────────── */
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;}
+.fcard{background:var(--card);border:1px solid var(--border);border-radius:16px;
+  padding:28px;transition:all .3s;position:relative;overflow:hidden;cursor:default;}
+.fcard::after{content:'';position:absolute;inset:0;
+  background:radial-gradient(circle at var(--mx,50%) var(--my,50%),rgba(232,160,32,.07) 0%,transparent 55%);
+  opacity:0;transition:opacity .3s;pointer-events:none;}
+.fcard:hover::after{opacity:1;}
+.fcard:hover{transform:translateY(-6px);border-color:rgba(232,160,32,.18);
+  box-shadow:0 24px 60px rgba(0,0,0,.4);}
+.ficon{width:48px;height:48px;border-radius:12px;background:var(--gold-dim);
+  border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;
+  justify-content:center;font-size:20px;margin-bottom:16px;transition:all .3s;}
+.fcard:hover .ficon{background:rgba(232,160,32,.18);transform:scale(1.08);}
+.fcard h3{font-family:'Playfair Display',serif;font-size:17px;font-weight:700;margin-bottom:7px;}
+.fcard p{font-size:12px;color:var(--muted);line-height:1.75;}
+.ftag{display:inline-block;margin-top:12px;font-size:9px;font-weight:700;
+  color:var(--green);background:rgba(74,222,128,.1);padding:3px 10px;
+  border-radius:100px;text-transform:uppercase;letter-spacing:.06em;}
+
+/* ── HOW IT WORKS ──────────────────────────────────────────────────── */
+.how{background:var(--navy);position:relative;overflow:hidden;}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);
+  gap:0;margin-top:52px;position:relative;}
+.step-line{position:absolute;top:29px;left:12%;right:12%;height:1px;
+  background:var(--border);}
+.step-line-fill{position:absolute;top:0;left:0;height:100%;width:0;
+  background:linear-gradient(90deg,var(--gold),rgba(232,160,32,.3));
+  transition:width 2.5s ease;border-radius:1px;}
+.step{text-align:left;padding:0 14px;position:relative;}
+.snum{width:58px;height:58px;border-radius:50%;background:var(--card);
+  border:2px solid var(--border);display:flex;align-items:center;justify-content:center;
+  font-family:'Playfair Display',serif;font-size:20px;font-weight:900;
+  color:var(--muted);margin:0 0 18px;position:relative;z-index:1;
+  transition:all .5s;}
+.snum.active{border-color:var(--gold);color:var(--gold);
+  box-shadow:0 0 28px rgba(232,160,32,.3);background:rgba(232,160,32,.08);}
+.step h3{font-family:'Playfair Display',serif;font-size:16px;font-weight:700;margin-bottom:7px;}
+.step p{font-size:12px;color:var(--muted);line-height:1.7;}
+
+/* Pipeline */
+.pipe-wrap{margin-top:72px;}
+.pipe-header{margin-bottom:28px;}
+.pipe-header h3{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;margin-bottom:6px;}
+.pipe-header p{font-size:13px;color:var(--muted);}
+.pipe-track{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;}
+.pstep{display:flex;flex-direction:column;align-items:flex-start;padding:18px 16px;
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  flex:1;min-width:90px;transition:all .3s;cursor:default;}
+.pstep:hover{border-color:rgba(232,160,32,.25);transform:translateY(-5px);
+  box-shadow:0 14px 36px rgba(0,0,0,.4);}
+.parrow{font-size:14px;color:var(--dim);padding:0 2px;align-self:center;}
+.pstep .pi{font-size:24px;margin-bottom:7px;}
+.pstep .pl{font-size:11px;font-weight:700;color:var(--white);}
+.pstep .ps{font-size:9px;color:var(--muted);margin-top:2px;}
+.pstep .pp{font-family:'Playfair Display',serif;font-size:20px;font-weight:900;margin-top:7px;}
+
+/* ── TESTIMONIAL ───────────────────────────────────────────────────── */
+.test-wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;}
+.test-left{}
+.test-right{}
+.tcard{background:var(--card);border:1px solid var(--border);border-radius:20px;
+  padding:44px;position:relative;overflow:hidden;animation:glowPulse 4s ease-in-out infinite;}
+.tcard::before{content:'"';position:absolute;top:-8px;left:28px;
+  font-family:'Playfair Display',serif;font-size:130px;color:var(--gold);
+  opacity:.07;line-height:1;pointer-events:none;}
+.tcard::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);}
+.ttext{font-family:'Playfair Display',serif;font-size:clamp(16px,2vw,21px);
+  font-style:italic;line-height:1.65;color:var(--white);margin-bottom:26px;}
+.tauthor{display:flex;align-items:center;gap:12px;}
+.tavatar{width:46px;height:46px;border-radius:50%;background:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-size:13px;font-weight:800;color:#000;flex-shrink:0;}
+
+/* Stat cards in testimonial */
+.test-stats{display:flex;flex-direction:column;gap:16px;}
+.test-stat-card{background:var(--card);border:1px solid var(--border);border-radius:14px;
+  padding:22px 24px;transition:all .3s;}
+.test-stat-card:hover{border-color:rgba(232,160,32,.2);transform:translateX(6px);}
+.tsn{font-family:'Playfair Display',serif;font-size:42px;font-weight:900;
+  color:var(--gold);line-height:1;display:block;}
+.tsl{font-size:13px;color:var(--muted);margin-top:6px;display:block;}
+
+/* ── PRICING ───────────────────────────────────────────────────────── */
+.pricing{background:var(--navy);}
+.pricing-split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+.prcard{background:var(--card);border:2px solid var(--gold);border-radius:20px;
+  padding:44px;position:relative;box-shadow:0 0 100px rgba(232,160,32,.1);}
+.prbadge{position:absolute;top:18px;right:18px;background:var(--gold);color:#000;
+  font-size:10px;font-weight:800;padding:4px 13px;border-radius:100px;
+  text-transform:uppercase;letter-spacing:.06em;}
+.prprice{font-family:'Playfair Display',serif;font-size:60px;font-weight:900;
+  color:var(--gold);line-height:1;margin:14px 0 8px;}
+.prfeatures{list-style:none;margin:24px 0 28px;}
+.prfeatures li{display:flex;align-items:center;gap:10px;font-size:13px;
+  color:var(--white);padding:9px 0;border-bottom:1px solid var(--border);}
+.prfeatures li:last-child{border-bottom:none;}
+.ck{color:var(--green);font-size:15px;flex-shrink:0;}
+
+/* Pricing left side features */
+.pricing-features{display:flex;flex-direction:column;gap:24px;}
+.pf-item{display:flex;gap:16px;align-items:flex-start;}
+.pf-icon{width:44px;height:44px;border-radius:12px;background:var(--gold-dim);
+  border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;
+  justify-content:center;font-size:18px;flex-shrink:0;}
+.pf-item h3{font-size:14px;font-weight:700;margin-bottom:4px;}
+.pf-item p{font-size:12px;color:var(--muted);line-height:1.6;}
+
+/* ── CTA ───────────────────────────────────────────────────────────── */
+.cta{position:relative;overflow:hidden;}
+.cta-glow{position:absolute;width:800px;height:800px;border-radius:50%;
+  top:50%;left:50%;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,rgba(232,160,32,.04) 0%,transparent 70%);
+  pointer-events:none;}
+.cta-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start;}
+.rform{background:var(--card);border:1px solid var(--border);border-radius:20px;
+  padding:36px;box-shadow:0 40px 100px rgba(0,0,0,.4);}
+.fgr{display:grid;grid-template-columns:1fr 1fr;gap:13px;}
+.fg{display:flex;flex-direction:column;gap:6px;}
+.fg.full{grid-column:1/-1;}
+label{font-size:10px;font-weight:700;color:var(--muted);text-transform:uppercase;
+  letter-spacing:.06em;}
+input,select,textarea{background:#060F1E;border:1px solid var(--border);
+  border-radius:9px;padding:10px 13px;color:var(--white);font-size:13px;
+  font-family:'DM Sans',sans-serif;outline:none;transition:all .2s;width:100%;}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(232,160,32,.1);}
+input::placeholder,textarea::placeholder{color:var(--dim);}
+select{appearance:none;cursor:pointer;}
+.sbtn{width:100%;padding:13px;border-radius:10px;background:var(--gold);
+  color:#000;border:none;font-size:14px;font-weight:700;
+  font-family:'DM Sans',sans-serif;cursor:pointer;margin-top:6px;
+  transition:all .25s;box-shadow:0 6px 24px rgba(232,160,32,.3);}
+.sbtn:hover{opacity:.88;transform:translateY(-2px);}
+
+/* ── FOOTER ────────────────────────────────────────────────────────── */
+#consent{position:fixed;left:16px;bottom:16px;max-width:420px;z-index:9998;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;box-shadow:0 12px 40px rgba(0,0,0,.5);font-size:13px;line-height:1.55;color:var(--white);display:none;}
+#consent p{margin:0 0 12px;}
+#consent a{color:var(--gold);}
+#consent .cbtns{display:flex;gap:10px;}
+#consent button{flex:1;padding:9px 14px;border-radius:9px;border:1px solid var(--border);background:transparent;color:var(--white);font:600 13px 'DM Sans',sans-serif;cursor:pointer;}
+#consent button.cy{background:var(--gold);border-color:var(--gold);color:#040C18;}
+@media(max-width:520px){#consent{left:10px;right:10px;bottom:10px;max-width:none;}}
+footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%;}
+.footer-inner{display:grid;grid-template-columns:1fr auto;gap:48px;align-items:start;}
+.flogo{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.flogo span{font-family:'Playfair Display',serif;font-size:20px;font-weight:800;color:var(--gold);}
+.flinks{display:flex;gap:22px;flex-wrap:wrap;}
+.flinks a{font-size:13px;color:var(--muted);text-decoration:none;transition:color .2s;}
+.flinks a:hover{color:var(--gold);}
+
+/* ── COMPARE TABLE ─────────────────────────────────────────────────── */
+.compare{background:var(--dark);}
+.compare-wrap{overflow-x:auto;margin-top:48px;}
+.compare-table{width:100%;border-collapse:collapse;border-radius:16px;overflow:hidden;border:1px solid var(--border);min-width:540px;}
+.compare-table th,.compare-table td{padding:16px 22px;text-align:left;font-size:13px;}
+.compare-th-feat{background:var(--card);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);width:32%;}
+.compare-th-bad{background:rgba(248,113,113,.08);color:#f87171;font-weight:700;font-size:14px;border-left:1px solid var(--border);}
+.compare-th-good{background:rgba(232,160,32,.08);color:var(--gold);font-weight:700;font-size:14px;border-left:1px solid var(--border);}
+.compare-table tbody tr{border-top:1px solid var(--border);}
+.compare-table tbody tr:nth-child(even){background:rgba(13,21,38,.5);}
+.compare-td-feat{font-weight:600;color:var(--white);}
+.compare-td-bad{color:#f87171;border-left:1px solid var(--border);}
+.compare-td-good{color:#4ADE80;border-left:1px solid var(--border);}
+
+/* ── FAQ ────────────────────────────────────────────────────────────── */
+.faq{background:var(--navy);}
+.faq-list{display:flex;flex-direction:column;gap:12px;max-width:780px;margin:0 auto;}
+.faq-item{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;transition:border-color .3s;cursor:pointer;}
+.faq-item.open{border-color:rgba(232,160,32,.45);}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:20px 24px;gap:16px;}
+.faq-q span{font-size:15px;font-weight:600;color:var(--white);}
+.faq-icon{width:28px;height:28px;border-radius:50%;background:var(--gold-dim);border:1px solid rgba(232,160,32,.2);display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--gold);font-size:18px;line-height:1;transition:transform .3s;}
+.faq-item.open .faq-icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);}
+.faq-a-inner{padding:16px 24px 20px;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--border);}
+.faq-item.open .faq-a{max-height:300px;}
+
+/* ── MOBILE ────────────────────────────────────────────────────────── */
+@media(max-width:1024px){
+  .hero{flex-direction:column;padding-top:100px;}
+  .hero-left{max-width:100%;text-align:center;}
+  .hero-left .badge,.hero-left .hero-sub,.hero-left .stats{margin-left:auto;margin-right:auto;}
+  .hero-left .hero-btns{justify-content:center;}
+  .hero-left .stats{justify-content:center;}
+  .hero-right{padding-left:0;padding-top:40px;justify-content:center;}
+  .mockup-browser{max-width:540px;}
+  .problem-split,.test-wrap,.pricing-split,.cta-split{grid-template-columns:1fr;}
+  .fgrid{grid-template-columns:1fr 1fr;}
+  .steps-grid{grid-template-columns:1fr 1fr;}
+  .step-line{display:none;}
+  .footer-inner{grid-template-columns:1fr;}
+}
+@media(max-width:640px){
+  .fgrid{grid-template-columns:1fr;}
+  .steps-grid{grid-template-columns:1fr;}
+  .fgr{grid-template-columns:1fr;}
+  .fg.full{grid-column:auto;}
+  .parrow{display:none;}
+  section{padding:72px 5%;}
+  .hero{padding:100px 5% 60px;}
+  .stats{flex-wrap:wrap;width:100%;}
+  .stat{flex:1;min-width:120px;}
+}
+
+/* ── Barnabas ───────────────────────────────────────────────────────────── */
+.barnabas-hero-card{display:flex;align-items:center;gap:14px;margin-top:28px;
+  background:rgba(13,21,38,0.85);border:1px solid var(--border);
+  border-radius:14px;padding:12px 16px;max-width:360px;backdrop-filter:blur(8px);}
+.barnabas-hero-img-sm{width:68px;height:auto;flex-shrink:0;border-radius:8px;animation:barnabas-float 4s ease-in-out infinite;}
+.barnabas-section{padding:80px 7%;background:var(--navy);}
+.barnabas-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;gap:64px;flex-wrap:wrap;}
+.barnabas-img-wrap{flex-shrink:0;width:240px;position:relative;}
+.barnabas-img-wrap img{width:100%;height:auto;border-radius:20px;animation:barnabas-float 3.5s ease-in-out infinite;}
+
+/* Barnabas animation keyframes */
+@keyframes barnabas-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes barnabas-glow-pulse{0%,100%{opacity:.3;transform:translateX(-50%) scaleX(1)}50%{opacity:.7;transform:translateX(-50%) scaleX(1.15)}}
+@keyframes bubble-pop{0%{opacity:0;transform:scale(.75) translateY(8px)}70%{transform:scale(1.04) translateY(-2px)}100%{opacity:1;transform:scale(1) translateY(0)}}
+@keyframes cursor-blink{0%,100%{opacity:1}50%{opacity:0}}
+
+/* Ground glow */
+.barnabas-glow-ring{position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);
+  width:160px;height:36px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(ellipse,rgba(232,160,32,.4) 0%,transparent 70%);
+  animation:barnabas-glow-pulse 3.5s ease-in-out infinite;}
+
+/* Speech bubble */
+.barnabas-bubble{position:absolute;top:-8px;left:50%;transform:translateX(-10%);
+  background:var(--card);border:1px solid rgba(232,160,32,.4);
+  border-radius:14px 14px 14px 3px;padding:12px 16px;width:230px;z-index:10;
+  box-shadow:0 8px 28px rgba(0,0,0,.5);display:none;}
+.barnabas-bubble.visible{display:block;animation:bubble-pop .4s ease both;}
+.barnabas-bubble::after{content:'';position:absolute;bottom:-9px;left:22px;
+  border-left:9px solid transparent;border-right:9px solid transparent;
+  border-top:9px solid rgba(232,160,32,.4);}
+.barnabas-bubble::before{content:'';position:absolute;bottom:-7px;left:23px;
+  border-left:8px solid transparent;border-right:8px solid transparent;
+  border-top:8px solid var(--card);z-index:1;}
+.b-text{font-family:'Playfair Display',serif;font-size:13px;font-style:italic;
+  color:var(--white);line-height:1.55;}
+.b-cursor{display:inline-block;width:2px;height:13px;background:var(--gold);
+  margin-left:2px;vertical-align:middle;animation:cursor-blink .7s step-end infinite;}
+.barnabas-content{flex:1;min-width:280px;}
+.barnabas-traits{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px;}
+.btrait{padding:6px 16px;border-radius:100px;font-size:12px;font-weight:700;}
+.btrait.enc{background:rgba(232,160,32,.12);color:#E8A020;border:1px solid rgba(232,160,32,.25);}
+.btrait.wit{background:rgba(74,222,128,.12);color:#4ADE80;border:1px solid rgba(74,222,128,.25);}
+.btrait.tec{background:rgba(96,165,250,.12);color:#60A5FA;border:1px solid rgba(96,165,250,.25);}
+.btrait.pas{background:rgba(232,121,249,.12);color:#e879f9;border:1px solid rgba(232,121,249,.25);}
+.barnabas-quote{border-left:3px solid var(--gold);padding-left:18px;margin:0 0 28px;}
+.barnabas-quote p{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--white);line-height:1.6;margin-bottom:6px;}
+.barnabas-verse{font-size:11px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;}
+@media(max-width:768px){
+  .barnabas-inner{flex-direction:column;align-items:center;text-align:center;}
+  .barnabas-traits{justify-content:center;}
+  .barnabas-quote{border-left:none;border-top:3px solid var(--gold);padding-left:0;padding-top:16px;}
+  .barnabas-img-wrap{width:180px;}
+  .barnabas-hero-card{max-width:100%;}
+}
+</style>
+<link rel="stylesheet" href="/assets/nav.css">
+<script defer src="/assets/nav.js"></script>
+<!-- Visit counts (Vercel Web Analytics: no cookies) and where registrations come from -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/assets/source.js"></script>
+<script defer src="/assets/engage.js"></script>
+<script defer src="/assets/video.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": "HarvestFlow : comment ça marche",
+  "description": "Une présentation rapide (en anglais) de HarvestFlow, le logiciel de suivi pour les églises : enregistrez les nouveaux convertis et les visiteurs, confiez chacun à un ouvrier précis, notez chaque appel et voyez qui n’a pas encore été contacté.",
+  "thumbnailUrl": ["https://i.ytimg.com/vi/OO5-mevrkNI/hqdefault.jpg"],
+  "uploadDate": "2026-11-08T16:25:48-08:00",
+  "duration": "PT1M15S",
+  "embedUrl": "https://www.youtube-nocookie.com/embed/OO5-mevrkNI",
+  "url": "https://www.youtube.com/watch?v=OO5-mevrkNI",
+  "publisher": { "@type": "Organization", "name": "HarvestFlow", "logo": { "@type": "ImageObject", "url": "https://www.harvestflows.com/assets/logo.png" } }
+}
+</script>
+</head>
+<body>
+
+<!-- URGENCY BANNER -->
+<div id="urgency-banner" class="urgency-banner">
+  <span>🌾 La bêta est ouverte : accès gratuit pour les 50 premières églises. <strong>Les places partent vite.</strong></span>
+  <button class="urgency-close" onclick="dismissBanner()" aria-label="Fermer">×</button>
+</div>
+
+<!-- NAV -->
+<nav class="top" id="nav" aria-label="Menu principal">
+  <a class="logo" href="#home"><img src="/assets/icon.svg" width="28" height="28" alt="">HarvestFlow</a>
+  <div class="links" id="navLinks">
+    <a href="#features">Fonctionnalités</a>
+    <a href="#how">Comment ça marche</a>
+    <a href="#pricing">Tarifs</a>
+    <a href="/songflow" hreflang="en">Songflow</a>
+    <a href="/blog" hreflang="en">Blog</a>
+    <a class="signin" href="https://app.harvestflows.com">Se connecter</a>
+    <a class="lang" href="/" hreflang="en" lang="en">English</a>
+  </div>
+  <div class="actions">
+    <a class="nav-cta" href="#register">S’inscrire</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Ouvrir le menu"><svg class="open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <!-- Background -->
+  <div class="hero-bg-glow"></div>
+  <div class="orbit" style="width:380px;height:380px;animation:rotateSlow 24s linear infinite"></div>
+  <div class="orbit" style="width:600px;height:600px;opacity:.4;animation:rotateReverse 36s linear infinite"></div>
+  <div class="orbit" style="width:820px;height:820px;opacity:.2"></div>
+  <!-- Particles -->
+  <div class="particle" style="width:4px;height:4px;opacity:.4;top:20%;left:10%;animation:particleFly 4s ease-in-out infinite"></div>
+  <div class="particle" style="width:3px;height:3px;opacity:.3;top:65%;left:90%;animation:particleFly 5s ease-in-out infinite .8s"></div>
+  <div class="particle" style="width:5px;height:5px;opacity:.2;top:35%;left:85%;animation:particleFly 3.5s ease-in-out infinite .4s"></div>
+  <div class="particle" style="width:3px;height:3px;opacity:.35;top:80%;left:20%;animation:particleFly 4.5s ease-in-out infinite 1.2s"></div>
+  <!-- Corner accents -->
+  <svg class="corner-tl" width="120" height="120" viewBox="0 0 120 120" fill="none">
+    <path d="M0 120 L0 0 L120 0" stroke="#E8A020" stroke-width="1.5" opacity=".25"/>
+  </svg>
+  <svg class="corner-br" width="120" height="120" viewBox="0 0 120 120" fill="none">
+    <path d="M120 0 L120 120 L0 120" stroke="#E8A020" stroke-width="1.5" opacity=".25"/>
+  </svg>
+
+  <!-- LEFT -->
+  <div class="hero-left">
+    <a class="badge" href="/christmas-visitors" hreflang="en" style="text-decoration:none;color:inherit"><span class="badge-live"></span> Visiteurs de Noël : préparez votre QR code d’accueil gratuit avant dimanche →</a>
+
+    <h1>
+      <span class="h1-kicker">Logiciel de suivi des convertis et de discipulat</span>
+      Semez la graine.
+      <span class="line2"><span class="gold-shimmer">Suivez la croissance.</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      HarvestFlow aide les églises du monde entier à faire de ceux qui répondent à l’appel des disciples pour la vie. Suivez chaque converti dès le premier jour (contacts, étapes, persévérance), puis gardez chaque membre en lien grâce aux registres, aux cellules et au soin pastoral.
+    </p>
+
+    <div class="hero-btns">
+      <a href="#register" class="btn-p">
+        Inscrire mon église gratuitement
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#features" class="btn-g">
+        Voir les fonctionnalités
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+      </a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="n" id="stat-converts">0</span><span class="l">Convertis</span></div>
+      <div class="stat"><span class="n" id="stat-workers">0</span><span class="l">Ouvriers</span></div>
+      <div class="stat"><span class="n" id="stat-churches">0</span><span class="l">Églises actives</span></div>
+      <div class="stat"><span class="n">100%</span><span class="l">Bêta gratuite</span></div>
+    </div>
+
+    <div class="barnabas-hero-card reveal">
+      <img src="/assets/barnabas-mascot.webp" alt="Barnabas" class="barnabas-hero-img-sm" width="68" height="102">
+      <div>
+        <div style="font-size:10px;font-weight:700;color:var(--gold);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px">Votre guide</div>
+        <div style="font-family:'Playfair Display',serif;font-size:14px;font-style:italic;color:var(--white);line-height:1.5">« Chaque âme suivie,<br>aucune oubliée. »</div>
+        <div style="font-size:11px;color:var(--muted);margin-top:5px">Barnabas, HarvestFlow</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RIGHT: Animated browser mockup -->
+  <div class="hero-right">
+    <div class="mockup-browser">
+      <!-- Browser chrome -->
+      <div class="mockup-chrome">
+        <div class="mockup-dots">
+          <span class="mockup-dot" style="background:#FF5F57"></span>
+          <span class="mockup-dot" style="background:#FEBC2E"></span>
+          <span class="mockup-dot" style="background:#28C840"></span>
+        </div>
+        <div class="mockup-urlbar">harvestflow.app/dashboard</div>
+      </div>
+      <!-- App navbar -->
+      <div class="mock-nav">
+        <span class="mock-logo">HarvestFlow</span>
+        <div class="mock-nav-avatar">AO</div>
+      </div>
+      <!-- Stats row -->
+      <div class="mock-stats">
+        <div class="mock-stat-card">
+          <span class="mock-stat-icon">🌾</span>
+          <span class="mock-stat-num">149</span>
+          <span class="mock-stat-label">Convertis</span>
+        </div>
+        <div class="mock-stat-card">
+          <span class="mock-stat-icon">✅</span>
+          <span class="mock-stat-num">87</span>
+          <span class="mock-stat-label">Contacté</span>
+        </div>
+        <div class="mock-stat-card">
+          <span class="mock-stat-icon">📞</span>
+          <span class="mock-stat-num">23</span>
+          <span class="mock-stat-label">Suivis du jour</span>
+        </div>
+        <div class="mock-stat-card">
+          <span class="mock-stat-icon">👥</span>
+          <span class="mock-stat-num">12</span>
+          <span class="mock-stat-label">Membres</span>
+        </div>
+      </div>
+      <!-- Convert list -->
+      <div class="mock-section">
+        <div class="mock-section-title">Convertis récents</div>
+        <div class="mock-converts">
+          <div class="mock-convert-row" style="animation-delay:0.8s">
+            <div class="mock-avatar-circle" style="background:#6D28D9">AO</div>
+            <div class="mock-convert-info">
+              <div class="mock-convert-name" id="typing-name">Adebimpe Ola</div>
+              <div class="mock-convert-location">Lagos, Nigeria</div>
+            </div>
+            <span class="mock-badge-new active">Actif</span>
+          </div>
+          <div class="mock-convert-row" style="animation-delay:1.1s">
+            <div class="mock-avatar-circle" style="background:#075985">EK</div>
+            <div class="mock-convert-info">
+              <div class="mock-convert-name">Emeka Kalu</div>
+              <div class="mock-convert-location">Enugu, Nigeria</div>
+            </div>
+            <span class="mock-badge-new irregular">Irrégulier</span>
+          </div>
+          <div class="mock-convert-row" style="animation-delay:1.4s">
+            <div class="mock-avatar-circle" style="background:#065F46">FS</div>
+            <div class="mock-convert-info">
+              <div class="mock-convert-name">Funmi Sule</div>
+              <div class="mock-convert-location">Abuja, Nigeria</div>
+            </div>
+            <span class="mock-badge-new active">Actif</span>
+          </div>
+        </div>
+      </div>
+      <!-- Milestone progress -->
+      <div class="mock-section" style="padding-bottom:16px">
+        <div class="mock-section-title">Étapes d’Adebimpe</div>
+        <div class="mock-milestone">
+          <div class="mock-ms-step done">
+            <div class="mock-ms-dot done"></div>
+            <span>Contacté</span>
+          </div>
+          <div class="mock-ms-line done"></div>
+          <div class="mock-ms-step done">
+            <div class="mock-ms-dot done"></div>
+            <span>Venue à l’église</span>
+          </div>
+          <div class="mock-ms-line pending"></div>
+          <div class="mock-ms-step pending">
+            <div class="mock-ms-dot pending"></div>
+            <span>Cellule</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-item">🌾 Registre des convertis ·</span>
+    <span class="marquee-item">🎙️ Enregistrement vocal ·</span>
+    <span class="marquee-item">📞 Appel en un clic ·</span>
+    <span class="marquee-item">⛪ Étapes du discipulat ·</span>
+    <span class="marquee-item">📊 Tableau de persévérance ·</span>
+    <span class="marquee-item">📱 Envoi groupé WhatsApp ·</span>
+    <span class="marquee-item">📶 Fonctionne hors ligne ·</span>
+    <span class="marquee-item">🔐 Accès selon le rôle ·</span>
+    <span class="marquee-item">📥 Export CSV ·</span>
+    <span class="marquee-item">🏟️ Plusieurs campagnes ·</span>
+    <span class="marquee-item">🌾 Registre des convertis ·</span>
+    <span class="marquee-item">🎙️ Enregistrement vocal ·</span>
+    <span class="marquee-item">📞 Appel en un clic ·</span>
+    <span class="marquee-item">⛪ Étapes du discipulat ·</span>
+    <span class="marquee-item">📊 Tableau de persévérance ·</span>
+    <span class="marquee-item">📱 Envoi groupé WhatsApp ·</span>
+    <span class="marquee-item">📶 Fonctionne hors ligne ·</span>
+    <span class="marquee-item">🔐 Accès selon le rôle ·</span>
+    <span class="marquee-item">📥 Export CSV ·</span>
+    <span class="marquee-item">🏟️ Plusieurs campagnes ·</span>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="problem" id="problem">
+  <div style="position:absolute;width:500px;height:500px;top:-100px;right:-150px;
+    background:radial-gradient(circle,rgba(232,160,32,.04) 0%,transparent 70%);
+    border-radius:50%;pointer-events:none;animation:morphBlob 14s ease-in-out infinite"></div>
+  <div class="problem-split" style="position:relative;z-index:1;">
+    <div>
+      <div class="stag reveal">Le problème</div>
+      <h2 class="stitle reveal">La plupart des églises perdent les convertis avant qu’ils deviennent disciples</h2>
+      <p class="ssub reveal" style="margin-bottom:36px">Chaque année, des milliers de personnes répondent à l’appel lors de campagnes. Sans système, la plupart ne sont jamais recontactées, jamais intégrées, jamais formées comme disciples.</p>
+      <div class="problem-cards">
+        <div class="pcard reveal"><div class="pcard-ico">📋</div><div><h3>Les listes papier se perdent</h3><p>Les fiches finissent dans une armoire, sans que personne ne s’en serve. Des noms sans suivi ne sont que des chiffres.</p></div></div>
+        <div class="pcard reveal"><div class="pcard-ico">📞</div><div><h3>Personne ne rend compte du suivi</h3><p>Les ouvriers disent avoir appelé. Les responsables ne peuvent pas le vérifier. Des convertis se perdent sans laisser de trace.</p></div></div>
+        <div class="pcard reveal"><div class="pcard-ico">📉</div><div><h3>La persévérance est invisible</h3><p>Combien de personnes de la campagne de l’an dernier sont encore à l’église ? La plupart des pasteurs l’ignorent.</p></div></div>
+        <div class="pcard reveal"><div class="pcard-ico">🔗</div><div><h3>Aucune vue d’ensemble</h3><p>De l’appel à l’autel au baptême, puis au service : impossible de savoir où en est chaque âme.</p></div></div>
+      </div>
+    </div>
+    <!-- SWAP IMAGE HERE: Replace this SVG illustration with prompt #3/#4 generated image -->
+    <div class="illustration-wrap reveal from-right" style="display:flex;align-items:center;justify-content:center;">
+      <svg width="100%" viewBox="0 0 380 460" fill="none" xmlns="http://www.w3.org/2000/svg"
+        style="max-width:380px;animation:floatAlt 7s ease-in-out infinite">
+        <!-- Glow -->
+        <ellipse cx="190" cy="230" rx="160" ry="180" fill="url(#pg)"/>
+        <defs>
+          <radialGradient id="pg" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#E8A020" stop-opacity=".05"/>
+            <stop offset="100%" stop-color="#E8A020" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <!-- Paper stack -->
+        <rect x="40" y="100" width="170" height="220" rx="10" fill="#0D1526" stroke="#222D44" stroke-width="1" transform="rotate(-7 125 210)"/>
+        <rect x="40" y="100" width="170" height="220" rx="10" fill="#0D1526" stroke="#1A2540" stroke-width="1" transform="rotate(-2 125 210)"/>
+        <rect x="40" y="100" width="170" height="220" rx="10" fill="#0D1526" stroke="#222D44" stroke-width="1"/>
+        <!-- Lines -->
+        <rect x="58" y="120" width="130" height="5" rx="2.5" fill="#1A2540"/>
+        <rect x="58" y="135" width="100" height="4" rx="2" fill="#1A2540"/>
+        <rect x="58" y="149" width="115" height="4" rx="2" fill="#1A2540"/>
+        <rect x="58" y="163" width="80" height="4" rx="2" fill="rgba(232,160,32,.2)"/>
+        <rect x="58" y="177" width="105" height="4" rx="2" fill="#1A2540"/>
+        <rect x="58" y="191" width="90" height="4" rx="2" fill="#1A2540"/>
+        <rect x="58" y="205" width="120" height="4" rx="2" fill="#1A2540"/>
+        <!-- X marks (lost data) -->
+        <text x="162" y="140" fill="#f87171" font-size="16" opacity=".5" transform="rotate(-5 170 135)">✕</text>
+        <text x="148" y="175" fill="#f87171" font-size="12" opacity=".35" transform="rotate(3 155 170)">✕</text>
+        <text x="155" y="210" fill="#f87171" font-size="14" opacity=".4" transform="rotate(-2 162 205)">✕</text>
+        <!-- Dashed arrow -->
+        <path d="M225 230 Q255 230 265 230" stroke="#E8A020" stroke-width="1.5" stroke-dasharray="4,3" opacity=".6"/>
+        <polygon points="265,226 274,230 265,234" fill="#E8A020" opacity=".6"/>
+        <!-- Phone -->
+        <rect x="272" y="148" width="78" height="152" rx="14" fill="#0D1526" stroke="#E8A020" stroke-width="1.5"/>
+        <rect x="280" y="162" width="62" height="110" rx="7" fill="#060F1E"/>
+        <!-- Screen data -->
+        <circle cx="294" cy="180" r="9" fill="#6D28D9"/>
+        <text x="288" y="184" fill="#fff" font-size="8" font-weight="700">TO</text>
+        <rect x="308" y="175" width="26" height="4" rx="2" fill="#334155"/>
+        <rect x="308" y="182" width="18" height="3" rx="1.5" fill="#1A2540"/>
+        <text x="334" y="187" fill="#4ADE80" font-size="10">✓</text>
+        <rect x="280" y="198" width="62" height="1" fill="#1A2540"/>
+        <circle cx="294" cy="215" r="9" fill="#075985"/>
+        <text x="288" y="219" fill="#fff" font-size="8" font-weight="700">OG</text>
+        <rect x="308" y="210" width="22" height="4" rx="2" fill="#334155"/>
+        <rect x="308" y="217" width="16" height="3" rx="1.5" fill="#1A2540"/>
+        <text x="334" y="222" fill="#4ADE80" font-size="10">✓</text>
+        <rect x="280" y="232" width="62" height="1" fill="#1A2540"/>
+        <circle cx="294" cy="250" r="9" fill="#064E3B"/>
+        <text x="288" y="254" fill="#fff" font-size="8" font-weight="700">RO</text>
+        <rect x="308" y="245" width="28" height="4" rx="2" fill="#334155"/>
+        <rect x="308" y="252" width="20" height="3" rx="1.5" fill="#1A2540"/>
+        <text x="334" y="257" fill="#4ADE80" font-size="10">✓</text>
+        <!-- Home button -->
+        <circle cx="311" cy="285" r="6" fill="#1A2540"/>
+        <!-- Caption -->
+        <text x="311" y="330" fill="#E8A020" font-size="11" font-weight="700" text-anchor="middle">HarvestFlow</text>
+        <text x="311" y="346" fill="#475569" font-size="9" text-anchor="middle">suit chaque âme</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-header">
+    <div class="stag reveal">Fonctionnalités</div>
+    <h2 class="stitle reveal">Tout ce qu’il faut à votre église<br>pour bien former des disciples</h2>
+    <p class="ssub reveal">Conçu pour les églises qui évangélisent. Chaque fonctionnalité est pensée autour du parcours de disciple.</p>
+  </div>
+  <div class="fgrid">
+    <div class="fcard reveal"><div class="ficon">👥</div><h3>Registre des convertis</h3><p>Enregistrez chaque converti de votre campagne : nom, téléphone, sexe, âge, lieu et type de décision, le tout facile à retrouver.</p><span class="ftag">Essentiel</span></div>
+    <div class="fcard reveal"><div class="ficon">🎙️</div><h3>Enregistrement vocal</h3><p>Maintenez le bouton et parlez : nom, téléphone et lieu sont transcrits aussitôt grâce à l’IA. Fonctionne en français, anglais, espagnol, portugais, afrikaans, swahili, yoruba, haoussa et pidgin.</p><span class="ftag">Avec l’IA</span></div>
+    <div class="fcard reveal"><div class="ficon">📞</div><h3>Appels en un clic</h3><p>L’ouvrier touche un nom et le téléphone compose le numéro. Chaque tentative d’appel est notée automatiquement. Fini les affirmations invérifiables.</p><span class="ftag">Transparence</span></div>
+    <div class="fcard reveal"><div class="ficon">⛪</div><h3>Étapes du discipulat</h3><p>Suivez chaque converti : premier contact, venue à l’église, cellule, baptême et service. Le parcours de chacun, d’un coup d’œil.</p><span class="ftag">Croissance</span></div>
+    <div class="fcard reveal"><div class="ficon">📊</div><h3>Tableau de persévérance</h3><p>Voyez combien de convertis sont actifs à 1, 3 et 6 mois. Repérez ceux qui deviennent irréguliers ou injoignables avant qu’il ne soit trop tard.</p><span class="ftag">Persévérance</span></div>
+    <div class="fcard reveal"><div class="ficon">📱</div><h3>Envoi groupé SMS / WhatsApp</h3><p>Envoyez des messages personnalisés à tous vos convertis en un clic. Chacun reçoit un message à son nom. WhatsApp d’abord, SMS en secours.</p><span class="ftag">Contact</span></div>
+    <div class="fcard reveal"><div class="ficon">📶</div><h3>Fonctionne hors ligne</h3><p>Les ouvriers consultent les fiches et notent leurs appels sans Internet. Tout se synchronise automatiquement au retour du réseau.</p><span class="ftag">Hors ligne</span></div>
+    <div class="fcard reveal"><div class="ficon">🔐</div><h3>Accès selon le rôle</h3><p>Les administrateurs voient tout. Les coordinateurs gèrent les équipes. Les ouvriers ne voient que leurs convertis. À chacun son rôle.</p><span class="ftag">Sécurité</span></div>
+    <div class="fcard reveal"><div class="ficon">📥</div><h3>Rapports exportables en CSV</h3><p>Téléchargez le registre des convertis, l’historique du suivi et le bilan de persévérance en CSV pour les analyser en détail.</p><span class="ftag">Rapports</span></div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership" style="padding:96px 7%;">
+  <div class="section-header">
+    <div class="stag reveal">Membres et soin pastoral</div>
+    <h2 class="stitle reveal">Gardez chaque membre,<br>pas seulement chaque converti</h2>
+    <p class="ssub reveal">Quand un converti s’établit dans l’église, il devient membre, et HarvestFlow vous aide à continuer de prendre soin de lui. Sachez qui fait partie de votre église, qui est venu dimanche et qui a besoin d’un appel cette semaine. <a href="/church-membership-software" hreflang="en">Voir la gestion des membres →</a></p>
+  </div>
+  <div class="fgrid">
+    <div class="fcard reveal"><div class="ficon">🗂️</div><h3>Annuaire des membres</h3><p>Tous les membres dans une seule liste avec recherche : téléphone, e-mail, adresse, anniversaire, situation familiale, profession et date d’arrivée.</p><span class="ftag">Membres</span></div>
+    <div class="fcard reveal"><div class="ficon">🪜</div><h3>Statuts des membres</h3><p>Nouveau membre, membre à part entière, inactif ou parti ailleurs. Filtrez par statut et voyez d’un coup d’œil qui est bien établi et qui s’éloigne.</p><span class="ftag">Membres</span></div>
+    <div class="fcard reveal"><div class="ficon">➡️</div><h3>De converti à membre</h3><p>Quand un converti s’est établi, faites-en un membre en un geste. Ses informations et son histoire le suivent.</p><span class="ftag">Discipulat</span></div>
+    <div class="fcard reveal"><div class="ficon">👨‍👩‍👧</div><h3>Familles et enfants</h3><p>Rattachez les enfants à un parent. Ils sont comptés à chaque culte mais ne reçoivent jamais de message ; tout ce qui les concerne est envoyé au parent.</p><span class="ftag">Familles</span></div>
+    <div class="fcard reveal"><div class="ficon">✅</div><h3>Registres de présence</h3><p>Un registre par culte, quel que soit leur nombre dans la semaine. Les membres peuvent aussi s’enregistrer eux-mêmes avec un QR code à l’entrée.</p><span class="ftag">Présence</span></div>
+    <div class="fcard reveal"><div class="ficon">💬</div><h3>Messages « Vous nous avez manqué »</h3><p>Après chaque culte, les absents reçoivent un message WhatsApp bienveillant de l’église, à l’heure que vous choisissez.</p><span class="ftag">Automatique</span></div>
+    <div class="fcard reveal"><div class="ficon">🤲</div><h3>Tâches de soin pastoral</h3><p>Chaque adulte absent devient une tâche pour son berger ou son responsable de cellule. Elle se ferme d’elle-même à son retour.</p><span class="ftag">Soin</span></div>
+    <div class="fcard reveal"><div class="ficon">🏘️</div><h3>Cellules et départements</h3><p>Répartissez les membres dans des cellules et des départements. Leurs responsables voient leurs propres membres et tiennent leurs propres registres.</p><span class="ftag">Organisation</span></div>
+    <div class="fcard reveal"><div class="ficon">📤</div><h3>Importez votre liste de membres</h3><p>Vos membres sont déjà dans un tableau ? Importez-les depuis un fichier CSV et tenez vos premiers registres le jour même.</p><span class="ftag">Démarrage rapide</span></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-header">
+    <div class="stag reveal">Comment ça marche</div>
+    <h2 class="stitle reveal">Opérationnel en quelques minutes</h2>
+    <p class="ssub reveal">Aucune compétence technique requise. Si vous savez utiliser WhatsApp, vous saurez utiliser HarvestFlow.</p>
+    <div class="yt" data-id="OO5-mevrkNI" data-title="Découvrez HarvestFlow (1:15, en anglais)"></div>
+  </div>
+  <div class="steps-grid">
+    <div class="step-line"><div class="step-line-fill" id="stepFill"></div></div>
+    <div class="step reveal"><div class="snum" id="s1">1</div><h3>Inscrivez votre église</h3><p>Indiquez le nom de votre église, son lieu et les coordonnées de l’administrateur. Votre espace privé est prêt aussitôt.</p></div>
+    <div class="step reveal"><div class="snum" id="s2">2</div><h3>Ajoutez votre campagne</h3><p>Créez une campagne et importez votre liste de convertis. L’import CSV en masse est possible.</p></div>
+    <div class="step reveal"><div class="snum" id="s3">3</div><h3>Désignez les ouvriers</h3><p>Ajoutez votre équipe de suivi. Chaque ouvrier reçoit un accès et ne voit que ses convertis.</p></div>
+    <div class="step reveal"><div class="snum" id="s4">4</div><h3>Commencez le suivi</h3><p>Les ouvriers appellent depuis l’application. Chaque échange est noté. Les responsables suivent tout en temps réel.</p></div>
+  </div>
+
+  <div class="pipe-wrap">
+    <div class="pipe-header reveal">
+      <h3>Le parcours de disciple</h3>
+      <p>Chaque converti passe par ces étapes. HarvestFlow les suit toutes.</p>
+    </div>
+    <div class="pipe-track">
+      <div class="pstep reveal"><div class="pi">🙌</div><div class="pl">Appel à l’autel</div><div class="ps">Jour 0</div><div class="pp" style="color:var(--gold)">100%</div></div>
+      <div class="parrow">→</div>
+      <div class="pstep reveal"><div class="pi">📞</div><div class="pl">Contacté</div><div class="ps">Sous 48 h</div><div class="pp" style="color:var(--blue)">72%</div></div>
+      <div class="parrow">→</div>
+      <div class="pstep reveal"><div class="pi">⛪</div><div class="pl">Venue à l’église</div><div class="ps">Premier dimanche</div><div class="pp" style="color:var(--purple)">45%</div></div>
+      <div class="parrow">→</div>
+      <div class="pstep reveal"><div class="pi">🏘️</div><div class="pl">Cellule</div><div class="ps">Intégré</div><div class="pp" style="color:var(--green)">28%</div></div>
+      <div class="parrow">→</div>
+      <div class="pstep reveal"><div class="pi">💧</div><div class="pl">Baptisé</div><div class="ps">Engagé</div><div class="pp" style="color:#f59e0b">15%</div></div>
+      <div class="parrow">→</div>
+      <div class="pstep reveal"><div class="pi">🤝</div><div class="pl">Ministère</div><div class="ps">En service</div><div class="pp" style="color:#e879f9">8%</div></div>
+    </div>
+    <p style="font-size:11px;color:var(--dim);margin-top:12px">*Taux de passage moyens du secteur à chaque étape du discipulat</p>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section style="padding:96px 7%;position:relative;overflow:hidden;">
+  <!-- Abstract congregation bg -->
+  <div style="position:absolute;inset:0;overflow:hidden;pointer-events:none;opacity:.06;">
+    <svg width="100%" height="100%" viewBox="0 0 1400 300" preserveAspectRatio="xMidYMid slice">
+      <defs><radialGradient id="sg" cx="50%" cy="100%" r="80%"><stop offset="0%" stop-color="#E8A020"/><stop offset="100%" stop-color="#E8A020" stop-opacity="0"/></radialGradient></defs>
+      <rect width="1400" height="300" fill="url(#sg)"/>
+      <ellipse cx="100" cy="280" rx="22" ry="70" fill="#E8A020"/>
+      <ellipse cx="160" cy="260" rx="18" ry="90" fill="#E8A020"/>
+      <ellipse cx="220" cy="275" rx="20" ry="75" fill="#E8A020"/>
+      <ellipse cx="300" cy="250" rx="16" ry="110" fill="#E8A020"/>
+      <ellipse cx="370" cy="265" rx="19" ry="88" fill="#E8A020"/>
+      <ellipse cx="450" cy="240" rx="17" ry="120" fill="#E8A020"/>
+      <ellipse cx="530" cy="255" rx="22" ry="100" fill="#E8A020"/>
+      <ellipse cx="600" cy="230" rx="15" ry="130" fill="#E8A020"/>
+      <ellipse cx="680" cy="220" rx="17" ry="140" fill="#E8A020"/>
+      <ellipse cx="760" cy="245" rx="20" ry="110" fill="#E8A020"/>
+      <ellipse cx="840" cy="260" rx="22" ry="95" fill="#E8A020"/>
+      <ellipse cx="920" cy="235" rx="18" ry="125" fill="#E8A020"/>
+      <ellipse cx="1000" cy="255" rx="21" ry="105" fill="#E8A020"/>
+      <ellipse cx="1080" cy="245" rx="17" ry="115" fill="#E8A020"/>
+      <ellipse cx="1160" cy="265" rx="20" ry="90" fill="#E8A020"/>
+      <ellipse cx="1240" cy="250" rx="18" ry="108" fill="#E8A020"/>
+      <ellipse cx="1320" cy="270" rx="22" ry="80" fill="#E8A020"/>
+      <!-- Stage glow -->
+      <ellipse cx="700" cy="50" rx="200" ry="80" fill="#E8A020" opacity=".3"/>
+      <!-- Raised hands -->
+      <rect x="295" y="170" width="4" height="32" rx="2" fill="#E8A020" transform="rotate(-12 297 186)"/>
+      <rect x="597" y="150" width="4" height="32" rx="2" fill="#E8A020" transform="rotate(10 599 166)"/>
+      <rect x="678" y="140" width="4" height="32" rx="2" fill="#E8A020" transform="rotate(-8 680 156)"/>
+      <rect x="758" y="165" width="4" height="32" rx="2" fill="#E8A020" transform="rotate(14 760 181)"/>
+    </svg>
+  </div>
+
+  <div class="test-wrap" style="position:relative;z-index:1;">
+    <div class="test-left">
+      <div class="stag reveal">Parmi les premières</div>
+      <h2 class="stitle reveal">Des églises en croissance nous font confiance</h2>
+      <p class="ssub reveal" style="margin-bottom:0">HarvestFlow est utilisé par des églises en Afrique, au Royaume-Uni et ailleurs pour suivre les convertis, automatiser les contacts et envoyer à chacun un message à son nom.</p>
+    </div>
+    <div class="test-right">
+      <div class="tcard reveal">
+        <p class="ttext">« HarvestFlow a transformé notre suivi après les campagnes. Nous voyons maintenant exactement qui a été appelé, qui est venu à l’église et qui a besoin de plus d’attention. Aucune âme n’est oubliée. » (traduit de l’anglais)</p>
+        <div class="tauthor">
+          <div class="tavatar">PBC</div>
+          <div>
+            <div style="font-size:14px;font-weight:700;color:var(--white)">Perfection Bible Church</div>
+            <div style="font-size:12px;color:var(--muted)">Première église sur HarvestFlow · Partenaire bêta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GLOBAL REACH STRIP -->
+<div style="background:var(--navy);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 7%;text-align:center;">
+  <div style="display:inline-flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--border);border-radius:100px;padding:10px 24px;">
+    <span style="font-size:16px">🌍</span>
+    <span style="font-size:13px;color:var(--white);font-weight:600">Utilisé à <span style="color:var(--gold)">Perfection Bible Church, Nigeria</span> · Bêta ouverte aux églises du monde entier</span>
+  </div>
+</div>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="pricing-split">
+    <div>
+      <div class="stag reveal">Tarifs</div>
+      <h2 class="stitle reveal">Gratuit pendant la bêta.<br>Toujours généreux.</h2>
+      <p class="ssub reveal" style="margin-bottom:40px">Nous grandissons avec les églises. Les premières inscrites ont un accès complet et gratuit pendant que nous construisons ensemble. Les futurs tarifs récompenseront toujours celles qui sont venues en premier.</p>
+      <div class="pricing-features">
+        <div class="pf-item reveal">
+          <div class="pf-icon">🌾</div>
+          <div><h3>Conçu pour les églises du monde entier</h3><p>Enregistrement vocal par IA en français, anglais, espagnol, portugais, afrikaans, swahili et plus encore. Numéros de téléphone internationaux acceptés. Envoi de SMS et de messages WhatsApp dans plus de 180 pays.</p></div>
+        </div>
+        <div class="pf-item reveal">
+          <div class="pf-icon">🔒</div>
+          <div><h3>Vos données restent les vôtres</h3><p>Les données de chaque église sont entièrement isolées. Aucune église ne voit les convertis d’une autre. Exportez vos données en CSV à tout moment.</p></div>
+        </div>
+        <div class="pf-item reveal">
+          <div class="pf-icon">📶</div>
+          <div><h3>Utilisable sur le terrain</h3><p>Vos ouvriers peuvent enregistrer des convertis même sans Internet ; tout se synchronise automatiquement au retour du réseau.</p></div>
+        </div>
+        <div class="pf-item reveal">
+          <div class="pf-icon">🚀</div>
+          <div><h3>Prêt en 24 heures</h3><p>Inscrivez-vous aujourd’hui. Nous préparons votre espace privé et vous envoyons vos accès sous 24 heures. Aucune installation technique.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="prcard reveal from-right">
+      <div class="prbadge">Bêta gratuite</div>
+      <div style="font-size:13px;color:var(--muted)">Accès complet pour votre église</div>
+      <div class="prprice">0 $</div>
+      <div style="font-size:13px;color:var(--muted);margin-bottom:26px">Gratuit pendant la bêta · Sans carte bancaire</div>
+      <ul class="prfeatures">
+        <li><span class="ck">✓</span> Convertis illimités</li>
+        <li><span class="ck">✓</span> Ouvriers illimités</li>
+        <li><span class="ck">✓</span> Campagnes illimitées</li>
+        <li><span class="ck">✓</span> Enregistrement vocal (IA)</li>
+        <li><span class="ck">✓</span> Appels en un clic</li>
+        <li><span class="ck">✓</span> Envoi groupé WhatsApp / SMS</li>
+        <li><span class="ck">✓</span> Accès hors ligne</li>
+        <li><span class="ck">✓</span> Rapports exportables en CSV</li>
+        <li><span class="ck">✓</span> Accès selon le rôle</li>
+        <li><span class="ck">✓</span> Assistance prioritaire pendant la bêta</li>
+      </ul>
+      <a href="#register" class="btn-p" style="display:flex;justify-content:center;text-decoration:none">Inscrire mon église maintenant</a>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARE -->
+<section class="compare" id="compare">
+  <div class="section-header" style="text-align:center;">
+    <div class="stag reveal" style="display:inline-flex;">Pourquoi changer</div>
+    <h2 class="stitle reveal">HarvestFlow face au papier et aux tableaux</h2>
+    <p class="ssub reveal" style="max-width:560px;margin:0 auto;">Voyez exactement ce qui change quand votre église passe du papier à HarvestFlow.</p>
+  </div>
+  <div class="compare-wrap reveal">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th class="compare-th-feat"></th>
+          <th class="compare-th-bad">📋 Papier / tableaux</th>
+          <th class="compare-th-good">🌾 HarvestFlow</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="compare-td-feat">Retrouver un converti aussitôt</td>
+          <td class="compare-td-bad">✗ Des heures de recherche</td>
+          <td class="compare-td-good">✓ Trouvé en quelques secondes</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Savoir qui a appelé qui</td>
+          <td class="compare-td-bad">✗ Sur parole</td>
+          <td class="compare-td-good">✓ Noté automatiquement</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Connaître la persévérance</td>
+          <td class="compare-td-bad">✗ Aucune idée</td>
+          <td class="compare-td-good">✓ Tableau à 1, 3 et 6 mois</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Fonctionne sans Internet</td>
+          <td class="compare-td-bad">✗ Il faut le fichier</td>
+          <td class="compare-td-good">✓ Oui, hors ligne</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Rapports aux responsables</td>
+          <td class="compare-td-bad">✗ Compilés à la main</td>
+          <td class="compare-td-good">✓ Chaque jour sur WhatsApp</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Sécurité des données</td>
+          <td class="compare-td-bad">✗ Accessibles à tous</td>
+          <td class="compare-td-good">✓ Accès selon le rôle</td>
+        </tr>
+        <tr>
+          <td class="compare-td-feat">Gérer plus de 1 000 convertis</td>
+          <td class="compare-td-bad">✗ Le chaos</td>
+          <td class="compare-td-good">✓ Conçu pour grandir</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="guides" style="padding:96px 7%;">
+  <div class="section-header" style="text-align:center;">
+    <div class="stag reveal" style="display:inline-flex;">Guides</div>
+    <h2 class="stitle reveal">Voyez comment HarvestFlow gère chaque étape</h2>
+    <p class="ssub reveal" style="max-width:560px;margin:0 auto;">De la première décision à une place dans votre église, avec le détail de chaque partie.</p>
+  </div>
+  <div class="fgrid">
+    <a class="fcard reveal" href="/church-convert-tracking-software" hreflang="en" style="text-decoration:none;color:inherit"><div class="ficon">👥</div><h3>Suivi des convertis</h3><p>Enregistrez chaque décision, désignez des ouvriers et voyez qui a été contacté.</p></a>
+    <a class="fcard reveal" href="/fr/new-convert-follow-up" style="text-decoration:none;color:inherit"><div class="ficon">📞</div><h3>Suivi des nouveaux convertis</h3><p>Une liste partagée, des appels en un geste et une trace de chaque conversation.</p></a>
+    <a class="fcard reveal" href="/fr/first-time-visitor-follow-up" style="text-decoration:none;color:inherit"><div class="ficon">👋</div><h3>Nouveaux visiteurs</h3><p>Enregistrement par QR code, messages de bienvenue automatiques et un membre de l’accueil qui appelle.</p></a>
+    <a class="fcard reveal" href="/cell-group-management-software" hreflang="en" style="text-decoration:none;color:inherit"><div class="ficon">🏘️</div><h3>Cellules</h3><p>Registres des responsables, suivi des absences et tâches de soin pastoral.</p></a>
+    <a class="fcard reveal" href="/church-whatsapp-follow-up" hreflang="en" style="text-decoration:none;color:inherit"><div class="ficon">💬</div><h3>Suivi par WhatsApp</h3><p>Messages personnalisés, programmés et hebdomadaires, avec le SMS en secours.</p></a>
+    <a class="fcard reveal" href="/discipleship-tracking-software" hreflang="en" style="text-decoration:none;color:inherit"><div class="ficon">⛪</div><h3>Suivi du discipulat</h3><p>Cinq étapes et la persévérance à 1, 3 et 6 mois.</p></a>
+  </div>
+  <p class="reveal" style="text-align:center;margin-top:28px;font-size:14px"><a href="/fr/features" style="color:var(--gold)">Voir toutes les fonctionnalités →</a></p>
+</section>
+
+<section class="faq" id="faq">
+  <div class="section-header" style="text-align:center;">
+    <div class="stag reveal" style="display:inline-flex;">FAQ</div>
+    <h2 class="stitle reveal">Les questions qu’on nous pose</h2>
+    <p class="ssub reveal" style="max-width:520px;margin:0 auto;">Tout ce qu’il faut savoir avant d’inscrire votre église.</p>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Les données de mon église sont-elles en sécurité ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Chaque église dispose d’un espace entièrement isolé. Aucune église ne voit les données d’une autre. Toutes les données sont chiffrées et stockées de façon sécurisée sur une infrastructure de niveau professionnel.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Que se passe-t-il après la bêta ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Les premières églises seront toujours récompensées. Au lancement des formules payantes, les églises de la bêta garderont un tarif préférentiel, nettement plus bas que celui des nouvelles inscrites. Vous ne paierez jamais plus pour être venus en premier.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Les ouvriers ont-ils besoin d’un smartphone ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Tout téléphone récent doté d’un navigateur convient. Aucune application à télécharger. Il suffit d’un numéro de téléphone et d’un navigateur ; même les téléphones Android d’entrée de gamme fonctionnent.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Est-ce que cela fonctionne sans Internet ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Oui. Les ouvriers peuvent consulter leurs convertis et noter leurs appels hors ligne. Tout se synchronise automatiquement au retour du réseau. Idéal pour les campagnes dans des zones mal couvertes.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Combien de temps prend la mise en place ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Moins de 24 heures. Inscrivez-vous aujourd’hui : nous préparons votre espace, vous recevez votre accès et pouvez ajouter des convertis aussitôt. Notre équipe s’occupe de tout, sans compétence technique de votre part.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Puis-je importer mes listes de convertis ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Oui. HarvestFlow accepte l’import CSV en masse. Envoyez votre tableau et tous vos convertis sont aussitôt dans le système. Nous fournissons aussi un modèle pour bien présenter vos données.</div></div>
+    </div>
+    <div class="faq-item reveal" onclick="toggleFaq(this)">
+      <div class="faq-q"><span>Peut-on aussi gérer nos membres actuels, pas seulement les convertis ?</span><div class="faq-icon">+</div></div>
+      <div class="faq-a"><div class="faq-a-inner">Oui. HarvestFlow tient un annuaire complet des membres, avec leur statut, leur famille, leur cellule et leur département. Tenez un registre à chaque culte, envoyez un message « Vous nous avez manqué » aux absents et confiez à leur responsable une tâche de soin pastoral pour chacun. Vous pouvez importer votre liste de membres depuis un fichier CSV.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BARNABAS -->
+<section class="barnabas-section">
+  <div class="barnabas-inner">
+    <div class="barnabas-img-wrap reveal from-left" id="barnabas-wrap">
+      <div class="barnabas-bubble" id="barnabas-bubble">
+        <span class="b-text" id="barnabas-typewriter"></span><span class="b-cursor"></span>
+      </div>
+      <img src="/assets/barnabas-mascot.webp" alt="Barnabas, le guide de HarvestFlow" width="240" height="360" loading="lazy">
+      <div class="barnabas-glow-ring"></div>
+    </div>
+    <div class="barnabas-content reveal from-right">
+      <div class="stag" style="margin-bottom:12px">Votre guide</div>
+      <h2 class="stitle">Voici Barnabas</h2>
+      <p class="ssub" style="margin-bottom:0">Le guide et compagnon de HarvestFlow. Il porte le nom du « fils d’encouragement » de la Bible, l’homme qui est allé vers Paul quand personne d’autre ne le voulait. C’est exactement ce dont vos convertis ont besoin.</p>
+      <div class="barnabas-traits">
+        <span class="btrait enc">Encourageant</span>
+        <span class="btrait wit">Plein d’esprit</span>
+        <span class="btrait tec">À l’aise avec la technologie</span>
+        <span class="btrait pas">Pastoral</span>
+      </div>
+      <div class="barnabas-quote">
+        <p>« Ne laissez jamais un converti se perdre en chemin. »</p>
+        <div class="barnabas-verse">Actes 4.36 · Fils d’encouragement</div>
+      </div>
+      <a href="#register" class="btn-p" style="display:inline-flex">Laissez Barnabas guider votre église <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-left:6px"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER -->
+<section class="cta" id="register">
+  <div class="cta-glow"></div>
+  <div class="cta-split" style="position:relative;z-index:1;">
+    <div>
+      <div class="stag reveal">Commencer</div>
+      <h2 class="stitle reveal">Inscrivez votre église aujourd’hui</h2>
+      <p class="ssub reveal" style="margin-bottom:36px">Rejoignez les églises, toujours plus nombreuses, qui utilisent HarvestFlow pour faire un disciple de chaque âme gagnée.</p>
+      <!-- Trust indicators -->
+      <div style="display:flex;flex-direction:column;gap:14px;" class="reveal">
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;border-radius:10px;background:var(--gold-dim);border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">⚡</div>
+          <div><div style="font-size:13px;font-weight:600">Espace prêt en 24 heures</div><div style="font-size:12px;color:var(--muted)">Nous préparons tout pour vous</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;border-radius:10px;background:var(--gold-dim);border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">🔒</div>
+          <div><div style="font-size:13px;font-weight:600">Sans carte bancaire</div><div style="font-size:12px;color:var(--muted)">Entièrement gratuit pendant la bêta</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;border-radius:10px;background:var(--gold-dim);border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">📞</div>
+          <div><div style="font-size:13px;font-weight:600">Accompagnement au démarrage</div><div style="font-size:12px;color:var(--muted)">Nous vous guidons personnellement</div></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div style="width:36px;height:36px;border-radius:10px;background:var(--gold-dim);border:1px solid rgba(232,160,32,.15);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0">📤</div>
+          <div><div style="font-size:13px;font-weight:600">Exportez vos données à tout moment</div><div style="font-size:12px;color:var(--muted)">Vos données vous appartiennent toujours</div></div>
+        </div>
+      </div>
+    </div>
+    <div class="rform reveal from-right">
+      <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);margin-bottom:4px">Inscription de l’église</div>
+      <div style="font-size:12px;color:var(--muted);margin-bottom:22px">Nous préparons votre espace sous 24 heures.</div>
+      <form id="regForm" onsubmit="handleSubmit(event)">
+        <div class="fgr">
+          <div class="fg full"><label>Nom de l’église *</label><input type="text" id="church_name" placeholder="ex. Église Victoire Internationale" required></div>
+          <div class="fg"><label>Pasteur / administrateur *</label><input type="text" id="admin_name" placeholder="Prénom et nom" required></div>
+          <div class="fg"><label>Téléphone *</label><input type="tel" id="phone" placeholder="Avec l’indicatif du pays" required></div>
+          <div class="fg full"><label>Adresse e-mail *</label><input type="email" id="email" placeholder="contact@votreeglise.org" required></div>
+          <div class="fg"><label>Lieu de l’église *</label><input type="text" id="location" placeholder="Ville, région" required></div>
+          <div class="fg"><label>Pays *</label>
+            <select id="country" aria-label="Pays" required>
+              <option value="">Choisir un pays</option>
+              <option value="Afghanistan">Afghanistan</option>
+              <option value="South Africa">Afrique du Sud</option>
+              <option value="Albania">Albanie</option>
+              <option value="Algeria">Algérie</option>
+              <option value="Germany">Allemagne</option>
+              <option value="Andorra">Andorre</option>
+              <option value="Angola">Angola</option>
+              <option value="Antigua and Barbuda">Antigua-et-Barbuda</option>
+              <option value="Saudi Arabia">Arabie saoudite</option>
+              <option value="Argentina">Argentine</option>
+              <option value="Armenia">Arménie</option>
+              <option value="Australia">Australie</option>
+              <option value="Austria">Autriche</option>
+              <option value="Azerbaijan">Azerbaïdjan</option>
+              <option value="Bahamas">Bahamas</option>
+              <option value="Bahrain">Bahreïn</option>
+              <option value="Bangladesh">Bangladesh</option>
+              <option value="Barbados">Barbade</option>
+              <option value="Belgium">Belgique</option>
+              <option value="Belize">Belize</option>
+              <option value="Benin">Bénin</option>
+              <option value="Bhutan">Bhoutan</option>
+              <option value="Belarus">Biélorussie</option>
+              <option value="Bolivia">Bolivie</option>
+              <option value="Bosnia and Herzegovina">Bosnie-Herzégovine</option>
+              <option value="Botswana">Botswana</option>
+              <option value="Brazil">Brésil</option>
+              <option value="Brunei">Brunei</option>
+              <option value="Bulgaria">Bulgarie</option>
+              <option value="Burkina Faso">Burkina Faso</option>
+              <option value="Burundi">Burundi</option>
+              <option value="Cambodia">Cambodge</option>
+              <option value="Cameroon">Cameroun</option>
+              <option value="Canada">Canada</option>
+              <option value="Cabo Verde">Cap-Vert</option>
+              <option value="Chile">Chili</option>
+              <option value="China">Chine</option>
+              <option value="Cyprus">Chypre</option>
+              <option value="Colombia">Colombie</option>
+              <option value="Comoros">Comores</option>
+              <option value="Congo (Brazzaville)">Congo-Brazzaville</option>
+              <option value="Congo (Kinshasa)">Congo-Kinshasa</option>
+              <option value="North Korea">Corée du Nord</option>
+              <option value="South Korea">Corée du Sud</option>
+              <option value="Costa Rica">Costa Rica</option>
+              <option value="Ivory Coast">Côte d’Ivoire</option>
+              <option value="Croatia">Croatie</option>
+              <option value="Cuba">Cuba</option>
+              <option value="Denmark">Danemark</option>
+              <option value="Djibouti">Djibouti</option>
+              <option value="Dominica">Dominique</option>
+              <option value="Egypt">Égypte</option>
+              <option value="United Arab Emirates">Émirats arabes unis</option>
+              <option value="Ecuador">Équateur</option>
+              <option value="Eritrea">Érythrée</option>
+              <option value="Spain">Espagne</option>
+              <option value="Estonia">Estonie</option>
+              <option value="Eswatini">Eswatini</option>
+              <option value="Vatican City">État de la Cité du Vatican</option>
+              <option value="United States">États-Unis</option>
+              <option value="Ethiopia">Éthiopie</option>
+              <option value="Fiji">Fidji</option>
+              <option value="Finland">Finlande</option>
+              <option value="France">France</option>
+              <option value="Gabon">Gabon</option>
+              <option value="Gambia">Gambie</option>
+              <option value="Georgia">Géorgie</option>
+              <option value="Ghana">Ghana</option>
+              <option value="Greece">Grèce</option>
+              <option value="Grenada">Grenade</option>
+              <option value="Guatemala">Guatemala</option>
+              <option value="Guinea">Guinée</option>
+              <option value="Equatorial Guinea">Guinée équatoriale</option>
+              <option value="Guinea-Bissau">Guinée-Bissau</option>
+              <option value="Guyana">Guyana</option>
+              <option value="Haiti">Haïti</option>
+              <option value="Honduras">Honduras</option>
+              <option value="Hungary">Hongrie</option>
+              <option value="Marshall Islands">Îles Marshall</option>
+              <option value="Solomon Islands">Îles Salomon</option>
+              <option value="India">Inde</option>
+              <option value="Indonesia">Indonésie</option>
+              <option value="Iraq">Irak</option>
+              <option value="Iran">Iran</option>
+              <option value="Ireland">Irlande</option>
+              <option value="Iceland">Islande</option>
+              <option value="Israel">Israël</option>
+              <option value="Italy">Italie</option>
+              <option value="Jamaica">Jamaïque</option>
+              <option value="Japan">Japon</option>
+              <option value="Jordan">Jordanie</option>
+              <option value="Kazakhstan">Kazakhstan</option>
+              <option value="Kenya">Kenya</option>
+              <option value="Kyrgyzstan">Kirghizstan</option>
+              <option value="Kiribati">Kiribati</option>
+              <option value="Kuwait">Koweït</option>
+              <option value="Laos">Laos</option>
+              <option value="Lesotho">Lesotho</option>
+              <option value="Latvia">Lettonie</option>
+              <option value="Lebanon">Liban</option>
+              <option value="Liberia">Liberia</option>
+              <option value="Libya">Libye</option>
+              <option value="Liechtenstein">Liechtenstein</option>
+              <option value="Lithuania">Lituanie</option>
+              <option value="Luxembourg">Luxembourg</option>
+              <option value="North Macedonia">Macédoine du Nord</option>
+              <option value="Madagascar">Madagascar</option>
+              <option value="Malaysia">Malaisie</option>
+              <option value="Malawi">Malawi</option>
+              <option value="Maldives">Maldives</option>
+              <option value="Mali">Mali</option>
+              <option value="Malta">Malte</option>
+              <option value="Morocco">Maroc</option>
+              <option value="Mauritius">Maurice</option>
+              <option value="Mauritania">Mauritanie</option>
+              <option value="Mexico">Mexique</option>
+              <option value="Micronesia">Micronésie</option>
+              <option value="Moldova">Moldavie</option>
+              <option value="Monaco">Monaco</option>
+              <option value="Mongolia">Mongolie</option>
+              <option value="Montenegro">Monténégro</option>
+              <option value="Mozambique">Mozambique</option>
+              <option value="Myanmar">Myanmar (Birmanie)</option>
+              <option value="Namibia">Namibie</option>
+              <option value="Nauru">Nauru</option>
+              <option value="Nepal">Népal</option>
+              <option value="Nicaragua">Nicaragua</option>
+              <option value="Niger">Niger</option>
+              <option value="Nigeria">Nigeria</option>
+              <option value="Norway">Norvège</option>
+              <option value="New Zealand">Nouvelle-Zélande</option>
+              <option value="Oman">Oman</option>
+              <option value="Uganda">Ouganda</option>
+              <option value="Uzbekistan">Ouzbékistan</option>
+              <option value="Pakistan">Pakistan</option>
+              <option value="Palau">Palaos</option>
+              <option value="Panama">Panama</option>
+              <option value="Papua New Guinea">Papouasie-Nouvelle-Guinée</option>
+              <option value="Paraguay">Paraguay</option>
+              <option value="Netherlands">Pays-Bas</option>
+              <option value="Peru">Pérou</option>
+              <option value="Philippines">Philippines</option>
+              <option value="Poland">Pologne</option>
+              <option value="Portugal">Portugal</option>
+              <option value="Qatar">Qatar</option>
+              <option value="Central African Republic">République centrafricaine</option>
+              <option value="Dominican Republic">République dominicaine</option>
+              <option value="Romania">Roumanie</option>
+              <option value="United Kingdom">Royaume-Uni</option>
+              <option value="Russia">Russie</option>
+              <option value="Rwanda">Rwanda</option>
+              <option value="Saint Kitts and Nevis">Saint-Christophe-et-Niévès</option>
+              <option value="San Marino">Saint-Marin</option>
+              <option value="Saint Vincent and the Grenadines">Saint-Vincent-et-les Grenadines</option>
+              <option value="Saint Lucia">Sainte-Lucie</option>
+              <option value="El Salvador">Salvador</option>
+              <option value="Samoa">Samoa</option>
+              <option value="Sao Tome and Principe">Sao Tomé-et-Principe</option>
+              <option value="Senegal">Sénégal</option>
+              <option value="Serbia">Serbie</option>
+              <option value="Seychelles">Seychelles</option>
+              <option value="Sierra Leone">Sierra Leone</option>
+              <option value="Singapore">Singapour</option>
+              <option value="Slovakia">Slovaquie</option>
+              <option value="Slovenia">Slovénie</option>
+              <option value="Somalia">Somalie</option>
+              <option value="Sudan">Soudan</option>
+              <option value="South Sudan">Soudan du Sud</option>
+              <option value="Sri Lanka">Sri Lanka</option>
+              <option value="Sweden">Suède</option>
+              <option value="Switzerland">Suisse</option>
+              <option value="Suriname">Suriname</option>
+              <option value="Syria">Syrie</option>
+              <option value="Tajikistan">Tadjikistan</option>
+              <option value="Taiwan">Taïwan</option>
+              <option value="Tanzania">Tanzanie</option>
+              <option value="Chad">Tchad</option>
+              <option value="Czech Republic">Tchéquie</option>
+              <option value="Thailand">Thaïlande</option>
+              <option value="Timor-Leste">Timor oriental</option>
+              <option value="Togo">Togo</option>
+              <option value="Tonga">Tonga</option>
+              <option value="Trinidad and Tobago">Trinité-et-Tobago</option>
+              <option value="Tunisia">Tunisie</option>
+              <option value="Turkmenistan">Turkménistan</option>
+              <option value="Turkey">Turquie</option>
+              <option value="Tuvalu">Tuvalu</option>
+              <option value="Ukraine">Ukraine</option>
+              <option value="Uruguay">Uruguay</option>
+              <option value="Vanuatu">Vanuatu</option>
+              <option value="Venezuela">Venezuela</option>
+              <option value="Vietnam">Viêt Nam</option>
+              <option value="Yemen">Yémen</option>
+              <option value="Zambia">Zambie</option>
+              <option value="Zimbabwe">Zimbabwe</option>
+            </select>
+          </div>
+          <div class="fg"><label>Taille de l’église</label>
+            <select id="size" aria-label="Taille de l’église"><option value="">Choisir</option><option value="Under 100">Moins de 100</option><option value="100–500">100 à 500</option><option value="500–1,000">500 à 1 000</option><option value="1,000–5,000">1 000 à 5 000</option><option value="5,000+">Plus de 5 000</option></select>
+          </div>
+          <div class="fg full"><label>Campagnes d’évangélisation par an</label>
+            <select id="outreaches" aria-label="Campagnes d’évangélisation par an"><option value="">Choisir</option><option value="1–2">1 ou 2</option><option value="3–5">3 à 5</option><option value="6–10">6 à 10</option><option value="More than 10">Plus de 10</option></select>
+          </div>
+          <div class="fg full"><label>Comment avez-vous connu HarvestFlow ?</label>
+            <select id="heard_about" aria-label="Comment avez-vous connu HarvestFlow ?"><option value="">Choisir (facultatif)</option><option value="Google or another search engine">Google ou un autre moteur de recherche</option><option value="ChatGPT or another AI assistant">ChatGPT ou un autre assistant IA</option><option value="Social media">Réseaux sociaux</option><option value="WhatsApp">WhatsApp</option><option value="A friend or another church">Un ami ou une autre église</option><option value="An event or conference">Un événement ou une conférence</option><option value="Other">Autre</option></select>
+          </div>
+          <div class="fg full"><label>Autre chose à nous dire ?</label><textarea id="notes" rows="3" placeholder="Parlez-nous de votre ministère d’évangélisation…"></textarea></div>
+          <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Site web</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
+          <div class="fg full"><label style="display:flex;gap:8px;align-items:flex-start;font-weight:400;cursor:pointer;text-transform:none;letter-spacing:0">
+            <input type="checkbox" id="confirm_real" required style="margin-top:3px;accent-color:var(--gold);width:auto;flex-shrink:0">
+            <span>Je suis pasteur ou responsable d’église et j’inscris mon église pour un usage réel (pas un test ni une démonstration).</span>
+          </label></div>
+        </div>
+        <div id="regError" role="alert" style="display:none;font-size:13px;color:#f87171;background:rgba(248,113,113,.08);border:1px solid rgba(248,113,113,.3);border-radius:10px;padding:10px 12px;margin-bottom:12px"></div>
+        <button type="submit" class="sbtn">Inscrire mon église →</button>
+        <p style="font-size:12px;color:var(--muted);text-align:center;margin-top:10px">Vous voulez d’abord découvrir ? <a href="https://wa.me/447823782762?text=Bonjour%20Adeniyi%2C%20je%20voudrais%20une%20visite%20guid%C3%A9e%20de%20HarvestFlow" style="color:var(--gold)">Écrivez à Adeniyi sur WhatsApp pour une visite guidée</a>.</p>
+        <p style="font-size:11px;color:var(--dim);text-align:center;margin-top:10px">Votre espace est créé aussitôt. Le lien de connexion arrive par e-mail.</p>
+        <p style="font-size:11px;color:var(--dim);text-align:center;margin-top:6px">En vous inscrivant, vous acceptez nos <a href="/terms" hreflang="en" style="color:var(--gold)">Conditions d’utilisation</a> et notre <a href="/privacy" hreflang="en" style="color:var(--gold)">Politique de confidentialité</a>.</p>
+      </form>
+      <p style="text-align:center; margin-top:16px; font-size:13px; color:var(--muted)">
+        Déjà inscrit ? <a href="https://app.harvestflows.com" style="color:var(--gold);">Se connecter →</a>
+      </p>
+      <div id="successMsg" style="display:none;text-align:center;padding:40px 0">
+        <div style="font-size:54px;margin-bottom:16px">🎉</div>
+        <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);margin-bottom:10px">C’est fait !</div>
+        <div style="font-size:14px;color:var(--muted);line-height:1.8;">
+          L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe. L’e-mail est en anglais.<br><br>
+          <span style="font-size:12px;color:var(--dim)">Vous ne trouvez pas l’e-mail ? Regardez dans vos courriers indésirables ou écrivez à Adeniyi sur WhatsApp au +44 7823 782762.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section style="text-align:center;padding:80px 6%">
+  <div class="stag reveal" style="margin:0 auto 14px">Restons en contact</div>
+  <h2 class="stitle reveal">Recevez nos conseils sur l’évangélisation et le discipulat</h2>
+  <p class="ssub reveal" style="margin:0 auto 36px">Abonnez-vous au blog HarvestFlow (en anglais) : récits, conseils et nouveautés pour aider les églises à faire de chaque âme un disciple.</p>
+  <div class="reveal" style="max-width:480px;margin:0 auto;border-radius:14px;overflow:hidden;border:1px solid var(--border)">
+    <iframe src="https://harvestflows.substack.com/embed" title="S’abonner au blog HarvestFlow" loading="lazy" width="100%" height="320" style="border:none;background:var(--card)" frameborder="0" scrolling="no"></iframe>
+  </div>
+  <p class="reveal" style="margin-top:18px;font-size:14px"><a href="https://www.harvestflows.com/blog" hreflang="en" style="color:var(--gold)">Lire le blog HarvestFlow →</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <div class="flogo">
+        <img src="/assets/icon.svg" width="26" height="26" alt="" loading="lazy">
+        <span>HarvestFlow</span>
+      </div>
+      <div style="font-size:13px;color:var(--muted);font-style:italic;margin-bottom:0">Semez la graine. Suivez la croissance.</div>
+    </div>
+    <div>
+      <div class="flinks" style="margin-bottom:16px">
+        <a href="#features">Fonctionnalités</a>
+        <a href="#membership">Membres</a>
+        <a href="#how">Comment ça marche</a>
+        <a href="#pricing">Tarifs</a>
+        <a href="#compare">Comparer</a>
+        <a href="#faq">FAQ</a>
+        <a href="#register">Inscription</a>
+        <a href="mailto:adeniyi.tosin@harvestflows.com">Contact</a>
+        <a href="https://www.harvestflows.com/blog" hreflang="en">Blog</a>
+        <a href="/fr/features">Toutes les fonctionnalités</a>
+        <a href="/about" hreflang="en">À propos</a>
+        <a href="/fr/pricing">Tarifs</a>
+        <a href="/resources" hreflang="en">Ressources gratuites</a>
+        <a href="/security" hreflang="en">Sécurité</a>
+        <a href="/songflow" hreflang="en">Application Songflow</a>
+        <a href="/church-convert-tracking-software" hreflang="en">Suivi des convertis</a>
+        <a href="/fr/new-convert-follow-up">Suivi des nouveaux convertis</a>
+        <a href="/fr/first-time-visitor-follow-up">Suivi des nouveaux visiteurs</a>
+        <a href="/cell-group-management-software" hreflang="en">Cellules</a>
+        <a href="/church-whatsapp-follow-up" hreflang="en">Suivi par WhatsApp</a>
+        <a href="/discipleship-tracking-software" hreflang="en">Discipulat</a>
+        <a href="/privacy" hreflang="en">Confidentialité</a>
+        <a href="/terms" hreflang="en">Conditions</a>
+        <a data-lang href="/" hreflang="en" lang="en">English</a>
+        <a href="#" id="cookie-choices">Choix des cookies</a>
+      </div>
+      <div style="font-size:11px;color:var(--dim);text-align:right">© 2026 HarvestFlow. Conçu avec ♥ pour l’Église.</div>
+    </div>
+  </div>
+</footer>
+
+<div id="consent" role="dialog" aria-label="Choix des cookies">
+  <p>Nous utilisons le pixel Meta (Facebook) pour mesurer nos publicités. Il ne se charge que si vous l’acceptez. <a href="/privacy" hreflang="en">Politique de confidentialité</a></p>
+  <div class="cbtns"><button type="button" id="consent-no">Refuser</button><button type="button" class="cy" id="consent-yes">Accepter</button></div>
+</div>
+
+<script>
+// Cookie choice
+(function () {
+  var box = document.getElementById('consent');
+  function get() { try { return localStorage.getItem('hf-consent'); } catch (e) { return null; } }
+  function set(v) { try { localStorage.setItem('hf-consent', v); } catch (e) {} box.style.display = 'none'; }
+  if (!get()) box.style.display = 'block';
+  document.getElementById('consent-yes').addEventListener('click', function () { set('yes'); window.hfLoadPixel(); });
+  document.getElementById('consent-no').addEventListener('click', function () {
+    var wasOn = get() === 'yes'; set('no');
+    if (wasOn) location.reload();
+  });
+  document.getElementById('cookie-choices').addEventListener('click', function (e) { e.preventDefault(); box.style.display = 'block'; });
+})();
+</script>
+
+<script>
+// Active section highlight
+const sectionIds = ['home','features','how','pricing','compare','faq','register'];
+const navLinkMap = {};
+sectionIds.forEach(id => {
+  const link = document.querySelector(`#navLinks a[href="#${id}"]`);
+  if (link) navLinkMap[id] = link;
+});
+const activeObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    const link = navLinkMap[e.target.id];
+    if (link) link.classList.toggle('nav-active', e.isIntersecting);
+  });
+}, { threshold: 0.35 });
+sectionIds.forEach(id => {
+  const el = document.getElementById(id);
+  if (el) activeObs.observe(el);
+});
+
+// Scroll reveal
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach((e, i) => {
+    if (e.isIntersecting) {
+      setTimeout(() => e.target.classList.add('visible'), i * 70);
+      revealObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+// Banner dismiss
+(function() {
+  if (localStorage.getItem('hf-banner-dismissed')) {
+    const b = document.getElementById('urgency-banner');
+    if (b) b.style.display = 'none';
+    document.getElementById('nav').style.top = '0';
+  }
+})();
+function dismissBanner() {
+  localStorage.setItem('hf-banner-dismissed', '1');
+  document.getElementById('urgency-banner').style.display = 'none';
+  document.getElementById('nav').style.top = '0';
+}
+
+// Live stat counters from Supabase
+
+function animateCount(el, target) {
+  if (!el || !target) return;
+  let start = null;
+  const step = ts => {
+    if (!start) start = ts;
+    const p = Math.min((ts - start) / 1500, 1);
+    const ease = 1 - Math.pow(1 - p, 3);
+    el.textContent = Math.floor(ease * target) + '+';
+    if (p < 1) requestAnimationFrame(step);
+    else el.textContent = target + '+';
+  };
+  requestAnimationFrame(step);
+}
+
+let _sbCounts = null;
+let _statsInView = false;
+let _statsAnimated = false;
+
+function tryAnimateStats() {
+  if (!_sbCounts || !_statsInView || _statsAnimated) return;
+  _statsAnimated = true;
+  animateCount(document.getElementById('stat-converts'), _sbCounts.converts);
+  animateCount(document.getElementById('stat-workers'), _sbCounts.workers);
+  animateCount(document.getElementById('stat-churches'), _sbCounts.churches);
+}
+
+(async () => {
+  try {
+    const r = await fetch('/api/stats');
+    if (!r.ok) return;
+    _sbCounts = await r.json();
+    tryAnimateStats();
+  } catch(e) {}
+})();
+
+const statsObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      _statsInView = true;
+      tryAnimateStats();
+      statsObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.4 });
+const statsEl = document.querySelector('.stats');
+if (statsEl) statsObs.observe(statsEl);
+
+// Step animation
+const stepObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const fill = document.getElementById('stepFill');
+      ['s1','s2','s3','s4'].forEach((id, i) => {
+        setTimeout(() => {
+          const el = document.getElementById(id);
+          if (el) el.classList.add('active');
+          if (fill) fill.style.width = `${(i+1) * 33}%`;
+        }, i * 500);
+      });
+      stepObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+const stepsGrid = document.querySelector('.steps-grid');
+if (stepsGrid) stepObs.observe(stepsGrid);
+
+// Feature card glow
+document.querySelectorAll('.fcard').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+    card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+  });
+});
+
+// Form submit
+async function handleSubmit(e) {
+  e.preventDefault();
+  const btn = document.querySelector('.sbtn');
+  const errBox = document.getElementById('regError');
+  errBox.style.display = 'none';
+  btn.textContent = 'Inscription en cours…';
+  btn.disabled = true;
+  const data = {
+    church_name: document.getElementById('church_name').value,
+    admin_name:  document.getElementById('admin_name').value,
+    phone:       document.getElementById('phone').value,
+    email:       document.getElementById('email').value,
+    location:    document.getElementById('location').value,
+    country:     document.getElementById('country').value,
+    size:        document.getElementById('size').value,
+    outreaches:  document.getElementById('outreaches').value,
+    notes:       document.getElementById('notes').value,
+    heard_about: document.getElementById('heard_about').value,
+    confirm_real: document.getElementById('confirm_real').checked,
+    website:     document.getElementById('website').value,
+    signup_source:       (window.hfSource || {}).src || '',
+    signup_landing_path: (window.hfSource || {}).from || '',
+    time_zone: (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(),
+  };
+  try {
+    const res = await fetch('/api/register', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data) });
+    const result = await res.json().catch(() => ({}));
+    if (result.success) {
+      document.getElementById('regForm').style.display = 'none';
+      const nameEl = document.getElementById('successChurchName');
+      if (nameEl) nameEl.textContent = data.church_name;
+      document.getElementById('successMsg').style.display = 'block';
+    } else throw Object.assign(new Error(result.error || ''), { fromServer: !!result.error });
+  } catch(err) {
+    btn.textContent = 'Inscrire mon église →';
+    btn.disabled = false;
+    // Show the server's reason (e.g. a placeholder name, or email already registered); otherwise a generic message
+    errBox.textContent = err.fromServer ? window.hfFrenchError(err.message) : 'Une erreur est survenue. Veuillez écrire directement à adeniyi.tosin@harvestflows.com.';
+    errBox.style.display = 'block';
+    errBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+}
+
+// FAQ accordion
+function toggleFaq(item) {
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+// Typing effect on first convert name
+(function() {
+  const el = document.getElementById('typing-name');
+  if (!el) return;
+  const full = el.textContent;
+  el.textContent = '';
+  let i = 0;
+  setTimeout(function type() {
+    el.textContent = full.slice(0, ++i);
+    if (i < full.length) setTimeout(type, 70);
+  }, 1400);
+})();
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) { t.scrollIntoView({ behavior:'smooth' }); document.getElementById('nav').classList.remove('open'); }
+  });
+});
+
+// Barnabas typewriter
+(function(){
+  const lines = [
+    "Chaque âme suivie, aucune oubliée.",
+    "Ce converti n’a pas été appelé depuis 9 jours. Ne le perdons pas.",
+    "Votre taux de suivi a bondi de 12 % cette semaine. La moisson est là.",
+    "Nouveau converti enregistré. Je l’ai déjà signalé pour un suivi sous 48 heures."
+  ];
+  const el = document.getElementById('barnabas-typewriter');
+  const bubble = document.getElementById('barnabas-bubble');
+  const wrap = document.getElementById('barnabas-wrap');
+  if (!el || !bubble || !wrap) return;
+
+  let lineIdx = 0, charIdx = 0, deleting = false, started = false;
+  const TYPE = 46, DEL = 22, PAUSE_AFTER = 2800, PAUSE_BEFORE = 420;
+
+  function tick() {
+    const line = lines[lineIdx];
+    if (!deleting) {
+      charIdx++;
+      el.textContent = line.slice(0, charIdx);
+      if (charIdx === line.length) { deleting = true; setTimeout(tick, PAUSE_AFTER); return; }
+    } else {
+      charIdx--;
+      el.textContent = line.slice(0, charIdx);
+      if (charIdx === 0) {
+        deleting = false;
+        lineIdx = (lineIdx + 1) % lines.length;
+        setTimeout(tick, PAUSE_BEFORE);
+        return;
+      }
+    }
+    setTimeout(tick, deleting ? DEL : TYPE);
+  }
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting && !started) {
+        started = true;
+        bubble.classList.add('visible');
+        setTimeout(tick, 700);
+        obs.disconnect();
+      }
+    });
+  }, { threshold: 0.35 });
+  obs.observe(wrap);
+})();
+</script>
+
+<script src="/assets/fr-errors.js" defer></script>
+<script src="/support-widget.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.harvestflows.com/#organization",
+      "name": "HarvestFlow",
+      "url": "https://www.harvestflows.com/",
+      "logo": "https://www.harvestflows.com/assets/logo.png",
+      "email": "adeniyi.tosin@harvestflows.com",
+      "slogan": "Semez la graine. Suivez la croissance.",
+      "description": "HarvestFlow est un logiciel de suivi pour les églises : il aide les églises du monde entier à suivre les nouveaux convertis et les nouveaux visiteurs, et à accompagner le discipulat.",
+      "sameAs": ["https://www.linkedin.com/company/118643956/", "https://www.youtube.com/@harvestflows", "https://harvestflows.substack.com"],
+      "founder": {
+        "@type": "Person",
+        "@id": "https://www.harvestflows.com/#founder",
+        "name": "Adeniyi Owolabi",
+        "sameAs": ["https://www.linkedin.com/in/adeniyiowolabi"]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.harvestflows.com/#website",
+      "name": "HarvestFlow",
+      "url": "https://www.harvestflows.com/",
+      "publisher": { "@id": "https://www.harvestflows.com/#organization" },
+      "inLanguage": "en"
+    }
+  ]
+}
+</script>
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "HarvestFlow",
+  "url": "https://www.harvestflows.com",
+  "logo": "https://www.harvestflows.com/assets/logo.png",
+  "description": "HarvestFlow aide les églises à suivre chaque converti, de l’évangélisation au discipulat : contacts, étapes, persévérance et cellules.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD",
+    "description": "Gratuit pendant la bêta"
+  },
+  "provider": {
+    "@type": "Organization",
+    "name": "HarvestFlow",
+    "url": "https://www.harvestflows.com",
+    "logo": "https://www.harvestflows.com/assets/logo.png",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "adeniyi.tosin@harvestflows.com",
+      "contactType": "customer support"
+    }
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Les données de mon église sont-elles en sécurité ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chaque église dispose d’un espace entièrement isolé. Aucune église ne voit les données d’une autre. Toutes les données sont chiffrées et stockées de façon sécurisée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Que se passe-t-il après la bêta ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les premières églises seront toujours récompensées. Au lancement des formules payantes, les églises de la bêta garderont un tarif préférentiel, nettement plus bas que celui des nouvelles inscrites."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les ouvriers ont-ils besoin d’un smartphone ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tout téléphone récent doté d’un navigateur convient. Aucune application à télécharger. Il suffit d’un numéro de téléphone et d’un navigateur."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Est-ce que cela fonctionne sans Internet ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Les ouvriers peuvent consulter leurs convertis et noter leurs appels hors ligne. Tout se synchronise automatiquement au retour du réseau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de temps prend la mise en place ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Moins de 24 heures. Inscrivez-vous aujourd’hui : nous préparons votre espace, vous recevez votre accès et pouvez ajouter des convertis aussitôt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Puis-je importer mes listes de convertis ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. HarvestFlow accepte l’import CSV en masse. Envoyez votre tableau et tous vos convertis sont aussitôt dans le système."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on aussi gérer nos membres actuels, pas seulement les convertis ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. HarvestFlow tient un annuaire complet des membres, avec leur statut, leur famille, leur cellule et leur département. Tenez un registre à chaque culte, envoyez un message « Vous nous avez manqué » aux absents et confiez à leur responsable une tâche de soin pastoral pour chacun. Vous pouvez importer votre liste de membres depuis un fichier CSV."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

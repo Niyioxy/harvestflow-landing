@@ -1,0 +1,81 @@
+# Shared by the pages: menu, footer, buttons. Format: an English line, then "= " and its French.
+Main
+= Menu principal
+Features
+= Fonctionnalités
+How it works
+= Comment ça marche
+Pricing
+= Tarifs
+Sign in
+= Se connecter
+Register free
+= S’inscrire
+Open menu
+= Ouvrir le menu
+Home
+= Accueil
+About
+= À propos
+Free resources
+= Ressources gratuites
+Security
+= Sécurité
+Privacy Policy
+= Politique de confidentialité
+Terms of Service
+= Conditions d’utilisation
+Contact
+= Contact
+Free during beta
+= Gratuit pendant la bêta
+Register your church free
+= Inscrire mon église gratuitement
+Set up in under 24 hours. Works on any phone with a browser.
+= Prêt en moins de 24 heures. Fonctionne sur tout téléphone doté d’un navigateur.
+Frequently asked questions
+= Questions fréquentes
+Related
+= À lire aussi
+Start following up every person
+= Commencez à suivre chaque personne
+Register your church free and have your workspace ready within 24 hours.
+= Inscrivez votre église gratuitement ; votre espace de travail sera prêt sous 24 heures.
+Church convert tracking software
+= Logiciel de suivi des convertis
+New convert follow-up system
+= Suivi des nouveaux convertis
+First-time visitor follow-up
+= Suivi des nouveaux visiteurs
+Cell group management software
+= Gestion des cellules
+Church membership software
+= Gestion des membres
+Church WhatsApp follow-up
+= Suivi par WhatsApp
+Discipleship tracking software
+= Suivi du discipulat
+All HarvestFlow features
+= Toutes les fonctionnalités de HarvestFlow
+Convert tracking
+= Suivi des convertis
+New convert follow-up
+= Suivi des nouveaux convertis
+First-time visitors
+= Nouveaux visiteurs
+Register every decision, assign workers and see who has been reached.
+= Enregistrez chaque décision, désignez des ouvriers et voyez qui a été contacté.
+A shared list, one-tap calls and a record of every conversation.
+= Une liste partagée, des appels en un geste et une trace de chaque conversation.
+QR check-in, an automatic welcome sequence and a welcomer to call.
+= Enregistrement par QR code, messages de bienvenue automatiques et un membre de l’accueil qui appelle.
+Leader registers, absence follow-up and pastoral care tasks.
+= Registres des responsables, suivi des absences et tâches de soin pastoral.
+Five milestones and retention at month 1, 3 and 6.
+= Cinq étapes et la persévérance à 1, 3 et 6 mois.
+HarvestFlow: how it works
+= HarvestFlow : comment ça marche
+A quick tour of HarvestFlow, church follow-up software: register new converts and visitors, give each one a named follow-up worker, record every call and see who has not been reached.
+= Une présentation rapide (en anglais) de HarvestFlow, le logiciel de suivi pour les églises : enregistrez les nouveaux convertis et les visiteurs, confiez chacun à un ouvrier précis, notez chaque appel et voyez qui n’a pas encore été contacté.
+See how HarvestFlow works (1:15)
+= Découvrez HarvestFlow (1:15, en anglais)

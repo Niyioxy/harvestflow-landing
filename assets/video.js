@@ -17,7 +17,7 @@
   document.querySelectorAll(".yt[data-id]").forEach(function (box) {
     var id = box.getAttribute("data-id"), title = box.getAttribute("data-title") || "Play video";
     var btn = document.createElement("button");
-    btn.setAttribute("aria-label", "Play video: " + title);
+    btn.setAttribute("aria-label", (document.documentElement.lang === "fr" ? "Lire la vidéo : " : "Play video: ") + title);
     var img = document.createElement("img");
     img.src = "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
     img.alt = ""; img.loading = "lazy"; img.width = 480; img.height = 360;

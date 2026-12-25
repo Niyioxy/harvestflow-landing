@@ -1,0 +1,601 @@
+# ---------- home page ----------
+HarvestFlow: Church Convert Tracking & Discipleship Software
+= HarvestFlow : logiciel de suivi des convertis et de discipulat
+Free during beta: track every convert from outreach to discipleship, and every member with attendance registers, cell groups and pastoral care.
+= Gratuit pendant la bêta : suivez chaque converti, de l’évangélisation au discipulat, et chaque membre grâce aux présences, aux cellules et au soin pastoral.
+Track every convert from altar call to discipleship with automated follow-ups and retention dashboards. Free during beta.
+= Suivez chaque converti, de l’appel à l’autel au discipulat, avec un suivi automatisé et des tableaux de bord. Gratuit pendant la bêta.
+HarvestFlow: church convert tracking and discipleship software, free during beta
+= HarvestFlow : logiciel de suivi des convertis et de discipulat, gratuit pendant la bêta
+Track every convert from altar call to discipleship. Free for churches during beta.
+= Suivez chaque converti, de l’appel à l’autel au discipulat. Gratuit pour les églises pendant la bêta.
+🌾 Beta is open — Free access for the first 50 churches. <strong>Spots filling fast.</strong>
+= 🌾 La bêta est ouverte : accès gratuit pour les 50 premières églises. <strong>Les places partent vite.</strong>
+Dismiss
+= Fermer
+Christmas visitors: set up free QR check-in before Sunday →
+= Visiteurs de Noël : préparez votre QR code d’accueil gratuit avant dimanche →
+Church convert tracking &amp; discipleship software
+= Logiciel de suivi des convertis et de discipulat
+Sow the Seed.
+= Semez la graine.
+Track the Growth.
+= Suivez la croissance.
+HarvestFlow helps churches everywhere turn outreach altar calls into lifelong disciples. Track every convert from day one — follow-ups, milestones, retention and beyond — then keep every member connected with registers, cell groups and pastoral care.
+= HarvestFlow aide les églises du monde entier à faire de ceux qui répondent à l’appel des disciples pour la vie. Suivez chaque converti dès le premier jour (contacts, étapes, persévérance), puis gardez chaque membre en lien grâce aux registres, aux cellules et au soin pastoral.
+Register Your Church Free
+= Inscrire mon église gratuitement
+See Features
+= Voir les fonctionnalités
+Converts
+= Convertis
+Workers
+= Ouvriers
+Church Live
+= Églises actives
+Free Beta
+= Bêta gratuite
+Meet Your Guide
+= Votre guide
+"Every soul tracked,<br>none forgotten."
+= « Chaque âme suivie,<br>aucune oubliée. »
+— Barnabas, HarvestFlow
+= Barnabas, HarvestFlow
+Contacted
+= Contacté
+Follow-ups Today
+= Suivis du jour
+Members
+= Membres
+Recent Converts
+= Convertis récents
+Active
+= Actif
+Irregular
+= Irrégulier
+Adebimpe's Milestones
+= Étapes d’Adebimpe
+Church Visit
+= Venue à l’église
+Cell Group
+= Cellule
+🌾 Convert Registry ·
+= 🌾 Registre des convertis ·
+🎙️ Voice Registration ·
+= 🎙️ Enregistrement vocal ·
+📞 Click-to-Call ·
+= 📞 Appel en un clic ·
+⛪ Discipleship Milestones ·
+= ⛪ Étapes du discipulat ·
+📊 Retention Dashboard ·
+= 📊 Tableau de persévérance ·
+📱 WhatsApp Blast ·
+= 📱 Envoi groupé WhatsApp ·
+📶 Works Offline ·
+= 📶 Fonctionne hors ligne ·
+🔐 Role-Based Access ·
+= 🔐 Accès selon le rôle ·
+📥 CSV Export ·
+= 📥 Export CSV ·
+🏟️ Multi-Outreach ·
+= 🏟️ Plusieurs campagnes ·
+The Problem
+= Le problème
+Most churches lose converts before they become disciples
+= La plupart des églises perdent les convertis avant qu’ils deviennent disciples
+Thousands respond at outreaches every year. Without a system, most are never followed up, never retained, never discipled.
+= Chaque année, des milliers de personnes répondent à l’appel lors de campagnes. Sans système, la plupart ne sont jamais recontactées, jamais intégrées, jamais formées comme disciples.
+Paper Lists Get Lost
+= Les listes papier se perdent
+Convert cards end up in filing cabinets, never acted upon. Names without follow-up are just numbers.
+= Les fiches finissent dans une armoire, sans que personne ne s’en serve. Des noms sans suivi ne sont que des chiffres.
+No Follow-Up Accountability
+= Personne ne rend compte du suivi
+Workers say they called. Leadership can't verify. Converts fall through the cracks with no record.
+= Les ouvriers disent avoir appelé. Les responsables ne peuvent pas le vérifier. Des convertis se perdent sans laisser de trace.
+Retention is Invisible
+= La persévérance est invisible
+How many from last year's outreach are still in church? Most pastors have no idea.
+= Combien de personnes de la campagne de l’an dernier sont encore à l’église ? La plupart des pasteurs l’ignorent.
+No Pipeline View
+= Aucune vue d’ensemble
+From altar call to baptism to ministry — there's no visibility into where each soul is.
+= De l’appel à l’autel au baptême, puis au service : impossible de savoir où en est chaque âme.
+tracks every soul
+= suit chaque âme
+Everything your church needs<br>to disciple well
+= Tout ce qu’il faut à votre église<br>pour bien former des disciples
+Built specifically for churches running outreaches. Every feature designed around the discipleship journey.
+= Conçu pour les églises qui évangélisent. Chaque fonctionnalité est pensée autour du parcours de disciple.
+Convert Registry
+= Registre des convertis
+Register every convert from your outreach. Store name, phone, gender, age, location and decision type — all searchable.
+= Enregistrez chaque converti de votre campagne : nom, téléphone, sexe, âge, lieu et type de décision, le tout facile à retrouver.
+Core Feature
+= Essentiel
+Voice Registration
+= Enregistrement vocal
+Hold to speak — name, phone, location, all transcribed instantly. Powered by AI. Works in English, French, Spanish, Portuguese, Afrikaans, Swahili, Yoruba, Hausa and Pidgin.
+= Maintenez le bouton et parlez : nom, téléphone et lieu sont transcrits aussitôt grâce à l’IA. Fonctionne en français, anglais, espagnol, portugais, afrikaans, swahili, yoruba, haoussa et pidgin.
+AI-Powered
+= Avec l’IA
+Click-to-Call Tracking
+= Appels en un clic
+Workers tap a name, their phone dialer opens. Every call attempt is automatically logged. No more unverified claims.
+= L’ouvrier touche un nom et le téléphone compose le numéro. Chaque tentative d’appel est notée automatiquement. Fini les affirmations invérifiables.
+Accountability
+= Transparence
+Discipleship Milestones
+= Étapes du discipulat
+Track each convert: first contact, church visit, cell group, baptism and ministry unit. See everyone's journey at a glance.
+= Suivez chaque converti : premier contact, venue à l’église, cellule, baptême et service. Le parcours de chacun, d’un coup d’œil.
+Growth Tracking
+= Croissance
+Retention Dashboard
+= Tableau de persévérance
+See how many converts are active at Month 1, 3 and 6. Identify who is irregular or unreachable before it's too late.
+= Voyez combien de convertis sont actifs à 1, 3 et 6 mois. Repérez ceux qui deviennent irréguliers ou injoignables avant qu’il ne soit trop tard.
+Retention
+= Persévérance
+SMS / WhatsApp Blast
+= Envoi groupé SMS / WhatsApp
+Send personalised messages to all your converts in one click. Each convert receives a message with their own name. WhatsApp-first with SMS fallback.
+= Envoyez des messages personnalisés à tous vos convertis en un clic. Chacun reçoit un message à son nom. WhatsApp d’abord, SMS en secours.
+Engagement
+= Contact
+Works Offline
+= Fonctionne hors ligne
+Workers can view converts and log calls without internet. Everything syncs automatically when back online.
+= Les ouvriers consultent les fiches et notent leurs appels sans Internet. Tout se synchronise automatiquement au retour du réseau.
+Offline-First
+= Hors ligne
+Role-Based Access
+= Accès selon le rôle
+Admins see everything. Coordinators manage teams. Workers see only their assigned converts. Everyone in their lane.
+= Les administrateurs voient tout. Les coordinateurs gèrent les équipes. Les ouvriers ne voient que leurs convertis. À chacun son rôle.
+CSV Export Reports
+= Rapports exportables en CSV
+Download your convert registry, follow-up history and retention summary as CSV files for deeper analysis.
+= Téléchargez le registre des convertis, l’historique du suivi et le bilan de persévérance en CSV pour les analyser en détail.
+Reporting
+= Rapports
+Membership &amp; Care
+= Membres et soin pastoral
+Keep every member,<br>not just every convert
+= Gardez chaque membre,<br>pas seulement chaque converti
+When a convert settles, they become a member, and HarvestFlow keeps caring for them. Know who is in your church, who came on Sunday and who needs a call this week. <a href="/church-membership-software">See church membership software →</a>
+= Quand un converti s’établit dans l’église, il devient membre, et HarvestFlow vous aide à continuer de prendre soin de lui. Sachez qui fait partie de votre église, qui est venu dimanche et qui a besoin d’un appel cette semaine. <a href="/church-membership-software">Voir la gestion des membres →</a>
+Member Directory
+= Annuaire des membres
+Every member in one searchable list: phone, email, address, birthday, marital status, occupation and the date they joined.
+= Tous les membres dans une seule liste avec recherche : téléphone, e-mail, adresse, anniversaire, situation familiale, profession et date d’arrivée.
+Membership
+= Membres
+Membership Stages
+= Statuts des membres
+New member, full member, inactive or relocated. Filter by stage and see at a glance who is settled and who is drifting.
+= Nouveau membre, membre à part entière, inactif ou parti ailleurs. Filtrez par statut et voyez d’un coup d’œil qui est bien établi et qui s’éloigne.
+Convert to Member
+= De converti à membre
+When a convert settles in, promote them to a member in one tap. Their details and story come with them.
+= Quand un converti s’est établi, faites-en un membre en un geste. Ses informations et son histoire le suivent.
+Discipleship
+= Discipulat
+Families &amp; Children
+= Familles et enfants
+Link children to a parent. Children are counted at every service but never messaged; anything for them goes to the parent.
+= Rattachez les enfants à un parent. Ils sont comptés à chaque culte mais ne reçoivent jamais de message ; tout ce qui les concerne est envoyé au parent.
+Families
+= Familles
+Attendance Registers
+= Registres de présence
+One register for each service, however many services you hold in a week. Members can also check themselves in with a QR code at the door.
+= Un registre par culte, quel que soit leur nombre dans la semaine. Les membres peuvent aussi s’enregistrer eux-mêmes avec un QR code à l’entrée.
+Attendance
+= Présence
+"We Missed You" Messages
+= Messages « Vous nous avez manqué »
+After each service, members who weren't there get a caring WhatsApp message from the church, at the time you choose.
+= Après chaque culte, les absents reçoivent un message WhatsApp bienveillant de l’église, à l’heure que vous choisissez.
+Automatic
+= Automatique
+Pastoral Care Tasks
+= Tâches de soin pastoral
+Every absent adult member becomes a care task for their undershepherd or cell leader. It closes itself when they come back.
+= Chaque adulte absent devient une tâche pour son berger ou son responsable de cellule. Elle se ferme d’elle-même à son retour.
+Care
+= Soin
+Cell Groups &amp; Departments
+= Cellules et départements
+Place members in cell groups and departments. Cell leaders and department heads see their own people and take their own registers.
+= Répartissez les membres dans des cellules et des départements. Leurs responsables voient leurs propres membres et tiennent leurs propres registres.
+Structure
+= Organisation
+Bring Your Member List
+= Importez votre liste de membres
+Already have members in a spreadsheet? Import them from a CSV file and start taking registers the same day.
+= Vos membres sont déjà dans un tableau ? Importez-les depuis un fichier CSV et tenez vos premiers registres le jour même.
+Quick Setup
+= Démarrage rapide
+How It Works
+= Comment ça marche
+Up and running in minutes
+= Opérationnel en quelques minutes
+No technical knowledge required. If you can use WhatsApp, you can use HarvestFlow.
+= Aucune compétence technique requise. Si vous savez utiliser WhatsApp, vous saurez utiliser HarvestFlow.
+Register Your Church
+= Inscrivez votre église
+Fill in your church name, location and admin details. Your private workspace is ready instantly.
+= Indiquez le nom de votre église, son lieu et les coordonnées de l’administrateur. Votre espace privé est prêt aussitôt.
+Add Your Outreach
+= Ajoutez votre campagne
+Create an outreach event and import your convert list. Bulk CSV import supported.
+= Créez une campagne et importez votre liste de convertis. L’import CSV en masse est possible.
+Assign Workers
+= Désignez les ouvriers
+Add your follow-up team. Each worker gets a login and sees only their assigned converts.
+= Ajoutez votre équipe de suivi. Chaque ouvrier reçoit un accès et ne voit que ses convertis.
+Start Following Up
+= Commencez le suivi
+Workers call directly from the app. Every interaction is logged. Leadership monitors in real time.
+= Les ouvriers appellent depuis l’application. Chaque échange est noté. Les responsables suivent tout en temps réel.
+The Discipleship Pipeline
+= Le parcours de disciple
+Every convert moves through these stages. HarvestFlow tracks them all.
+= Chaque converti passe par ces étapes. HarvestFlow les suit toutes.
+Altar Call
+= Appel à l’autel
+Day 0
+= Jour 0
+Within 48h
+= Sous 48 h
+First Sunday
+= Premier dimanche
+Connected
+= Intégré
+Baptized
+= Baptisé
+Committed
+= Engagé
+Ministry
+= Ministère
+Serving
+= En service
+*Industry average conversion rates across each discipleship stage
+= *Taux de passage moyens du secteur à chaque étape du discipulat
+Early Adopter
+= Parmi les premières
+Trusted by growing churches
+= Des églises en croissance nous font confiance
+HarvestFlow is live with churches across Africa, the UK and beyond — tracking converts, automating follow-ups, and sending personalised messages to every soul by name.
+= HarvestFlow est utilisé par des églises en Afrique, au Royaume-Uni et ailleurs pour suivre les convertis, automatiser les contacts et envoyer à chacun un message à son nom.
+"HarvestFlow transformed how we handle our outreach follow-up. We can now see exactly who has been called, who attended church and who needs more attention. Every soul is accounted for."
+= « HarvestFlow a transformé notre suivi après les campagnes. Nous voyons maintenant exactement qui a été appelé, qui est venu à l’église et qui a besoin de plus d’attention. Aucune âme n’est oubliée. » (traduit de l’anglais)
+First Church on HarvestFlow · Beta Partner
+= Première église sur HarvestFlow · Partenaire bêta
+Live at <span style="color:var(--gold)">Perfection Bible Church, Nigeria</span> · Beta now open to churches worldwide
+= Utilisé à <span style="color:var(--gold)">Perfection Bible Church, Nigeria</span> · Bêta ouverte aux églises du monde entier
+Free during beta.<br>Always generous.
+= Gratuit pendant la bêta.<br>Toujours généreux.
+We're growing with churches. Early adopters get full access free while we build together. Future pricing will always reward those who joined first.
+= Nous grandissons avec les églises. Les premières inscrites ont un accès complet et gratuit pendant que nous construisons ensemble. Les futurs tarifs récompenseront toujours celles qui sont venues en premier.
+Built for churches everywhere
+= Conçu pour les églises du monde entier
+AI voice registration in English, French, Spanish, Portuguese, Afrikaans, Swahili and more. International phone number support. SMS and WhatsApp delivery to over 180 countries.
+= Enregistrement vocal par IA en français, anglais, espagnol, portugais, afrikaans, swahili et plus encore. Numéros de téléphone internationaux acceptés. Envoi de SMS et de messages WhatsApp dans plus de 180 pays.
+Your data stays yours
+= Vos données restent les vôtres
+Each church's data is fully isolated. No church can see another's converts. Export your data as CSV at any time.
+= Les données de chaque église sont entièrement isolées. Aucune église ne voit les convertis d’une autre. Exportez vos données en CSV à tout moment.
+Works in the field
+= Utilisable sur le terrain
+Offline-first design means your workers can register converts even without internet, syncing automatically when back online.
+= Vos ouvriers peuvent enregistrer des convertis même sans Internet ; tout se synchronise automatiquement au retour du réseau.
+Up in 24 hours
+= Prêt en 24 heures
+Register today. We set up your private workspace and send your login credentials within 24 hours. No technical setup required.
+= Inscrivez-vous aujourd’hui. Nous préparons votre espace privé et vous envoyons vos accès sous 24 heures. Aucune installation technique.
+Beta — Free
+= Bêta gratuite
+Full access for your church
+= Accès complet pour votre église
+$0
+= 0 $
+Free during beta · No credit card required
+= Gratuit pendant la bêta · Sans carte bancaire
+<span class="ck">✓</span> Unlimited converts
+= <span class="ck">✓</span> Convertis illimités
+<span class="ck">✓</span> Unlimited workers
+= <span class="ck">✓</span> Ouvriers illimités
+<span class="ck">✓</span> Unlimited outreach events
+= <span class="ck">✓</span> Campagnes illimitées
+<span class="ck">✓</span> Voice registration (AI-powered)
+= <span class="ck">✓</span> Enregistrement vocal (IA)
+<span class="ck">✓</span> Click-to-call tracking
+= <span class="ck">✓</span> Appels en un clic
+<span class="ck">✓</span> WhatsApp / SMS blast
+= <span class="ck">✓</span> Envoi groupé WhatsApp / SMS
+<span class="ck">✓</span> Offline-first access
+= <span class="ck">✓</span> Accès hors ligne
+<span class="ck">✓</span> CSV export reports
+= <span class="ck">✓</span> Rapports exportables en CSV
+<span class="ck">✓</span> Role-based access control
+= <span class="ck">✓</span> Accès selon le rôle
+<span class="ck">✓</span> Priority support during beta
+= <span class="ck">✓</span> Assistance prioritaire pendant la bêta
+Register Your Church Now
+= Inscrire mon église maintenant
+Why Switch
+= Pourquoi changer
+HarvestFlow vs Paper &amp; Spreadsheets
+= HarvestFlow face au papier et aux tableaux
+See exactly what changes when your church moves from paper to HarvestFlow.
+= Voyez exactement ce qui change quand votre église passe du papier à HarvestFlow.
+📋 Paper / Spreadsheets
+= 📋 Papier / tableaux
+Find a convert instantly
+= Retrouver un converti aussitôt
+✗ Hours of searching
+= ✗ Des heures de recherche
+✓ Search in seconds
+= ✓ Trouvé en quelques secondes
+Track who called who
+= Savoir qui a appelé qui
+✗ Worker's word
+= ✗ Sur parole
+✓ Logged automatically
+= ✓ Noté automatiquement
+Know retention rates
+= Connaître la persévérance
+✗ No idea
+= ✗ Aucune idée
+✓ Month 1, 3, 6 dashboard
+= ✓ Tableau à 1, 3 et 6 mois
+Works without internet
+= Fonctionne sans Internet
+✗ Need the file
+= ✗ Il faut le fichier
+✓ Offline-first
+= ✓ Oui, hors ligne
+Leadership reports
+= Rapports aux responsables
+✗ Manual compilation
+= ✗ Compilés à la main
+✓ Automated WhatsApp daily
+= ✓ Chaque jour sur WhatsApp
+Data security
+= Sécurité des données
+✗ Anyone can access
+= ✗ Accessibles à tous
+✓ Role-based access
+= ✓ Accès selon le rôle
+Scale to 1,000+ converts
+= Gérer plus de 1 000 convertis
+✗ Chaos
+= ✗ Le chaos
+✓ Built for scale
+= ✓ Conçu pour grandir
+Guides
+= Guides
+See how HarvestFlow handles each step
+= Voyez comment HarvestFlow gère chaque étape
+From the first decision to a settled place in your church, with the detail behind each part.
+= De la première décision à une place dans votre église, avec le détail de chaque partie.
+Cell groups
+= Cellules
+WhatsApp follow-up
+= Suivi par WhatsApp
+Personalised, scheduled and weekly messages with an SMS fallback.
+= Messages personnalisés, programmés et hebdomadaires, avec le SMS en secours.
+See all features →
+= Voir toutes les fonctionnalités →
+FAQ
+= FAQ
+Questions we get asked
+= Les questions qu’on nous pose
+Everything you need to know before registering your church.
+= Tout ce qu’il faut savoir avant d’inscrire votre église.
+Is my church's data secure?
+= Les données de mon église sont-elles en sécurité ?
+Each church has a fully isolated workspace. No church can see another's data. All data is encrypted and stored securely on enterprise-grade infrastructure.
+= Chaque église dispose d’un espace entièrement isolé. Aucune église ne voit les données d’une autre. Toutes les données sont chiffrées et stockées de façon sécurisée sur une infrastructure de niveau professionnel.
+Each church has a fully isolated workspace. No church can see another's data. All data is encrypted and stored securely.
+= Chaque église dispose d’un espace entièrement isolé. Aucune église ne voit les données d’une autre. Toutes les données sont chiffrées et stockées de façon sécurisée.
+What happens after beta?
+= Que se passe-t-il après la bêta ?
+Early adopters will always be rewarded. When paid plans launch, beta churches get grandfathered pricing — significantly lower than new sign-ups. You'll never pay more for joining first.
+= Les premières églises seront toujours récompensées. Au lancement des formules payantes, les églises de la bêta garderont un tarif préférentiel, nettement plus bas que celui des nouvelles inscrites. Vous ne paierez jamais plus pour être venus en premier.
+Early adopters will always be rewarded. When paid plans launch, beta churches get grandfathered pricing significantly lower than new sign-ups.
+= Les premières églises seront toujours récompensées. Au lancement des formules payantes, les églises de la bêta garderont un tarif préférentiel, nettement plus bas que celui des nouvelles inscrites.
+Do workers need smartphones?
+= Les ouvriers ont-ils besoin d’un smartphone ?
+Any modern phone with a browser works. No app download required. Workers just need a phone number and browser access — even basic Android phones are supported.
+= Tout téléphone récent doté d’un navigateur convient. Aucune application à télécharger. Il suffit d’un numéro de téléphone et d’un navigateur ; même les téléphones Android d’entrée de gamme fonctionnent.
+Any modern phone with a browser works. No app download required. Workers just need a phone number and browser access.
+= Tout téléphone récent doté d’un navigateur convient. Aucune application à télécharger. Il suffit d’un numéro de téléphone et d’un navigateur.
+Does it work without internet?
+= Est-ce que cela fonctionne sans Internet ?
+Yes. Workers can view their converts and log calls offline. Everything syncs automatically when back online. Perfect for remote outreach areas with limited connectivity.
+= Oui. Les ouvriers peuvent consulter leurs convertis et noter leurs appels hors ligne. Tout se synchronise automatiquement au retour du réseau. Idéal pour les campagnes dans des zones mal couvertes.
+Yes. Workers can view their converts and log calls offline. Everything syncs automatically when back online.
+= Oui. Les ouvriers peuvent consulter leurs convertis et noter leurs appels hors ligne. Tout se synchronise automatiquement au retour du réseau.
+How long does setup take?
+= Combien de temps prend la mise en place ?
+Less than 24 hours. Register today, we set up your workspace, you get your login and can start adding converts immediately. Our team handles everything — no technical knowledge required.
+= Moins de 24 heures. Inscrivez-vous aujourd’hui : nous préparons votre espace, vous recevez votre accès et pouvez ajouter des convertis aussitôt. Notre équipe s’occupe de tout, sans compétence technique de votre part.
+Less than 24 hours. Register today, we set up your workspace, you get your login and can start adding converts immediately.
+= Moins de 24 heures. Inscrivez-vous aujourd’hui : nous préparons votre espace, vous recevez votre accès et pouvez ajouter des convertis aussitôt.
+Can I import existing convert lists?
+= Puis-je importer mes listes de convertis ?
+Yes. HarvestFlow supports bulk CSV import. Upload your existing spreadsheet and all your converts are in the system instantly. We also provide a template to format your data correctly.
+= Oui. HarvestFlow accepte l’import CSV en masse. Envoyez votre tableau et tous vos convertis sont aussitôt dans le système. Nous fournissons aussi un modèle pour bien présenter vos données.
+Yes. HarvestFlow supports bulk CSV import. Upload your existing spreadsheet and all your converts are in the system instantly.
+= Oui. HarvestFlow accepte l’import CSV en masse. Envoyez votre tableau et tous vos convertis sont aussitôt dans le système.
+Can we manage our existing members too, not just converts?
+= Peut-on aussi gérer nos membres actuels, pas seulement les convertis ?
+Yes. HarvestFlow keeps a full member directory with membership stages, families, cell groups and departments. Take a register at every service, send a "we missed you" message to members who were absent, and give each absent member a pastoral care task for their leader. You can import your current member list from a CSV file.
+= Oui. HarvestFlow tient un annuaire complet des membres, avec leur statut, leur famille, leur cellule et leur département. Tenez un registre à chaque culte, envoyez un message « Vous nous avez manqué » aux absents et confiez à leur responsable une tâche de soin pastoral pour chacun. Vous pouvez importer votre liste de membres depuis un fichier CSV.
+Barnabas — HarvestFlow Guide
+= Barnabas, le guide de HarvestFlow
+Your Guide
+= Votre guide
+Meet Barnabas
+= Voici Barnabas
+HarvestFlow's guide and companion. Named after the biblical Son of Encouragement — the man who followed up on Paul when no one else would. That's exactly who your converts need.
+= Le guide et compagnon de HarvestFlow. Il porte le nom du « fils d’encouragement » de la Bible, l’homme qui est allé vers Paul quand personne d’autre ne le voulait. C’est exactement ce dont vos convertis ont besoin.
+Encouraging
+= Encourageant
+Witty
+= Plein d’esprit
+Tech-savvy
+= À l’aise avec la technologie
+Pastoral
+= Pastoral
+"Never let a convert slip through the cracks."
+= « Ne laissez jamais un converti se perdre en chemin. »
+Acts 4:36 · Son of Encouragement
+= Actes 4.36 · Fils d’encouragement
+Let Barnabas guide your church
+= Laissez Barnabas guider votre église
+Get Started
+= Commencer
+Register your church today
+= Inscrivez votre église aujourd’hui
+Join the growing community of churches using HarvestFlow to disciple every soul from their outreach.
+= Rejoignez les églises, toujours plus nombreuses, qui utilisent HarvestFlow pour faire un disciple de chaque âme gagnée.
+Workspace ready in 24 hours
+= Espace prêt en 24 heures
+We set everything up for you
+= Nous préparons tout pour vous
+No credit card required
+= Sans carte bancaire
+Completely free during beta
+= Entièrement gratuit pendant la bêta
+Dedicated onboarding support
+= Accompagnement au démarrage
+We walk you through setup personally
+= Nous vous guidons personnellement
+Export your data anytime
+= Exportez vos données à tout moment
+Your data always belongs to you
+= Vos données vous appartiennent toujours
+Church Registration
+= Inscription de l’église
+We'll set up your workspace within 24 hours.
+= Nous préparons votre espace sous 24 heures.
+Church Name *
+= Nom de l’église *
+e.g. Victory Chapel International
+= ex. Église Victoire Internationale
+Pastor / Admin Name *
+= Pasteur / administrateur *
+Full name
+= Prénom et nom
+Phone Number *
+= Téléphone *
+Your phone number
+= Avec l’indicatif du pays
+Email Address *
+= Adresse e-mail *
+admin@yourchurch.org
+= contact@votreeglise.org
+Church Location *
+= Lieu de l’église *
+City, State
+= Ville, région
+Country *
+= Pays *
+Country
+= Pays
+Select country
+= Choisir un pays
+Church Size
+= Taille de l’église
+Church size
+= Taille de l’église
+Select size
+= Choisir
+Outreaches per year
+= Campagnes d’évangélisation par an
+Select
+= Choisir
+How did you hear about HarvestFlow?
+= Comment avez-vous connu HarvestFlow ?
+Select (optional)
+= Choisir (facultatif)
+Anything else?
+= Autre chose à nous dire ?
+Tell us about your outreach ministry...
+= Parlez-nous de votre ministère d’évangélisation…
+Website
+= Site web
+I'm a pastor or church leader setting HarvestFlow up for my church's real use (not a test or demo).
+= Je suis pasteur ou responsable d’église et j’inscris mon église pour un usage réel (pas un test ni une démonstration).
+Register My Church →
+= Inscrire mon église →
+Registering...
+= Inscription en cours…
+Just exploring? <a href="https://wa.me/447823782762?text=Hi%20Adeniyi%2C%20I%27d%20like%20a%20tour%20of%20HarvestFlow" style="color:var(--gold)">WhatsApp Adeniyi for a guided tour</a> instead.
+= Vous voulez d’abord découvrir ? <a href="https://wa.me/447823782762?text=Bonjour%20Adeniyi%2C%20je%20voudrais%20une%20visite%20guid%C3%A9e%20de%20HarvestFlow" style="color:var(--gold)">Écrivez à Adeniyi sur WhatsApp pour une visite guidée</a>.
+Your workspace is created instantly. Check your email for the login link.
+= Votre espace est créé aussitôt. Le lien de connexion arrive par e-mail.
+By registering you agree to our <a href="/terms" style="color:var(--gold)">Terms</a> and <a href="/privacy" style="color:var(--gold)">Privacy Policy</a>.
+= En vous inscrivant, vous acceptez nos <a href="/terms" style="color:var(--gold)">Conditions d’utilisation</a> et notre <a href="/privacy" style="color:var(--gold)">Politique de confidentialité</a>.
+Already registered? <a href="https://app.harvestflows.com" style="color:var(--gold);">Sign in →</a>
+= Déjà inscrit ? <a href="https://app.harvestflows.com" style="color:var(--gold);">Se connecter →</a>
+You're in!
+= C’est fait !
+Your HarvestFlow workspace for <strong id="successChurchName" style="color:var(--gold)"></strong> has been created.<br><br> Check your email — we've sent you a magic link to access your workspace instantly. No password needed.<br><br>
+= L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe. L’e-mail est en anglais.<br><br>
+Can't find the email? Check your spam folder or WhatsApp Adeniyi at +44 7823 782762.
+= Vous ne trouvez pas l’e-mail ? Regardez dans vos courriers indésirables ou écrivez à Adeniyi sur WhatsApp au +44 7823 782762.
+Something went wrong. Please email adeniyi.tosin@harvestflows.com directly.
+= Une erreur est survenue. Veuillez écrire directement à adeniyi.tosin@harvestflows.com.
+Stay Connected
+= Restons en contact
+Get outreach &amp; discipleship insights in your inbox
+= Recevez nos conseils sur l’évangélisation et le discipulat
+Subscribe to the HarvestFlow blog for stories, tips and updates on helping churches disciple every soul.
+= Abonnez-vous au blog HarvestFlow (en anglais) : récits, conseils et nouveautés pour aider les églises à faire de chaque âme un disciple.
+Subscribe to the HarvestFlow blog
+= S’abonner au blog HarvestFlow
+Read the HarvestFlow blog →
+= Lire le blog HarvestFlow →
+Sow the seed. Track the growth.
+= Semez la graine. Suivez la croissance.
+Compare
+= Comparer
+Register
+= Inscription
+All features
+= Toutes les fonctionnalités
+Songflow app
+= Application Songflow
+First-timer follow-up
+= Suivi des nouveaux visiteurs
+Privacy
+= Confidentialité
+Terms
+= Conditions
+Cookie choices
+= Choix des cookies
+© 2026 HarvestFlow. Built with ♥ for the Church.
+= © 2026 HarvestFlow. Conçu avec ♥ pour l’Église.
+We use the Meta (Facebook) Pixel to measure our ads. It only loads if you accept. <a href="/privacy">Privacy Policy</a>
+= Nous utilisons le pixel Meta (Facebook) pour mesurer nos publicités. Il ne se charge que si vous l’acceptez. <a href="/privacy">Politique de confidentialité</a>
+Decline
+= Refuser
+Accept
+= Accepter
+Every soul tracked, none forgotten.
+= Chaque âme suivie, aucune oubliée.
+That convert hasn't been called in 9 days. Let's not lose them.
+= Ce converti n’a pas été appelé depuis 9 jours. Ne le perdons pas.
+Your follow-up rate jumped 12% this week. The harvest is real.
+= Votre taux de suivi a bondi de 12 % cette semaine. La moisson est là.
+New convert registered. I've already flagged them for 48-hour follow-up.
+= Nouveau converti enregistré. Je l’ai déjà signalé pour un suivi sous 48 heures.
+HarvestFlow is church follow-up software: it helps churches worldwide follow up new converts and first-time visitors and track discipleship.
+= HarvestFlow est un logiciel de suivi pour les églises : il aide les églises du monde entier à suivre les nouveaux convertis et les nouveaux visiteurs, et à accompagner le discipulat.
+HarvestFlow helps churches track every convert from outreach to discipleship. Manage follow-ups, milestones, retention and cell groups.
+= HarvestFlow aide les églises à suivre chaque converti, de l’évangélisation au discipulat : contacts, étapes, persévérance et cellules.

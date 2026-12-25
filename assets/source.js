@@ -28,9 +28,9 @@
   document.querySelectorAll("a[href]").forEach(function (a) {
     var url;
     try { url = new URL(a.getAttribute("href"), location.href); } catch (e) { return; }
-    var home = url.pathname === "/" && /(^|\.)harvestflows\.com$/.test(url.hostname);
+    var home = (url.pathname === "/" || url.pathname === "/fr") && /(^|\.)harvestflows\.com$/.test(url.hostname);
     // On the home page itself the form reads window.hfSource; its links just scroll
-    if (!home || url.hash !== "#register" || (url.origin === location.origin && location.pathname === "/")) return;
+    if (!home || url.hash !== "#register" || (url.origin === location.origin && location.pathname === url.pathname)) return;
     url.searchParams.set("src", src);
     url.searchParams.set("from", from);
     a.setAttribute("href", url.origin === location.origin ? url.pathname + url.search + url.hash : url.href);

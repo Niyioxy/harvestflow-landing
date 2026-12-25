@@ -7,10 +7,12 @@
   var button = nav.querySelector('.menu');
   var links = nav.querySelector('.links');
 
+  var fr = document.documentElement.lang === 'fr';
+
   function setOpen(open) {
     nav.classList.toggle('open', open);
     button.setAttribute('aria-expanded', String(open));
-    button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    button.setAttribute('aria-label', open ? (fr ? 'Fermer le menu' : 'Close menu') : (fr ? 'Ouvrir le menu' : 'Open menu'));
   }
   button.addEventListener('click', function () { setOpen(!nav.classList.contains('open')); });
   links.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });

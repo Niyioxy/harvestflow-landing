@@ -19,6 +19,10 @@
   if (window.__hfSupportMounted) return;
   window.__hfSupportMounted = true;
 
+  // The French pages (/fr) get the widget in French
+  const fr = document.documentElement.lang === "fr";
+  const T = (en, french) => (fr ? french : en);
+
   // ── Styles ──────────────────────────────────────────────────────────────
   const css = `
     .hf-bubble {
@@ -131,7 +135,7 @@
   // ── DOM ─────────────────────────────────────────────────────────────────
   const bubble = document.createElement("button");
   bubble.className = "hf-bubble";
-  bubble.setAttribute("aria-label", "Open support chat");
+  bubble.setAttribute("aria-label", T("Open support chat", "Ouvrir l’assistance"));
   bubble.innerHTML = "💬";
 
   const panel = document.createElement("div");
@@ -139,22 +143,22 @@
   panel.innerHTML = `
     <div class="hf-header">
       <div>
-        <div class="hf-header-title">Barnabas — HarvestFlow Support</div>
-        <div class="hf-header-sub">Usually replies instantly</div>
+        <div class="hf-header-title">${T("Barnabas — HarvestFlow Support", "Barnabas, assistance HarvestFlow")}</div>
+        <div class="hf-header-sub">${T("Usually replies instantly", "Répond en général aussitôt")}</div>
       </div>
-      <button class="hf-close" aria-label="Close">✕</button>
+      <button class="hf-close" aria-label="${T("Close", "Fermer")}">✕</button>
     </div>
     <div class="hf-messages" id="hf-messages"></div>
     <div class="hf-input-row">
-      <textarea class="hf-input" id="hf-input" placeholder="Ask anything..." rows="1"></textarea>
-      <button class="hf-send" id="hf-send" aria-label="Send">➤</button>
+      <textarea class="hf-input" id="hf-input" placeholder="${T("Ask anything...", "Posez votre question…")}" rows="1"></textarea>
+      <button class="hf-send" id="hf-send" aria-label="${T("Send", "Envoyer")}">➤</button>
     </div>
-    <div class="hf-footer">Powered by HarvestFlow</div>
+    <div class="hf-footer">${T("Powered by HarvestFlow", "Propulsé par HarvestFlow")}</div>
   `;
 
   const label = document.createElement("div");
   label.className = "hf-label";
-  label.textContent = "Chat with Barnabas";
+  label.textContent = T("Chat with Barnabas", "Parler à Barnabas");
 
   document.body.appendChild(label);
   document.body.appendChild(bubble);
@@ -240,18 +244,20 @@
       if (!res.ok) {
         renderMessage(
           "bot",
-          "Sorry, I'm having trouble right now. Please try again, or reach Adeniyi directly:\nWhatsApp: +447823782762\nEmail: adeniyi.tosin@harvestflows.com"
+          T("Sorry, I'm having trouble right now. Please try again, or reach Adeniyi directly:\nWhatsApp: +447823782762\nEmail: adeniyi.tosin@harvestflows.com",
+            "Désolé, j’ai un souci en ce moment. Réessayez, ou contactez Adeniyi directement :\nWhatsApp : +447823782762\nE-mail : adeniyi.tosin@harvestflows.com")
         );
         return;
       }
-      const reply = data.reply || "Sorry, I couldn't reply just now.";
+      const reply = data.reply || T("Sorry, I couldn't reply just now.", "Désolé, je n’ai pas pu répondre.");
       messages.push({ role: "assistant", content: reply });
       renderMessage("bot", reply);
     } catch (e) {
       hideTyping();
       renderMessage(
         "bot",
-        "Connection problem. Please try again, or message Adeniyi on WhatsApp: +447823782762"
+        T("Connection problem. Please try again, or message Adeniyi on WhatsApp: +447823782762",
+          "Problème de connexion. Réessayez, ou écrivez à Adeniyi sur WhatsApp : +447823782762")
       );
     } finally {
       isWaiting = false;
@@ -266,7 +272,7 @@
     bubble.innerHTML = "✕";
     if (messages.length === 0) {
       // Greeting
-      const greeting = "Hi! I'm Barnabas 👋 How can I help your church today?";
+      const greeting = T("Hi! I'm Barnabas 👋 How can I help your church today?", "Bonjour ! Je suis Barnabas 👋 Comment puis-je aider votre église aujourd’hui ?");
       messages.push({ role: "assistant", content: greeting });
       renderMessage("bot", greeting);
     }

@@ -1,0 +1,353 @@
+# ---------- pricing ----------
+HarvestFlow Pricing: Free During Beta
+= Tarifs HarvestFlow : gratuit pendant la bêta
+HarvestFlow is free for churches during the beta: every feature, every worker, and messaging included. Here is what that means and what comes next.
+= HarvestFlow est gratuit pour les églises pendant la bêta : toutes les fonctionnalités, tous les ouvriers et les messages inclus. Ce que cela veut dire, et la suite.
+Church follow-up software, free for churches during the beta.
+= Logiciel de suivi pour les églises, gratuit pendant la bêta.
+Free for churches during the beta
+= Gratuit pour les églises pendant la bêta
+<a href="/">HarvestFlow</a> / Pricing
+= <a href="/">HarvestFlow</a> / Tarifs
+HarvestFlow is free for churches during the beta
+= HarvestFlow est gratuit pour les églises pendant la bêta
+Every feature, every worker and leader, and messaging included. Free access is open to the first 50 churches.
+= Toutes les fonctionnalités, tous vos ouvriers et responsables, et les messages inclus. L’accès gratuit est ouvert aux 50 premières églises.
+No card needed. Set up in under 24 hours.
+= Aucune carte bancaire. Prêt en moins de 24 heures.
+What's included
+= Ce qui est inclus
+Register every decision, including by voice, and assign each person to a worker.
+= Enregistrez chaque décision, même à la voix, et confiez chaque personne à un ouvrier.
+Follow-up
+= Suivi
+One-tap calls, recorded outcomes, milestones and next steps.
+= Appels en un geste, résultats notés, étapes franchies et prochaines actions.
+QR check-in and a welcome sequence for visitors who agree to it.
+= Enregistrement par QR code et messages de bienvenue pour les visiteurs qui l’acceptent.
+Members and attendance
+= Membres et présence
+Cell groups, departments, registers and pastoral care.
+= Cellules, départements, registres et soin pastoral.
+WhatsApp and SMS
+= WhatsApp et SMS
+Personalised and scheduled messages, sent through HarvestFlow.
+= Messages personnalisés et programmés, envoyés depuis HarvestFlow.
+Everything else
+= Et tout le reste
+Reports and CSV export, offline use, roles and privacy, the ministers' rota and Barnabas, the in-app guide.
+= Rapports et export CSV, utilisation hors ligne, rôles et confidentialité, planning des ministres et Barnabas, le guide intégré.
+After the beta
+= Après la bêta
+Pricing will be announced before the beta ends, and every registered church will be told before any charge begins. Churches that join during the beta will keep generous pricing as a thank-you for helping shape HarvestFlow.
+= Les tarifs seront annoncés avant la fin de la bêta, et chaque église inscrite sera prévenue avant toute facturation. Les églises qui nous rejoignent pendant la bêta garderont un tarif avantageux, pour les remercier d’avoir contribué à façonner HarvestFlow.
+One thing to know about messaging: WhatsApp and SMS coverage depends on the messaging provider and varies by country (for example, SMS does not currently reach UK numbers). Test with a few numbers when you start.
+= À savoir pour les messages : la couverture WhatsApp et SMS dépend du fournisseur et varie selon les pays (par exemple, les SMS n’arrivent pas actuellement sur les numéros britanniques). Faites un essai avec quelques numéros au départ.
+Is HarvestFlow really free?
+= HarvestFlow est-il vraiment gratuit ?
+Yes. During the beta there is no charge to register a church, add workers and leaders, or use any feature, including WhatsApp and SMS messages sent through HarvestFlow.
+= Oui. Pendant la bêta, rien n’est facturé pour inscrire une église, ajouter des ouvriers et des responsables ou utiliser une fonctionnalité, y compris les messages WhatsApp et SMS envoyés depuis HarvestFlow.
+What happens when the beta ends?
+= Que se passera-t-il à la fin de la bêta ?
+Pricing will be announced before the beta ends, and every registered church will be told before any charge begins. Churches that join during the beta will keep generous pricing.
+= Les tarifs seront annoncés avant la fin de la bêta, et chaque église inscrite sera prévenue avant toute facturation. Les églises qui nous rejoignent pendant la bêta garderont un tarif avantageux.
+Do I need a card to register?
+= Faut-il une carte bancaire pour s’inscrire ?
+No. Register with your church's details and you receive a login link by email.
+= Non. Inscrivez-vous avec les coordonnées de votre église et vous recevrez un lien de connexion par e-mail.
+Can I take my data with me?
+= Puis-je récupérer mes données ?
+Yes. You can download your registry, follow-up history, attendance and retention as CSV files at any time.
+= Oui. Vous pouvez télécharger à tout moment votre registre, l’historique du suivi, les présences et les chiffres de persévérance en fichiers CSV.
+
+# ---------- features ----------
+HarvestFlow Features: Church Follow-Up Software
+= Fonctionnalités de HarvestFlow, logiciel de suivi pour église
+Convert tracking, first-timer follow-up, membership, attendance, cell groups, WhatsApp messaging and discipleship reports in one church platform.
+= Suivi des convertis et des nouveaux visiteurs, membres, présences, cellules, messages WhatsApp et rapports de discipulat sur une seule plateforme.
+Everything HarvestFlow does for church follow-up, from the altar call to active discipleship.
+= Tout ce que HarvestFlow fait pour le suivi dans votre église, de l’appel à l’autel au discipulat.
+<a href="/">HarvestFlow</a> / Features
+= <a href="/">HarvestFlow</a> / Fonctionnalités
+Everything HarvestFlow does for church follow-up
+= Tout ce que HarvestFlow fait pour le suivi dans votre église
+One platform follows each person from the first decision or first visit to a settled place in your church. Start with the area that matters most to you.
+= Une seule plateforme accompagne chaque personne, de sa première décision ou de sa première visite jusqu’à sa place dans votre église. Commencez par ce qui compte le plus pour vous.
+Follow-up and discipleship
+= Suivi et discipulat
+Cell groups and attendance
+= Cellules et présence
+WhatsApp and SMS messaging
+= Messages WhatsApp et SMS
+Personalised, scheduled and weekly messages with a fallback.
+= Messages personnalisés, programmés et hebdomadaires, avec une solution de secours.
+Discipleship tracking
+= Suivi du discipulat
+Membership and care
+= Membres et soin pastoral
+When a convert settles, they become a member, and HarvestFlow keeps caring for them. Read more about our <a href="/church-membership-software">church membership software</a>.
+= Quand un converti s’établit dans l’église, il devient membre, et HarvestFlow vous aide à continuer de prendre soin de lui. En savoir plus sur la <a href="/church-membership-software">gestion des membres</a>.
+Member directory
+= Annuaire des membres
+Phone, email, address, birthday, marital status, occupation and joining date for every member, all searchable.
+= Téléphone, e-mail, adresse, anniversaire, situation familiale, profession et date d’arrivée de chaque membre, avec recherche.
+Membership stages
+= Statuts des membres
+New member, full member, inactive or relocated, so you can see who is settled and who is drifting.
+= Nouveau membre, membre à part entière, inactif ou parti ailleurs : vous voyez qui est bien établi et qui s’éloigne.
+Convert to member
+= De converti à membre
+Promote a settled convert to a member in one tap. Their details come with them.
+= Un converti bien établi devient membre en un geste, et ses informations le suivent.
+Families and children
+= Familles et enfants
+Link children to a parent. Children are counted at services but never messaged; anything for them goes to the parent.
+= Rattachez les enfants à un parent. Ils sont comptés aux cultes mais ne reçoivent jamais de message ; tout ce qui les concerne est envoyé au parent.
+Attendance registers
+= Registres de présence
+One register for each service, however many you hold in a week, plus QR self check-in at the door.
+= Un registre par culte, quel que soit leur nombre dans la semaine, et l’enregistrement par QR code à l’entrée.
+"We missed you" messages
+= Messages « Vous nous avez manqué »
+Members who missed a service get a caring WhatsApp message from the church at the time you choose.
+= Les membres absents à un culte reçoivent un message WhatsApp bienveillant de l’église, à l’heure que vous choisissez.
+Pastoral care tasks
+= Tâches de soin pastoral
+Each absent adult member becomes a task for their undershepherd or cell leader, and closes itself when they return.
+= Chaque adulte absent devient une tâche pour son berger ou son responsable de cellule ; elle se ferme d’elle-même à son retour.
+Cell groups and departments
+= Cellules et départements
+Cell leaders and department heads see their own people and take their own registers.
+= Les responsables de cellule et de département voient leurs propres membres et tiennent leurs propres registres.
+Import your member list
+= Importez votre liste de membres
+Bring members in from a CSV spreadsheet and start taking registers the same day.
+= Importez vos membres depuis un fichier CSV et tenez vos premiers registres le jour même.
+Across the whole platform
+= Dans toute la plateforme
+Barnabas, your guide
+= Barnabas, votre guide
+A built-in assistant that answers questions about the app and about the records you are allowed to see. It can also speak and listen.
+= Un assistant intégré qui répond à vos questions sur l’application et sur les données auxquelles vous avez accès. Il peut aussi parler et écouter.
+Voice registration
+= Enregistrement vocal
+Speak a convert's details instead of typing them, in English, French, Spanish, Portuguese, Afrikaans, Swahili, Yoruba, Hausa and Pidgin.
+= Dictez les informations d’un converti au lieu de les taper, en français, anglais, espagnol, portugais, afrikaans, swahili, yoruba, haoussa et pidgin.
+Works offline
+= Fonctionne hors ligne
+View people and log calls with no connection. Everything syncs when you are back online.
+= Consultez les fiches et notez vos appels sans connexion. Tout se synchronise dès que vous êtes de nouveau en ligne.
+Roles and privacy
+= Rôles et confidentialité
+Each church has its own workspace, and every role sees only what it should.
+= Chaque église a son propre espace, et chaque rôle ne voit que ce qui le concerne.
+Ministers' rota
+= Planning des ministres
+A fair monthly rota for the ministers your church chooses, drafted for you to review and publish.
+= Un planning mensuel équitable pour les ministres choisis par votre église, préparé pour que vous le relisiez et le publiiez.
+Reports and CSV export
+= Rapports et export CSV
+Download your registry, follow-up history, attendance and retention at any time.
+= Téléchargez à tout moment votre registre, l’historique du suivi, les présences et les chiffres de persévérance.
+Every feature on this page is free for churches during the beta. Registered churches will be told before any charge begins. If you would like to see how it fits your church, read <a href="/blog/how-harvestflow-tracks-new-converts-from-first-contact-to-active-discipleship">how HarvestFlow tracks new converts from first contact to active discipleship</a>, or register and look around.
+= Toutes les fonctionnalités de cette page sont gratuites pour les églises pendant la bêta. Les églises inscrites seront prévenues avant toute facturation. Pour voir ce que cela donnerait chez vous, lisez <a href="/blog/how-harvestflow-tracks-new-converts-from-first-contact-to-active-discipleship">comment HarvestFlow suit les nouveaux convertis, du premier contact au discipulat</a>, ou inscrivez-vous et découvrez l’application.
+What is HarvestFlow?
+= Qu’est-ce que HarvestFlow ?
+HarvestFlow is a web platform that helps churches follow up new converts and first-time visitors, track discipleship, keep a member directory, take attendance at every service and in cells, and send personalised messages.
+= HarvestFlow est une plateforme web qui aide les églises à suivre les nouveaux convertis et les nouveaux visiteurs, à accompagner le discipulat, à tenir un annuaire des membres, à noter les présences aux cultes et dans les cellules, et à envoyer des messages personnalisés.
+Who is it for?
+= À qui s’adresse-t-il ?
+It is built for Pentecostal and Charismatic churches that run regular outreaches, but any church that wants to follow people up well can use it.
+= Il est conçu pour les églises pentecôtistes et charismatiques qui organisent régulièrement des campagnes d’évangélisation, mais toute église qui veut bien accompagner les personnes peut l’utiliser.
+Do I need to install an app?
+= Faut-il installer une application ?
+No. HarvestFlow runs in a phone or computer browser.
+= Non. HarvestFlow fonctionne dans le navigateur d’un téléphone ou d’un ordinateur.
+How much does it cost?
+= Combien ça coûte ?
+It is free for churches during the beta.
+= C’est gratuit pour les églises pendant la bêta.
+
+# ---------- new convert follow-up ----------
+New Convert Follow-Up System for Churches | HarvestFlow
+= Suivi des nouveaux convertis pour les églises | HarvestFlow
+Follow up every new convert within 48 hours. Assign workers, log calls and see who has been reached. Free during beta.
+= Contactez chaque nouveau converti sous 48 heures. Désignez des ouvriers, notez les appels et voyez qui a été contacté. Gratuit pendant la bêta.
+Assign every new convert to a worker, log every call and see who has been missed. Free during beta.
+= Confiez chaque nouveau converti à un ouvrier, notez chaque appel et voyez qui a été oublié. Gratuit pendant la bêta.
+<a href="/">HarvestFlow</a> / New convert follow-up system
+= <a href="/">HarvestFlow</a> / Suivi des nouveaux convertis
+A new convert follow-up system your whole team can use
+= Un suivi des nouveaux convertis que toute votre équipe peut utiliser
+People who respond at an outreach are most open in the first days afterwards. HarvestFlow helps your team reach each one quickly, keep a record of every conversation, and see who still needs a call.
+= Les personnes qui répondent lors d’une campagne d’évangélisation sont le plus ouvertes dans les jours qui suivent. HarvestFlow aide votre équipe à joindre chacune rapidement, à garder une trace de chaque conversation et à voir qui attend encore un appel.
+See it in action
+= Voyez-le en action
+A quick tour of how a church follows up new converts with HarvestFlow. For full follow-up training, watch <a href="https://www.youtube.com/watch?v=1VzcdyNvxeQ">why churches lose new converts after crusades</a> and more on our <a href="https://www.youtube.com/@harvestflows">YouTube channel</a>.
+= Un aperçu du suivi des nouveaux convertis avec HarvestFlow (vidéo en anglais). Pour une formation complète au suivi, regardez <a href="https://www.youtube.com/watch?v=1VzcdyNvxeQ">pourquoi les églises perdent les nouveaux convertis après les campagnes</a> et d’autres vidéos sur notre <a href="https://www.youtube.com/@harvestflows">chaîne YouTube</a>, également en anglais.
+Why the first 48 hours matter
+= Pourquoi les premières 48 heures comptent
+Most guides on visitor and convert follow-up say the same thing: reach people within a day or two, while the decision is fresh. After that, every week of silence makes a call harder and a return less likely.
+= La plupart des guides sur le suivi des visiteurs et des convertis disent la même chose : contactez les personnes dans un délai d’un jour ou deux, tant que la décision est fraîche. Ensuite, chaque semaine de silence rend l’appel plus difficile et le retour moins probable.
+The trouble is that follow-up usually depends on one or two busy people with a list. Some converts get called three times and others never. When someone asks how follow-up went, nobody can say. A shared follow-up system fixes this because the list, the owner and the result of every call are all in one place. If you want the full picture of where converts are lost, read <a href="/blog/why-most-churches-lose-new-converts-in-the-first-30-days-and-how-to-fix-it">why most churches lose new converts in the first 30 days</a>. Not sure what to say when you call? Read <a href="/blog/what-to-say-on-your-first-call-to-a-new-convert">what to say on your first call to a new convert</a>.
+= Le problème, c’est que le suivi repose souvent sur une ou deux personnes très occupées, avec une liste. Certains convertis sont appelés trois fois, d’autres jamais. Et quand on demande où en est le suivi, personne ne sait répondre. Un système partagé règle cela : la liste, la personne responsable et le résultat de chaque appel sont au même endroit. Pour comprendre où les convertis se perdent, lisez <a href="/blog/why-most-churches-lose-new-converts-in-the-first-30-days-and-how-to-fix-it">pourquoi la plupart des églises perdent les nouveaux convertis dans les 30 premiers jours</a>. Vous ne savez pas quoi dire au téléphone ? Lisez <a href="/blog/what-to-say-on-your-first-call-to-a-new-convert">que dire lors du premier appel à un nouveau converti</a>.
+A simple follow-up plan you can run with HarvestFlow
+= Un plan de suivi simple à appliquer avec HarvestFlow
+Many churches use a pattern like this. HarvestFlow gives you the records and reports to keep to it.
+= Beaucoup d’églises suivent un plan de ce genre. HarvestFlow vous donne les fiches et les rapports pour vous y tenir.
+Day 0: register the convert
+= Jour 0 : enregistrer le converti
+Capture name, phone, location and decision type at the outreach, by typing, by voice or by CSV import.
+= Notez le nom, le téléphone, le lieu et le type de décision pendant la campagne, au clavier, à la voix ou par import CSV.
+Within 48 hours: first call
+= Sous 48 heures : le premier appel
+The assigned worker taps the number, calls, and logs the outcome. "Contacted within 48 hours" is also the first discipleship milestone, so you can see who has been reached in time.
+= L’ouvrier désigné touche le numéro, appelle et note le résultat. « Contacté dans les 48 heures » est aussi la première étape du discipulat : vous voyez donc qui a été joint à temps.
+Week 1 to 2: bring them to church
+= Semaines 1 et 2 : l’amener à l’église
+Log whether they attended, and send a personalised WhatsApp invitation to those who did not answer.
+= Notez sa venue, et envoyez une invitation WhatsApp personnalisée à ceux qui n’ont pas répondu.
+Week 2 to 4: connect to a cell group
+= Semaines 2 à 4 : l’intégrer à une cellule
+Record when they join a cell group and who looks after them.
+= Notez quand la personne rejoint une cellule et qui prend soin d’elle.
+Month 1, 3 and 6: check retention
+= Mois 1, 3 et 6 : vérifier la persévérance
+Mark each person active, irregular or unreachable, and compare results across outreaches.
+= Indiquez si chaque personne est active, irrégulière ou injoignable, et comparez les résultats d’une campagne à l’autre.
+What your team can do
+= Ce que votre équipe peut faire
+<strong>Work from an assigned list.</strong> Each worker sees only the converts given to them, so nobody is called twice or skipped.
+= <strong>Travailler à partir de sa propre liste.</strong> Chaque ouvrier ne voit que les convertis qui lui sont confiés : personne n’est appelé deux fois ni oublié.
+<strong>Call in one tap and log the outcome.</strong> Responded, no answer, met in person and more, with notes. Follow-ups can also be logged as WhatsApp, visit or SMS.
+= <strong>Appeler en un geste et noter le résultat.</strong> A répondu, pas de réponse, rencontré en personne, etc., avec des notes. Le suivi peut aussi être noté comme WhatsApp, visite ou SMS.
+<strong>See who needs contact.</strong> The follow-up page lists converts who have not been reached and shows how each team member is doing.
+= <strong>Voir qui doit être contacté.</strong> La page Suivi liste les convertis qui n’ont pas encore été joints et montre où en est chaque membre de l’équipe.
+<strong>Send a personalised message.</strong> Write once, use [Name] and every convert receives a message with their own name.
+= <strong>Envoyer un message personnalisé.</strong> Écrivez-le une fois avec [Name], et chaque converti reçoit un message à son nom.
+<strong>Keep working offline.</strong> View converts and log calls without a connection. Everything syncs when the phone is back online.
+= <strong>Continuer hors ligne.</strong> Consultez les fiches et notez les appels sans connexion. Tout se synchronise quand le téléphone est de nouveau en ligne.
+For the convert-by-convert view behind this, see <a href="/church-convert-tracking-software">church convert tracking software</a>.
+= Pour le détail, converti par converti, voyez le <a href="/church-convert-tracking-software">logiciel de suivi des convertis</a>.
+Accountability without micromanaging
+= Rendre compte, sans tout contrôler
+Leaders do not need to chase workers for updates. The record shows who called, when, and what happened. Workers who are doing well are easy to see and thank, and converts who are slipping through are easy to find before they are gone. For a closer look at the process, read <a href="/blog/how-harvestflow-tracks-new-converts-from-first-contact-to-active-discipleship">how HarvestFlow tracks new converts from first contact to active discipleship</a>.
+= Les responsables n’ont plus à courir après les ouvriers pour avoir des nouvelles. L’historique montre qui a appelé, quand, et ce qui s’est passé. On repère facilement les ouvriers fidèles pour les remercier, et les convertis qui décrochent avant qu’il ne soit trop tard. Pour voir le processus de plus près, lisez <a href="/blog/how-harvestflow-tracks-new-converts-from-first-contact-to-active-discipleship">comment HarvestFlow suit les nouveaux convertis, du premier contact au discipulat</a>.
+Free downloads for your follow-up team
+= Documents gratuits pour votre équipe de suivi
+Print these for your next outreach. No sign-up needed.
+= À imprimer pour votre prochaine campagne, sans inscription. Ces documents sont en anglais pour le moment.
+20 follow-up messages
+= 20 messages de suivi
+Ready-to-send WhatsApp and text messages for a new believer's first month, in order. PDF, 2 pages.
+= Des messages WhatsApp et SMS prêts à envoyer pour le premier mois d’un nouveau croyant, dans l’ordre. PDF, 2 pages.
+New convert card
+= Fiche nouveau converti
+Name, phone, WhatsApp, area, age group, decision and permission to contact. Four cards on one A4 page.
+= Nom, téléphone, WhatsApp, quartier, tranche d’âge, décision et accord pour être contacté. Quatre fiches par page A4.
+First-time visitor card
+= Fiche nouveau visiteur
+For Sunday guests, with "How did you hear about us?" and what they'd like next. Four on one A4 page.
+= Pour les invités du dimanche, avec « Comment nous avez-vous connus ? » et ce qu’ils souhaitent ensuite. Quatre par page A4.
+Crusade follow-up checklist
+= Liste de contrôle pour le suivi d’une campagne
+Before, on the day, within 24 and 48 hours, and the first month, with a space for who owns each step. PDF, 2 pages.
+= Avant, le jour même, sous 24 et 48 heures, puis le premier mois, avec une place pour le responsable de chaque étape. PDF, 2 pages.
+See all our <a href="/resources">free church follow-up resources</a>.
+= Voir toutes nos <a href="/resources">ressources gratuites pour le suivi</a>.
+How quickly should we follow up a new convert?
+= Sous quel délai faut-il contacter un nouveau converti ?
+Most church follow-up guides recommend contact within 24 to 48 hours of the decision. HarvestFlow tracks "contacted within 48 hours" as the first discipleship milestone for every convert.
+= La plupart des guides recommandent un contact dans les 24 à 48 heures qui suivent la décision. Dans HarvestFlow, « Contacté dans les 48 heures » est la première étape du discipulat de chaque converti.
+Who sees which converts?
+= Qui voit quels convertis ?
+Workers see only the converts assigned to them. Coordinators manage their team, and admins see everyone in the church.
+= Les ouvriers ne voient que les convertis qui leur sont confiés. Les coordinateurs gèrent leur équipe, et les administrateurs voient toute l’église.
+Can we follow up by WhatsApp as well as by phone call?
+= Peut-on faire le suivi par WhatsApp en plus du téléphone ?
+Yes. Follow-ups can be logged as a call, WhatsApp, visit or SMS, and you can send personalised WhatsApp messages to your converts from the app.
+= Oui. Le suivi peut être noté comme appel, WhatsApp, visite ou SMS, et vous pouvez envoyer des messages WhatsApp personnalisés à vos convertis depuis l’application.
+Can we use it with our existing spreadsheet of converts?
+= Peut-on utiliser notre tableau de convertis existant ?
+Yes. Upload it with bulk CSV import and then assign the converts to workers.
+= Oui. Importez-le au format CSV, puis confiez les convertis à vos ouvriers.
+Does it cost anything?
+= Est-ce payant ?
+HarvestFlow is free for churches during the beta, and registered churches will be told before any charge begins.
+= HarvestFlow est gratuit pour les églises pendant la bêta, et les églises inscrites seront prévenues avant toute facturation.
+
+# ---------- first-time visitor follow-up ----------
+Church First-Time Visitor Follow-Up | HarvestFlow
+= Suivi des nouveaux visiteurs à l’église | HarvestFlow
+Welcome every first-time visitor with a personal message, a call from a welcomer and an invitation back. Free during beta.
+= Accueillez chaque nouveau visiteur avec un message personnel, un appel de l’équipe d’accueil et une invitation à revenir. Gratuit pendant la bêta.
+Capture first-timers by QR code or welcome card, send a welcome, and invite them back. Free during beta.
+= Enregistrez les nouveaux visiteurs par QR code ou par fiche, souhaitez-leur la bienvenue et invitez-les à revenir. Gratuit pendant la bêta.
+<a href="/">HarvestFlow</a> / First-time visitor follow-up
+= <a href="/">HarvestFlow</a> / Suivi des nouveaux visiteurs
+Church first-time visitor follow-up, without anyone being missed
+= Le suivi des nouveaux visiteurs, sans oublier personne
+A visitor who is welcomed warmly and contacted soon afterwards is far more likely to return. HarvestFlow captures first-timers at the door, sends the welcome for you, and gives a welcomer a call to make.
+= Un visiteur accueilli chaleureusement et contacté peu après a bien plus de chances de revenir. HarvestFlow enregistre les nouveaux visiteurs dès l’entrée, envoie le message de bienvenue à votre place et confie un appel à un membre de l’équipe d’accueil.
+Capture first-timers in seconds
+= Enregistrez les nouveaux visiteurs en quelques secondes
+Visitors rarely fill in long forms. HarvestFlow gives you two quick ways to record them:
+= Les visiteurs remplissent rarement de longs formulaires. HarvestFlow vous offre deux moyens rapides de les enregistrer :
+<strong>A QR check-in.</strong> The visitor scans a code, chooses "First time here?" and adds their name and number on their own phone.
+= <strong>Un QR code.</strong> Le visiteur scanne le code, indique que c’est sa première visite, puis saisit son nom et son numéro sur son propre téléphone.
+<strong>A welcome card.</strong> An usher or leader types the details from a card into the app. Workers, cell leaders and other team members can do this, so you are not relying on one person.
+= <strong>Une fiche de bienvenue.</strong> Un huissier ou un responsable recopie la fiche dans l’application. Les ouvriers, les responsables de cellule et d’autres membres de l’équipe peuvent le faire : tout ne repose pas sur une seule personne.
+The visitor says whether they are happy to receive messages, and the app respects that. You can also stop messages to anyone who asks.
+= Le visiteur indique s’il accepte de recevoir des messages, et l’application respecte son choix. Vous pouvez aussi arrêter les messages pour toute personne qui le demande.
+A welcome sequence that sends itself
+= Des messages de bienvenue qui partent tout seuls
+For visitors who have agreed to hear from you, HarvestFlow sends:
+= Aux visiteurs qui ont accepté d’avoir de vos nouvelles, HarvestFlow envoie :
+A welcome, straight away
+= Un mot de bienvenue, tout de suite
+A friendly message in your church name thanking them for coming.
+= Un message chaleureux, au nom de votre église, pour les remercier d’être venus.
+A midweek note, three days later
+= Un mot en milieu de semaine, trois jours plus tard
+A short, personal check-in that asks if there is anything you can pray with them about.
+= Un message court et personnel pour prendre des nouvelles et demander s’ils ont un sujet de prière.
+An invitation the evening before the next service
+= Une invitation la veille au soir du prochain culte
+It goes out on the day before your next in-person service, with the service name and time.
+= Elle part la veille de votre prochain culte en présentiel, avec le nom et l’heure du culte.
+You can edit all three messages and choose the time of day they are sent. Messages use [Name] and your church name, so each one is addressed personally.
+= Vous pouvez modifier les trois messages et choisir l’heure d’envoi. Ils utilisent [Name] et le nom de votre église : chacun est donc adressé personnellement.
+A person, not just a message
+= Une personne, pas seulement un message
+Every new visitor is given a welcomer, a real person on your team who is asked to call them. The welcomer sees who they are following up and records the outcome, so the call does not depend on someone remembering. For what the welcomer and the rest of the team do each day of the first week, read our <a href="/blog/how-to-follow-up-first-time-visitors-at-church-a-simple-7-day-plan">church visitor follow-up guide</a>, with a 7-day plan, a phone call script and email templates.
+= Chaque nouveau visiteur est confié à un membre de l’équipe d’accueil, une vraie personne chargée de l’appeler. Elle voit qui elle accompagne et note le résultat : l’appel ne dépend plus de la mémoire de quelqu’un. Pour savoir que faire chaque jour de la première semaine, lisez notre <a href="/blog/how-to-follow-up-first-time-visitors-at-church-a-simple-7-day-plan">guide du suivi des visiteurs</a>, avec un plan sur 7 jours, un modèle d’appel et des modèles d’e-mails.
+If a visitor comes again, HarvestFlow recognises their phone number as a return visit and updates their record, so you can see who has come once and who is coming regularly.
+= Si un visiteur revient, HarvestFlow reconnaît son numéro de téléphone et met sa fiche à jour : vous voyez qui est venu une fois et qui vient régulièrement.
+After the service
+= Après le culte
+When you run events that people book in advance, HarvestFlow can also send a reminder on the day, a thank-you the next day to first-timers who came, and a "we missed you" note to those who booked but did not. Read more about the messaging side on our <a href="/church-whatsapp-follow-up">church WhatsApp follow-up</a> page.
+= Pour les événements sur réservation, HarvestFlow peut aussi envoyer un rappel le jour même, un remerciement le lendemain aux nouveaux visiteurs venus, et un mot « Vous nous avez manqué » à ceux qui avaient réservé sans pouvoir venir. Pour en savoir plus sur les messages, voyez notre page <a href="/church-whatsapp-follow-up">suivi par WhatsApp</a>.
+Free printable welcome card
+= Fiche de bienvenue gratuite à imprimer
+Not ready for QR check-in yet? Print our <a href="/downloads/first-timer-card.pdf">first-time visitor card</a> (four on one A4 page, PDF). It asks for name, phone, WhatsApp, how they heard about you, what they'd like next and permission to keep in touch, in the same order HarvestFlow asks for them, so typing them in later is quick. Then use our <a href="/downloads/first-timer-welcome-messages.pdf">15 first-time visitor welcome messages</a> (PDF), from the same-day thank-you to the invitation back. For new believers, use the <a href="/downloads/new-convert-card.pdf">new convert card</a> and our <a href="/downloads/20-new-convert-follow-up-messages.pdf">20 follow-up messages</a>, or see all our <a href="/resources">free resources</a>.
+= Pas encore prêt pour le QR code ? Imprimez notre <a href="/downloads/first-timer-card.pdf">fiche nouveau visiteur</a> (quatre par page A4, PDF). Elle demande le nom, le téléphone, WhatsApp, comment la personne vous a connus, ce qu’elle souhaite ensuite et son accord pour garder le contact, dans le même ordre que HarvestFlow : la saisie est donc rapide. Utilisez ensuite nos <a href="/downloads/first-timer-welcome-messages.pdf">15 messages de bienvenue</a> (PDF), du remerciement le jour même à l’invitation à revenir. Pour les nouveaux croyants, prenez la <a href="/downloads/new-convert-card.pdf">fiche nouveau converti</a> et nos <a href="/downloads/20-new-convert-follow-up-messages.pdf">20 messages de suivi</a>, ou voyez toutes nos <a href="/resources">ressources gratuites</a>. Ces documents sont en anglais pour le moment.
+Do visitors need to install anything?
+= Les visiteurs doivent-ils installer quelque chose ?
+No. The QR check-in opens in the phone browser, and nothing needs to be downloaded.
+= Non. Le QR code s’ouvre dans le navigateur du téléphone, et il n’y a rien à télécharger.
+Do we need the visitor's permission to message them?
+= Faut-il l’accord du visiteur pour lui envoyer des messages ?
+Yes, and HarvestFlow asks for it. Messages are sent only to visitors who have agreed, and you can stop messages to anyone who asks. Your church is responsible for following the rules that apply where your visitors live.
+= Oui, et HarvestFlow le demande. Les messages ne sont envoyés qu’aux visiteurs qui ont accepté, et vous pouvez les arrêter pour toute personne qui le demande. Votre église est responsable du respect des règles en vigueur là où vivent vos visiteurs.
+Can we change the welcome messages?
+= Peut-on modifier les messages de bienvenue ?
+Yes. The welcome, the midweek note and the invitation are all editable, and you choose the time they go out.
+= Oui. Le mot de bienvenue, celui du milieu de semaine et l’invitation sont tous modifiables, et vous choisissez l’heure d’envoi.
+How does it know when someone returns?
+= Comment sait-il qu’une personne est revenue ?
+It matches the phone number. A number it already knows is treated as a return visit instead of a new first-timer.
+= Grâce au numéro de téléphone. Un numéro déjà connu compte comme un retour, et non comme un nouveau visiteur.
+Does it work for online services too?
+= Est-ce que cela marche aussi pour les cultes en ligne ?
+Visitors can be recorded for any service. The invitation message is timed to your next in-person service.
+= Les visiteurs peuvent être enregistrés pour n’importe quel culte. L’invitation, elle, est calée sur votre prochain culte en présentiel.
