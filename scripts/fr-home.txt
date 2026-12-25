@@ -546,7 +546,7 @@ Already registered? <a href="https://app.harvestflows.com" style="color:var(--go
 You're in!
 = C’est fait !
 Your HarvestFlow workspace for <strong id="successChurchName" style="color:var(--gold)"></strong> has been created.<br><br> Check your email — we've sent you a magic link to access your workspace instantly. No password needed.<br><br>
-= L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe. L’e-mail est en anglais.<br><br>
+= L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe.<br><br>
 Can't find the email? Check your spam folder or WhatsApp Adeniyi at +44 7823 782762.
 = Vous ne trouvez pas l’e-mail ? Regardez dans vos courriers indésirables ou écrivez à Adeniyi sur WhatsApp au +44 7823 782762.
 Something went wrong. Please email adeniyi.tosin@harvestflows.com directly.

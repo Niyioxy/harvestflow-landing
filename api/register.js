@@ -155,22 +155,54 @@ const supabaseAdmin = {
 
 const escapeHtml = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 
-// ── Send welcome email via Resend ──────────────────────────────────────────
-async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
+// The welcome email's words. The French page (/fr) registers with lang "fr".
+// Button names the app shows only in English stay in English, so people can find them.
+const WELCOME = {
+  en: {
+    subject: "Welcome to HarvestFlow — Your church workspace is ready",
+    hello: name => `Welcome to HarvestFlow, ${name}!`,
+    ready: church => `Your workspace for ${church} is ready.`,
+    intro: "Every first-timer, new convert and member deserves to be known, followed up and discipled. HarvestFlow helps your team make sure none of them are forgotten.",
+    button: "Sign in and choose a password →",
+    once: "This button signs you in once and then asks you to choose a password.",
+    expired: "If it has expired, go to app.harvestflows.com, click <em>Forgot password?</em> and enter this email.",
+    start: "Getting started",
+    steps: [
+      ["Add your members", "Members → Add, or import your list from a spreadsheet"],
+      ["Set your services and print your QR poster", "First-timers scan it on Sunday and land straight in your follow-up list"],
+      ["Invite your team", "Manage Team → Invite User: each person gets an email to choose their own password"],
+    ],
+    help: (email, whatsapp) => `Need help? Reply to this email, write to ${email}, or WhatsApp Adeniyi directly at ${whatsapp}. We're here to make sure your church gets the most out of HarvestFlow.`,
+    slogan: "Sow the seed. Track the growth.",
+  },
+  fr: {
+    subject: "Bienvenue sur HarvestFlow : l’espace de votre église est prêt",
+    hello: name => `Bienvenue sur HarvestFlow, ${name}\u00a0!`,
+    ready: church => `L’espace de ${church} est prêt.`,
+    intro: "Chaque nouveau visiteur, chaque nouveau converti et chaque membre mérite d’être connu, suivi et formé comme disciple. HarvestFlow aide votre équipe à n’oublier personne.",
+    button: "Se connecter et choisir un mot de passe →",
+    once: "Ce bouton vous connecte une seule fois, puis vous demande de choisir un mot de passe.",
+    expired: "S’il a expiré, allez sur app.harvestflows.com, cliquez sur <em>Mot de passe oublié\u00a0?</em> (<em>Forgot password?</em>) et saisissez cette adresse e-mail.",
+    start: "Pour commencer",
+    steps: [
+      ["Ajoutez vos membres", "Membres → Ajouter, ou importez votre liste depuis un tableau"],
+      ["Indiquez vos cultes et imprimez votre affiche QR code", "Les nouveaux visiteurs la scannent le dimanche et arrivent directement dans votre liste de suivi"],
+      ["Invitez votre équipe", "Manage Team → Invite User\u00a0: chaque personne reçoit un e-mail pour choisir son mot de passe"],
+    ],
+    help: (email, whatsapp) => `Besoin d’aide\u00a0? Répondez à cet e-mail, écrivez à ${email} ou contactez Adeniyi directement sur WhatsApp au ${whatsapp}. Nous sommes là pour que votre église profite pleinement de HarvestFlow.`,
+    slogan: "Semez la graine. Suivez la croissance.",
+  },
+};
+
+/** The welcome email in the registrant's language: { subject, html } */
+export function welcomeEmail(rawAdminName, rawChurchName, magicLink, lang) {
+  const t = WELCOME[lang] || WELCOME.en;
   const adminName = escapeHtml(rawAdminName), churchName = escapeHtml(rawChurchName);
-  const res = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${RESEND_API_KEY}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      from: FROM_EMAIL,
-      to: [to],
-      subject: `Welcome to HarvestFlow — Your church workspace is ready`,
-      html: `
+  return {
+    subject: t.subject,
+    html: `
 <!DOCTYPE html>
-<html>
+<html lang="${WELCOME[lang] ? lang : "en"}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -201,15 +233,14 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
 
       <h1 style="font-family:Georgia,serif;font-size:26px;font-weight:800;
         color:#F1F5F9;margin:0 0 8px;line-height:1.2;">
-        Welcome to HarvestFlow, ${adminName}!
+        ${t.hello(adminName)}
       </h1>
       <p style="font-size:14px;color:#475569;margin:0 0 28px;">
-        Your workspace for <strong style="color:#E8A020">${churchName}</strong> is ready.
+        ${t.ready(`<strong style="color:#E8A020">${churchName}</strong>`)}
       </p>
 
       <p style="font-size:14px;color:#94A3B8;line-height:1.7;margin:0 0 28px;">
-        Every first-timer, new convert and member deserves to be known, followed up and
-        discipled. HarvestFlow helps your team make sure none of them are forgotten.
+        ${t.intro}
       </p>
 
       <!-- CTA Button -->
@@ -218,13 +249,13 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
           style="display:inline-block;background:#E8A020;color:#000;
           font-size:15px;font-weight:700;padding:16px 40px;border-radius:12px;
           text-decoration:none;box-shadow:0 8px 32px rgba(232,160,32,0.35);">
-          Sign in and choose a password →
+          ${t.button}
         </a>
       </div>
 
       <p style="font-size:12px;color:#94A3B8;text-align:center;margin:0 0 28px;line-height:1.6;">
-        This button signs you in once and then asks you to choose a password.<br>
-        If it has expired, go to app.harvestflows.com, click <em>Forgot password?</em> and enter this email.
+        ${t.once}<br>
+        ${t.expired}
       </p>
 
       <!-- Divider -->
@@ -232,7 +263,7 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
 
       <!-- Getting started steps -->
       <h3 style="font-family:Georgia,serif;font-size:16px;font-weight:700;
-        color:#F1F5F9;margin:0 0 16px;">Getting started</h3>
+        color:#F1F5F9;margin:0 0 16px;">${t.start}</h3>
 
       <div style="display:flex;flex-direction:column;gap:12px;">
         <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -240,8 +271,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">1</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Add your members</div>
-            <div style="font-size:12px;color:#94A3B8;">Members → Add, or import your list from a spreadsheet</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">${t.steps[0][0]}</div>
+            <div style="font-size:12px;color:#94A3B8;">${t.steps[0][1]}</div>
           </div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -249,8 +280,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">2</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Set your services and print your QR poster</div>
-            <div style="font-size:12px;color:#94A3B8;">First-timers scan it on Sunday and land straight in your follow-up list</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">${t.steps[1][0]}</div>
+            <div style="font-size:12px;color:#94A3B8;">${t.steps[1][1]}</div>
           </div>
         </div>
         <div style="display:flex;gap:12px;align-items:flex-start;">
@@ -258,8 +289,8 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
             border:1px solid rgba(232,160,32,0.2);display:flex;align-items:center;
             justify-content:center;font-size:11px;font-weight:800;color:#E8A020;flex-shrink:0;">3</div>
           <div>
-            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">Invite your team</div>
-            <div style="font-size:12px;color:#94A3B8;">Manage Team → Invite User: each person gets an email to choose their own password</div>
+            <div style="font-size:13px;font-weight:600;color:#E2E8F0;">${t.steps[2][0]}</div>
+            <div style="font-size:12px;color:#94A3B8;">${t.steps[2][1]}</div>
           </div>
         </div>
       </div>
@@ -268,23 +299,32 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
       <div style="height:1px;background:#1A2540;margin:28px 0;"></div>
 
       <p style="font-size:13px;color:#475569;line-height:1.7;margin:0;">
-        Need help? Reply to this email, write to ${SUPPORT_EMAIL}, or WhatsApp Adeniyi directly at
-        <a href="https://wa.me/447823782762" style="color:#E8A020;text-decoration:none;">+44 7823 782762</a>.
-        We're here to make sure your church gets the most out of HarvestFlow.
+        ${t.help(SUPPORT_EMAIL, `<a href="https://wa.me/447823782762" style="color:#E8A020;text-decoration:none;">+44 7823 782762</a>`)}
       </p>
     </div>
 
     <!-- Footer -->
     <div style="text-align:center;margin-top:24px;">
       <p style="font-size:11px;color:#1E2D45;font-style:italic;margin:0;">
-        HarvestFlow · Sow the seed. Track the growth. · © 2026
+        HarvestFlow · ${t.slogan} · © 2026
       </p>
     </div>
   </div>
 </body>
 </html>
       `,
-    }),
+  };
+}
+
+// ── Send welcome email via Resend ──────────────────────────────────────────
+async function sendWelcomeEmail(to, adminName, churchName, magicLink, lang) {
+  const res = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${RESEND_API_KEY}`,
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({ from: FROM_EMAIL, to: [to], ...welcomeEmail(adminName, churchName, magicLink, lang) }),
   });
 
   const data = await res.json();
@@ -296,7 +336,7 @@ async function sendWelcomeEmail(to, rawAdminName, rawChurchName, magicLink) {
 // The WhatsApp goes from the eBulkSMS-linked number, which may be Adeniyi's own,
 // so an email copy goes too. Never throws: a registration never fails over it.
 const ALERT_EMAIL = process.env.NEW_CHURCH_ALERT_EMAIL || "adeniyi.tosin@harvestflows.com";
-async function notifyAdeniyi(churchName, adminName, email, location, size, found, phone, timeZone) {
+async function notifyAdeniyi(churchName, adminName, email, location, size, found, phone, timeZone, lang) {
   const message =
     `🎉 New HarvestFlow Registration!\n\n` +
     `Church: ${churchName}\n` +
@@ -306,6 +346,7 @@ async function notifyAdeniyi(churchName, adminName, email, location, size, found
     `Location: ${location}\n` +
     `Time zone: ${timeZone || "Not known (Monday emails use UK time until set)"}\n` +
     `Size: ${size || "Not specified"}\n` +
+    (lang === "fr" ? `Language: French (registered on the French page)\n` : "") +
     `Found us: ${found || "Not known"}\n\n` +
     `Workspace has been auto-provisioned. Welcome email sent.`;
 
@@ -345,6 +386,7 @@ export default async function handler(req, res) {
   const signup_landing_path = plain(req.body?.signup_landing_path, 200);
   const heard_about = plain(req.body?.heard_about, 60);
   const time_zone = cleanTimeZone(req.body?.time_zone);
+  const lang = req.body?.lang === "fr" ? "fr" : "en";   // the page they registered on
 
   // A real church, a real person, a way to reach them (api/_signupCheck.js)
   const checked = checkSignup(req.body);
@@ -387,12 +429,12 @@ export default async function handler(req, res) {
     if (!magicLink) throw new Error("Could not generate login link");
 
     // 5. Send welcome email
-    await sendWelcomeEmail(email, admin_name, church_name, magicLink);
+    await sendWelcomeEmail(email, admin_name, church_name, magicLink, lang);
 
     // 6. Notify Adeniyi. Awaited: a function can be stopped as soon as it replies,
     // which cut unawaited alerts off. It never throws.
     await notifyAdeniyi(church_name, admin_name, email, location, size,
-      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "), phone, time_zone);
+      [heard_about, signup_source && `via ${signup_source}`, signup_landing_path && `landed on ${signup_landing_path}`].filter(Boolean).join(", "), phone, time_zone, lang);
 
     return res.status(200).json({ success: true });
   } catch (error) {

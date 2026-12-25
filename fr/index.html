@@ -1452,7 +1452,7 @@ footer{background:var(--navy);border-top:1px solid var(--border);padding:48px 7%
         <div style="font-size:54px;margin-bottom:16px">🎉</div>
         <div style="font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--white);margin-bottom:10px">C’est fait !</div>
         <div style="font-size:14px;color:var(--muted);line-height:1.8;">
-          L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe. L’e-mail est en anglais.<br><br>
+          L’espace HarvestFlow de <strong id="successChurchName" style="color:var(--gold)"></strong> a été créé.<br><br> Consultez vos e-mails : nous vous avons envoyé un lien pour y accéder aussitôt, sans mot de passe.<br><br>
           <span style="font-size:12px;color:var(--dim)">Vous ne trouvez pas l’e-mail ? Regardez dans vos courriers indésirables ou écrivez à Adeniyi sur WhatsApp au +44 7823 782762.</span>
         </div>
       </div>
@@ -1677,6 +1677,7 @@ async function handleSubmit(e) {
     heard_about: document.getElementById('heard_about').value,
     confirm_real: document.getElementById('confirm_real').checked,
     website:     document.getElementById('website').value,
+    lang:        document.documentElement.lang,
     signup_source:       (window.hfSource || {}).src || '',
     signup_landing_path: (window.hfSource || {}).from || '',
     time_zone: (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(),

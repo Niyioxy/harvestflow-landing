@@ -1508,6 +1508,7 @@ async function handleSubmit(e) {
     heard_about: document.getElementById('heard_about').value,
     confirm_real: document.getElementById('confirm_real').checked,
     website:     document.getElementById('website').value,
+    lang:        document.documentElement.lang,
     signup_source:       (window.hfSource || {}).src || '',
     signup_landing_path: (window.hfSource || {}).from || '',
     time_zone: (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } })(),
